@@ -18,6 +18,28 @@ STORAGE = upload_storage(ROOT)
 st.set_page_config(page_title='G1.5 · Orderchecklist', page_icon='📋', layout='wide')
 require_access(st)
 
+# Keep the selected language in the browser session, independently of the data.
+if 'language' not in st.session_state:
+    st.title('G1.5 Validator')
+    st.subheader('Choose your language / Scegli la lingua')
+    en, it = st.columns(2)
+    if en.button('English', use_container_width=True):
+        st.session_state['language'] = 'en'
+        st.rerun()
+    if it.button('Italiano', use_container_width=True):
+        st.session_state['language'] = 'it'
+        st.rerun()
+    st.stop()
+
+from loris.translations import translate
+
+def tr(text):
+    return translate(text, st.session_state['language'])
+
+if st.sidebar.button(tr('Change language')):
+    del st.session_state['language']
+    st.rerun()
+
 
 @st.cache_data
 def snapshot(content):
@@ -44,19 +66,19 @@ def processed_snapshot(version):
 
 
 def checklist(show_upload=True):
-    st.title('Review a new order checklist')
-    st.write('Extract selected options, review model-specific commercial references and identify engineering BOM gaps.')
-    uploaded = st.file_uploader('Order checklist PDF', type=['pdf'], key='pdf_upload',
+    st.title(tr('Review a new order checklist'))
+    st.write(tr('Extract selected options, review model-specific commercial references and identify engineering BOM gaps.'))
+    uploaded = st.file_uploader(tr('Order checklist PDF'), type=['pdf'], key='pdf_upload',
                                 help='Maximum 25 MB. Form fields are extracted first; scans require manual review.') if show_upload else None
     signature = None
     if uploaded is not None:
         content = uploaded.getvalue()
         signature = hashlib.sha256(content).hexdigest() + uploaded.name
-        if st.button('Extract PDF', type='primary'):
+        if st.button(tr('Extract PDF'), type='primary'):
             try:
                 if (st.session_state.get('upload_signature') != signature or
                         st.session_state.get('active_review', {}).get('extraction_version') != EXTRACTION_VERSION):
-                    with st.spinner('Extracting checklist...'):
+                    with st.spinner(tr('Extracting checklist...')):
                         result = review_upload(content, uploaded.name, STORAGE)
                     st.session_state['active_review'] = result
                     st.session_state['upload_signature'] = signature
@@ -65,7 +87,7 @@ def checklist(show_upload=True):
                 return
     record = st.session_state.get('active_review')
     if not record:
-        st.info('Select a checklist PDF and click Extract PDF.')
+        st.info(tr('Select a checklist PDF and click Extract PDF.'))
         return
     if record.get('extraction_version') != EXTRACTION_VERSION:
         st.info('This checklist uses an earlier extraction version. Upload the PDF and click Extract PDF to obtain printed option labels and selection states.')
@@ -85,15 +107,15 @@ def checklist(show_upload=True):
     if record.get('template_reference'):
         st.caption('Blank template: ' + record['template_reference']['filename'])
     st.caption('Review field values before confirming them. Confirmed fields do not assign an order or generate a configured BOM.')
-    review_tab, commercial_tab, standard_tab, bom_tab, source_tab = st.tabs(
-        ['Review fields', 'Commercial codes', 'Standard configuration', 'Engineering BOM gaps', 'Raw data and sources'])
+    review_tab, commercial_tab, standard_tab, bom_tab, source_tab = st.tabs([tr(x) for x in
+        ['Review fields', 'Commercial codes', 'Standard configuration', 'Engineering BOM gaps', 'Raw data and sources']])
     with review_tab:
         # Keep technical inputs first and preserve saved edits after schema updates.
         saved = {r['field']: r for r in record.get('manual_review', [])}
         rows = [dict(r, **{k: v for k, v in saved.get(r['field'], {}).items()
                            if k in ('value', 'confirmed', 'note')}) for r in review_rows(record)]
-        group = st.selectbox('Field group', ['All fields', 'Base unit and technical specifications',
-                                             'Product features', 'Order specifications', 'Raw / administrative'])
+        group = st.selectbox(tr('Field group'), ['All fields', 'Base unit and technical specifications',
+                                             'Product features', 'Order specifications', 'Raw / administrative'], format_func=tr)
         categories = {'Base unit and technical specifications': ['Base unit', 'Technical specification'],
                       'Product features': ['Product feature'], 'Order specifications': ['Order specification'],
                       'Raw / administrative': ['Raw / administrative', 'Unclassified']}
@@ -110,7 +132,7 @@ def checklist(show_upload=True):
                                         'label': 'Description', 'category': 'Category', 'page': 'PDF page',
                                         'value': st.column_config.TextColumn('Reviewed value'),
                                         'confirmed': st.column_config.CheckboxColumn('Confirmed'), 'note': 'Review note'})
-            submitted = st.form_submit_button('Save review', type='primary')
+            submitted = st.form_submit_button(tr('Save review'), type='primary')
         if submitted:
             try:
                 full_frame.loc[edited.index, ['value', 'confirmed', 'note']] = edited[['value', 'confirmed', 'note']]
@@ -184,9 +206,9 @@ def checklist(show_upload=True):
         st.info('Model suggested by checklist features: ' + context['model'] + '. Check it against the order.')
     else:
         st.info('Review the model, steam supply and utility room side before selecting an exact VS08 model.')
-    st.button('Continue to model validation', on_click=navigate,
+    st.button(tr('Continue to model validation'), on_click=navigate,
               args=('Model validation', context['model']))
-    st.button('Derive order BOM from this checklist', type='primary', on_click=navigate_order_bom)
+    st.button(tr('Derive order BOM from this checklist'), type='primary', on_click=navigate_order_bom)
 
 
 def navigate(page, model=None):
@@ -211,8 +233,8 @@ def navigate_order_bom():
 def vs08_logic_page():
     from loris.vs08_logic import profiles, validate_configuration, checklist_configuration, STEAM
 
-    st.title('Validate a VS08 model')
-    st.write('Check the checklist features against the exact model code, then inspect the supporting BOM.')
+    st.title(tr('Validate a VS08 model'))
+    st.write(tr('Check the checklist features against the exact model code, then inspect the supporting BOM.'))
     try:
         data = profiles(ROOT)
     except (OSError, ValueError, KeyError) as exc:
@@ -226,7 +248,7 @@ def vs08_logic_page():
             st.warning('An exact supported model could not be established. Review the checklist and select the intended model below.')
     else:
         st.info('No checklist loaded. Enter the actual order features below to test a model.')
-    model = st.selectbox('Exact model', list(data), index=None if context else 0,
+    model = st.selectbox(tr('Exact model'), list(data), index=None if context else 0,
                          placeholder='Select the exact model', key='vs08_logic_model')
     if model is None:
         st.info('Resolve the checklist model or select the exact model to inspect.')
@@ -237,11 +259,11 @@ def vs08_logic_page():
                 if record else 'manual') + '_' + model
     def initial(options, value):
         return options.index(value) if value in options else None
-    doors = st.selectbox('Actual number of doors', [1, 2], index=initial([1, 2], context['doors'] if context else None),
+    doors = st.selectbox(tr('Actual number of doors'), [1, 2], index=initial([1, 2], context['doors'] if context else None),
                          placeholder='Select number of doors', key='logic_doors_' + identity)
-    steam = st.selectbox('Actual steam supply', list(STEAM), index=initial(list(STEAM), context['steam'] if context else None),
+    steam = st.selectbox(tr('Actual steam supply'), list(STEAM), index=initial(list(STEAM), context['steam'] if context else None),
                          placeholder='Select steam supply', format_func=lambda value: STEAM[value], key='logic_steam_' + identity)
-    side = st.selectbox('Actual utility room side', ['Right', 'Left'], index=initial(['Right', 'Left'], context['side'] if context else None),
+    side = st.selectbox(tr('Actual utility room side'), ['Right', 'Left'], index=initial(['Right', 'Left'], context['side'] if context else None),
                         placeholder='Select utility room side', key='logic_side_' + identity)
     missing = [label for label, value in [('Number of doors', doors), ('Steam supply', steam), ('Utility room side', side)] if value is None]
     if missing:
@@ -256,17 +278,17 @@ def vs08_logic_page():
     if p['alias_unconfirmed']:
         st.warning('VS080 is not a confirmed alias for VS08. A separate technical reference is required.')
     st.caption('This checks model features. Optional components, quantities and the complete configured BOM still require validation.')
-    st.button('Derive order BOM', type='primary', on_click=navigate_order_bom)
+    st.button(tr('Derive order BOM'), type='primary', on_click=navigate_order_bom)
     from loris.bom_view import vs08_catalog
     if model in vs08_catalog(ROOT)['models']:
-        st.button('Open matching BOM', on_click=navigate, args=('BOM explorer', model))
+        st.button(tr('Open matching BOM'), on_click=navigate, args=('BOM explorer', model))
     else:
         st.info('No exact-model master BOM is available for this model.')
     with st.expander('Model rules and source'):
         st.caption(p['source'])
         for check in p['checks']:
             st.write('- ' + check)
-    st.subheader('Evidence and open checks')
+    st.subheader(tr('Evidence and open checks'))
     cols = st.columns(3)
     cols[0].metric('Master positions in uploaded source', p['master_positions'])
     cols[1].metric('Historical orders', p['history_orders'])
@@ -291,11 +313,11 @@ def vs08_logic_page():
 def source_bom_page():
     from loris.bom_view import vs08_catalog, vs08_bom, bom_excel
 
-    st.title('Explore VS08 BOMs')
-    st.write('Inspect supplied order BOMs or the master scope, including alternatives.')
+    st.title(tr('Explore VS08 BOMs'))
+    st.write(tr('Inspect supplied order BOMs or the master scope, including alternatives.'))
     catalog = vs08_catalog(ROOT)
     record = st.session_state.get('active_review', {})
-    model = st.selectbox('Exact model', catalog['models'], index=None if record else 0,
+    model = st.selectbox(tr('Exact model'), catalog['models'], index=None if record else 0,
                          placeholder='Select the exact model', key='vs08_model')
     if model is None:
         st.warning('The active checklist model is unresolved. Select an exact model explicitly to browse references.')
@@ -315,7 +337,7 @@ def source_bom_page():
         del st.session_state['_checklist_source_pending']
     ocl_source = 'Derive from uploaded OCL'
     choices = [ocl_source] + sources if record and active_model == model else sources
-    selection = st.selectbox('BOM source', choices, index=None if source_key in st.session_state else choices.index(matches[0]) if len(matches) == 1 else choices.index(sources[1]) if available else choices.index(sources[0]),
+    selection = st.selectbox(tr('BOM source'), choices, index=None if source_key in st.session_state else choices.index(matches[0]) if len(matches) == 1 else choices.index(sources[1]) if available else choices.index(sources[0]),
                              key=f'vs08_source_{model}',
                              format_func=lambda value: 'Order ' + value if value not in (sources[0], ocl_source) else value)
     if selection == ocl_source:
@@ -326,7 +348,7 @@ def source_bom_page():
     st.warning(metadata['note'])
     st.metric('Positions in the full source', len(frame))
     st.caption('Downloads include every source position, quantity, unit, parent relationship and source reference.')
-    query = st.text_input('Search material or description', key='vs08_search')
+    query = st.text_input(tr('Search material or description'), key='vs08_search')
     visible = frame
     if query:
         visible = frame[frame.code.astype(str).str.contains(query, case=False, regex=False) |
@@ -334,19 +356,19 @@ def source_bom_page():
     st.dataframe(visible, hide_index=True, width='stretch', height=500)
     st.caption(f'{len(visible)} of {len(frame)} positions displayed. Downloads always contain the full scope.')
     name = f"{metadata['kind']}_{model}_{metadata['odp'] or 'MASTER'}"
-    st.download_button('Download BOM as Excel', bom_excel(metadata, frame), name + '.xlsx',
+    st.download_button(tr('Download BOM as Excel'), bom_excel(metadata, frame), name + '.xlsx',
                        mime='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
-    st.download_button('Download BOM as CSV', frame.to_csv(index=False, sep=';').encode('utf-8-sig'), name + '.csv', mime='text/csv')
+    st.download_button(tr('Download BOM as CSV'), frame.to_csv(index=False, sep=';').encode('utf-8-sig'), name + '.csv', mime='text/csv')
     if not available:
         st.info('No supplied order BOM is available for this exact model. The master scope is not a configured order BOM.')
     if record:
         st.button('Derive a new BOM from the uploaded OCL', type='primary', on_click=navigate_order_bom)
-    st.button('Validate this model', on_click=navigate, args=('Model validation', model))
+    st.button(tr('Validate this model'), on_click=navigate, args=('Model validation', model))
 
 
 def vs08_bom_page():
-    mode = st.radio('BOM workspace', ['Generate order BOM', 'Source BOMs'],
-                    index=0 if st.session_state.get('active_review') else 1, horizontal=True, key='bom_mode')
+    mode = st.radio(tr('BOM workspace'), ['Generate order BOM', 'Source BOMs'],
+                    index=0 if st.session_state.get('active_review') else 1, horizontal=True, key='bom_mode', format_func=tr)
     if mode == 'Generate order BOM':
         from loris.order_bom_ui import order_bom_page
         order_bom_page(ROOT, STORAGE)
@@ -362,8 +384,8 @@ st.sidebar.title('VS08 Validator')
 PAGES = ['Checklist review', 'Model validation', 'BOM explorer']
 if st.session_state.get('workspace') not in PAGES:
     st.session_state['workspace'] = PAGES[0]
-page = st.sidebar.radio('Workspace', PAGES, key='workspace')
-st.sidebar.caption('1. Review the checklist. 2. Validate the model. 3. Derive the order BOM.')
+page = st.sidebar.radio(tr('Workspace'), PAGES, key='workspace', format_func=tr)
+st.sidebar.caption(tr('1. Review the checklist. 2. Validate the model. 3. Derive the order BOM.'))
 if page == 'Checklist review':
     checklist()
 elif page == 'Model validation':
