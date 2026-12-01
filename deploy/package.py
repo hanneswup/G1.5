@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def sources():
-    files = [ROOT/'streamlit_app.py', ROOT/'.streamlit/config.toml']
+    files = [ROOT/'streamlit_app.py', ROOT/'.streamlit/config.toml', ROOT/'assets/steelcobelimed-logo.png']
     files += list((ROOT/'src/loris').glob('*.py'))
     files += [p for p in (ROOT/'deploy').glob('*') if p.is_file()]
     files += list((ROOT/'OCL Templates').glob('*.pdf'))

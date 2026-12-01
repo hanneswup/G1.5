@@ -16,10 +16,22 @@ from loris.deployment import upload_storage, require_access
 
 STORAGE = upload_storage(ROOT)
 st.set_page_config(page_title='G1.5 · Orderchecklist', page_icon='📋', layout='wide')
+st.logo(str(ROOT / 'assets' / 'steelcobelimed-logo.png'), size='large')
+st.markdown("""<style>
+[data-testid="stSidebar"] { background: #ffffff; border-right: 1px solid #dce8ee; }
+[data-testid="stSidebar"] h1, h1, h2, h3 { color: #064b79; }
+[data-testid="stMainBlockContainer"] { padding-top: 2rem; }
+.stButton button[kind="primary"], .stFormSubmitButton button[kind="primary"] {
+    background: linear-gradient(110deg, #00509b, #008e78); border: none; color: white;
+}
+.brand-rule { height: 5px; background: linear-gradient(90deg, #00509b, #00a078); border-radius: 3px; margin-bottom: 1.8rem; }
+</style>""", unsafe_allow_html=True)
 require_access(st)
 
 # Keep the selected language in the browser session, independently of the data.
 if 'language' not in st.session_state:
+    st.image(str(ROOT / 'assets' / 'steelcobelimed-logo.png'), width=420)
+    st.markdown('<div class="brand-rule"></div>', unsafe_allow_html=True)
     st.title('G1.5 Validator')
     st.subheader('Choose your language / Scegli la lingua')
     en, it = st.columns(2)
