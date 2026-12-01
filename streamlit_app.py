@@ -30,7 +30,6 @@ require_access(st)
 
 # Keep the selected language in the browser session, independently of the data.
 if 'language' not in st.session_state:
-    st.image(str(ROOT / 'assets' / 'steelcobelimed-logo.png'), width=420)
     st.markdown('<div class="brand-rule"></div>', unsafe_allow_html=True)
     st.title('G1.5 Validator')
     st.subheader('Choose your language / Scegli la lingua')
