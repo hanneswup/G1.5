@@ -1,0 +1,76 @@
+{
+  "inspected_files": [
+    {
+      "file": "00_INPUT Documents/OCL/OCL Master/Example Order Check List G2.pdf",
+      "sha256": "d719dfe32b56c3e004986e894800384b6b3a0e15846f88cb393286a840f62ba3",
+      "classification": "OCL template/reference; not an order BOM",
+      "identical_template": "OCL Templates/Example Order Check List G2.pdf",
+      "adds_order_evidence": false
+    },
+    {
+      "file": "00_INPUT Documents/OCL/OCL Master/VS 10 - Order Check  List.04 new.pdf",
+      "sha256": "cd1a26d650cad1378bd46a028eac8200ad2c9d55d5b6d537a73c5a9d948a1398",
+      "classification": "OCL template/reference; not an order BOM",
+      "identical_template": "OCL Templates/VS 10 - Order Check  List.04 new.pdf",
+      "adds_order_evidence": false
+    },
+    {
+      "file": "00_INPUT Documents/OCL/OCL Master/VS 12 - Order Check  List.04 new.pdf",
+      "sha256": "6ab10057e361f94272e1485e5de4af2a219e3075d5d25b50fe84bafe50a717e9",
+      "classification": "OCL template/reference; not an order BOM",
+      "identical_template": "OCL Templates/VS 12 - Order Check  List.04 new.pdf",
+      "adds_order_evidence": false
+    },
+    {
+      "file": "00_INPUT Documents/OCL/OCL Master/VS 12 H  - Order Check List.02 new.pdf",
+      "sha256": "806beba33260ca496b04d615b0c443632038bb88d6f93ea0e0bfa76ec7cabe2e",
+      "classification": "OCL template/reference; not an order BOM",
+      "identical_template": "OCL Templates/VS 12 H  - Order Check List.02 new.pdf",
+      "adds_order_evidence": false
+    },
+    {
+      "file": "00_INPUT Documents/OCL/OCL Master/VS 15 H  - Order Check List.02 new.pdf",
+      "sha256": "79cde77b5cd8e6123c1753da2b12eb84180b3ee281df58309679b58c018e5686",
+      "classification": "OCL template/reference; not an order BOM",
+      "identical_template": "OCL Templates/VS 15 H  - Order Check List.02 new.pdf",
+      "adds_order_evidence": false
+    },
+    {
+      "file": "00_INPUT Documents/OCL/OCL Master/VS 18 H  - Order Check List.02 new.pdf",
+      "sha256": "1d4fd0caed6f1dbf22226cf04330eea9c5b93784b9f72adae90c21a2e9d8f89e",
+      "classification": "OCL template/reference; not an order BOM",
+      "identical_template": "OCL Templates/VS 18 H  - Order Check List.02 new.pdf",
+      "adds_order_evidence": false
+    },
+    {
+      "file": "00_INPUT Documents/OCL/OCL Master/VS 3 - Order Check List.04 new.pdf",
+      "sha256": "5106068f78072c387db5a7c4213d2b6ec23e4b9c1ece67874fd424f531441cf5",
+      "classification": "OCL template/reference; not an order BOM",
+      "identical_template": "OCL Templates/VS 3 - Order Check List.04 new.pdf",
+      "adds_order_evidence": false
+    },
+    {
+      "file": "00_INPUT Documents/OCL/OCL Master/VS 4 - Order Check List.04 new.pdf",
+      "sha256": "c6055d6eafb2d10cd933c66905a0bfbfbddb694c2210bf9aee141202c56a6013",
+      "classification": "OCL template/reference; not an order BOM",
+      "identical_template": "OCL Templates/VS 4 - Order Check List.04 new.pdf",
+      "adds_order_evidence": false
+    },
+    {
+      "file": "00_INPUT Documents/OCL/OCL Master/VS 6 - Order Check  List.04 new.pdf",
+      "sha256": "4121cf0f496e140a4ffb42e0469544f9039f8e84074c873693fd469d0737f3f6",
+      "classification": "OCL template/reference; not an order BOM",
+      "identical_template": "OCL Templates/VS 6 - Order Check  List.04 new.pdf",
+      "adds_order_evidence": false
+    },
+    {
+      "file": "00_INPUT Documents/OCL/OCL Master/VS 8 - Order Check  List.04 new.pdf",
+      "sha256": "3be6448197f0cf05ddb1067ea04afc5473f65c0221214ab05629e39c0d178977",
+      "classification": "OCL template/reference; not an order BOM",
+      "identical_template": "OCL Templates/VS 8 - Order Check  List.04 new.pdf",
+      "adds_order_evidence": false
+    }
+  ],
+  "identical_templates": 10,
+  "new_order_evidence": 0
+}

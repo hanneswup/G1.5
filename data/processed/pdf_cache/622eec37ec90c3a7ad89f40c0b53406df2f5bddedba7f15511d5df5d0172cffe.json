@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/21000222_21-000061_21000644.pdf",
+  "sha256": "622eec37ec90c3a7ad89f40c0b53406df2f5bddedba7f15511d5df5d0172cffe",
+  "pages": 4,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "# 21000222_21-000061_21000644\n\nQuelle: 21000222_21-000061_21000644.pdf\n\n> Automatische Texterkennung; Lesereihenfolge und Tabellen können vom PDF abweichen.\n\n## Seite 1\n\nORDERCHECKLIST\nREV.01\nSteamsterilizersVsline\n22/12/2016\nORADulklI A AI DE PoYLInIc\nCustomer detail-Cliente\nCustomername\nPurchaseOrderNr.\nDate\nDR.ABDUL-AZIZ A-AIAJ1\nNr.Ordine\nCliente\nData\nProject Reference\nRequireShipmentDate\nOLAyARIYDH K.S.A.\nRiferimentoprogetto\nData di consegna\nSterilizerModel-Modellosterilizzatore\nModel\nNumberofdoors\nModello VS4\nor\nNumero di porte\nPowerSupply-Tipologiadi alimentazione\nSteamfeeding system\nSistema di alimentazione\nEN\nE/l\nifcustomconfiguration,pleasespecify\nspecificare la soluzione personalizzata\nElectrical connection\n400V50Hz3~+PE\n400V60Hz3~+PE\nCollegamentoelettrico\nifotherconfiguration,pleasespecify\nspecificare la soluzione personalizzata\nService Area\nLeft/Sx\nRight/Dx\nVanotecnico\nor\nOperator panel language setting\nUsermanual language\nLingua pannellodi controllo\nLingua manuale operatore\nUtility Connections-Allacciamenti\nFrom thetop\nFromthebottom\nDall'alto\nDalbasso\nElectricalconnection\nAllacciamentoelettrico\nor\nWaterconnections\nSoftenedTapwaterforthevacuumpump\n*conn.0\nh/2\nAllacciamentiidnici\nAcquaaddolcitaperlapompadelvuoto\n*のConn.\nor\n*conn.\nROorDIwaterforthesteamgenerator\n6/2\n* Conn.\nPeril generatore di vapore\nor\nSteamconnection(forallmodelsexceptforEversions)\n*conn.0\nAllacciamento vapore (pertutti imodelli ad esclusionedelle versioni E)\n*の Conn.\nor\nCompressed air connection\nAllacciamentoanacompressa\nor\nDrain connection\nConn.0\n50inm\nAllacciamento scarico\npoeS.PioTng\n*のConn.\n\n",
+  "format_method": "markdown_fallback",
+  "error": "",
+  "ocl_format": "old"
+}

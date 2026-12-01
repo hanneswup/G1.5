@@ -1,0 +1,1079 @@
+{
+  "id": "821144e00c5a4e018189cedb6f064a0b",
+  "filename": "OCL 551-26_26001525.pdf",
+  "sha256": "93429831d0d4a9aac469c71bc39a6ef9310a0cc322815c97562e49431879a0dc",
+  "pages": 10,
+  "ocl_format": "flat_rev04",
+  "model": "VS 4/1",
+  "fields": [
+    {
+      "field": "unit_model",
+      "semantic_key": "unit_model",
+      "value": "VS 4/1",
+      "raw_value": "VS 4/1",
+      "form_name": "unit_model",
+      "label": "Unit Model",
+      "category": "Base unit",
+      "page": 1,
+      "widget_rect": null,
+      "selection_state": "Value provided",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "Selected model checkbox; no default from the printed model list."
+    },
+    {
+      "field": "destination_country",
+      "semantic_key": "destination_country",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "destination_country",
+      "label": "Destination Country",
+      "category": "Order specification",
+      "page": 1,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "Bounded entry below Destination country:"
+    },
+    {
+      "field": "installation_country",
+      "semantic_key": "installation_country",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "installation_country",
+      "label": "Installation Country",
+      "category": "Order specification",
+      "page": 1,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "Bounded entry below Installation country"
+    },
+    {
+      "field": "packaging",
+      "semantic_key": "packaging",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "packaging",
+      "label": "Packaging",
+      "category": "Order specification",
+      "page": 1,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "Bounded entry below Packaging:"
+    },
+    {
+      "field": "control_panel_language",
+      "semantic_key": "control_panel_language",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "control_panel_language",
+      "label": "Control Panel Language",
+      "category": "Order specification",
+      "page": 1,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "Bounded entry below Control panel Language:"
+    },
+    {
+      "field": "order_date",
+      "semantic_key": "order_date",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "order_date",
+      "label": "Order Date",
+      "category": "Order specification",
+      "page": 1,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "Bounded entry below Date:"
+    },
+    {
+      "field": "transport_method",
+      "semantic_key": "transport_method",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "transport_method",
+      "label": "Transport Method",
+      "category": "Order specification",
+      "page": 1,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "Bounded entry below Transport method:"
+    },
+    {
+      "field": "steam_feeding",
+      "semantic_key": "steam_feeding",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "steam_feeding",
+      "label": "Steam Feeding",
+      "category": "Technical specification",
+      "page": 2,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "5 boxes; states: Not selected, Unknown, Not selected, Not selected, Not selected"
+    },
+    {
+      "field": "technical_area",
+      "semantic_key": "technical_area",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "technical_area",
+      "label": "Technical Area",
+      "category": "Technical specification",
+      "page": 2,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "2 boxes; states: Not selected, Not selected"
+    },
+    {
+      "field": "generator_purge",
+      "semantic_key": "generator_purge",
+      "value": "Not included",
+      "raw_value": "Not included",
+      "form_name": "generator_purge",
+      "label": "Generator Purge",
+      "category": "Technical specification",
+      "page": 2,
+      "widget_rect": null,
+      "selection_state": "Value provided",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "2 boxes; states: Selected, Not selected"
+    },
+    {
+      "field": "prion_cycle",
+      "semantic_key": "prion_cycle",
+      "value": "Not included",
+      "raw_value": "Not included",
+      "form_name": "prion_cycle",
+      "label": "Prion Cycle",
+      "category": "Technical specification",
+      "page": 2,
+      "widget_rect": null,
+      "selection_state": "Value provided",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "2 boxes; states: Selected, Not selected"
+    },
+    {
+      "field": "altitude",
+      "semantic_key": "altitude",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "altitude",
+      "label": "Altitude",
+      "category": "Technical specification",
+      "page": 2,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "2 boxes; states: Unknown, Not selected"
+    },
+    {
+      "field": "network_connection",
+      "semantic_key": "network_connection",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "network_connection",
+      "label": "Network Connection",
+      "category": "Raw / administrative",
+      "page": 2,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "2 boxes; states: Unknown, Selected"
+    },
+    {
+      "field": "softened_water",
+      "semantic_key": "softened_water",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "softened_water",
+      "label": "Softened Water",
+      "category": "Technical specification",
+      "page": 2,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "2 boxes; states: Unknown, Selected"
+    },
+    {
+      "field": "generator_water_position",
+      "semantic_key": "generator_water_position",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "generator_water_position",
+      "label": "Generator Water Position",
+      "category": "Raw / administrative",
+      "page": 2,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "2 boxes; states: Unknown, Selected"
+    },
+    {
+      "field": "blow_off_collection",
+      "semantic_key": "blow_off_collection",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "blow_off_collection",
+      "label": "Blow Off Collection",
+      "category": "Technical specification",
+      "page": 3,
+      "widget_rect": null,
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "3 boxes; states: Unknown, Unknown, Unknown"
+    },
+    {
+      "field": "visual_level",
+      "semantic_key": "visual_level",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "visual_level",
+      "label": "Visual water level check for steam generator by glass gauge",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.6799925,
+        233.75999075000004,
+        495.48001124999996,
+        248.40000499999996
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA0105 Visual water level check for steam generator by glass gauge\nSTRUCTURAL MACHINE CONFIGURATION"
+    },
+    {
+      "field": "catalogue_HVDA0101",
+      "semantic_key": "catalogue_HVDA0101",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "catalogue_HVDA0101",
+      "label": "E - Electrical functioning - generator without water level indicator",
+      "category": "Raw / administrative",
+      "page": 4,
+      "widget_rect": [
+        481.43998725,
+        174.95999525000002,
+        495.7200165,
+        189.35999300000003
+      ],
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA0101 E - Electrical functioning - generator without water level indicator"
+    },
+    {
+      "field": "catalogue_HVDA0102",
+      "semantic_key": "catalogue_HVDA0102",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "catalogue_HVDA0102",
+      "label": "I - Indirect steam functioning - generator without water level indicator",
+      "category": "Raw / administrative",
+      "page": 4,
+      "widget_rect": [
+        481.43998725,
+        190.0799975,
+        495.7200165,
+        204.36000424999997
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA0102 I - Indirect steam functioning - generator without water level indicator"
+    },
+    {
+      "field": "catalogue_HVDA0103",
+      "semantic_key": "catalogue_HVDA0103",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "catalogue_HVDA0103",
+      "label": "E/V - Combined functioning: Electrical/Clean steam - generator without water level indicator",
+      "category": "Raw / administrative",
+      "page": 4,
+      "widget_rect": [
+        481.43998725,
+        204.24000124999998,
+        495.7200165,
+        218.51998475000005
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA0103 E/V - Combined functioning: Electrical/Clean steam - generator without water level indicator"
+    },
+    {
+      "field": "catalogue_HVDA0104",
+      "semantic_key": "catalogue_HVDA0104",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "catalogue_HVDA0104",
+      "label": "E/I -Combined functioning: Electrical/Indirect steam-generator without water level indicator",
+      "category": "Raw / administrative",
+      "page": 4,
+      "widget_rect": [
+        481.43998725,
+        219.119999,
+        495.7200165,
+        233.40000499999996
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA0104 E/I -Combined functioning: Electrical/Indirect steam-generator without water level indicator"
+    },
+    {
+      "field": "eco2",
+      "semantic_key": "eco2",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "eco2",
+      "label": "ECO 2 Water saving system - connection to closed loop chilled water system required",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        264.119999,
+        495.83999625,
+        278.40000499999996
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1000 ECO 2 Water saving system - connection to closed loop chilled water system required"
+    },
+    {
+      "field": "jacket_316l",
+      "semantic_key": "jacket_316l",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "jacket_316l",
+      "label": "Chamber jacket made of stainless steel 316 L",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        278.999996,
+        495.83999625,
+        293.28000275
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1001 Chamber jacket made of stainless steel 316 L"
+    },
+    {
+      "field": "vessel_316ti",
+      "semantic_key": "vessel_316ti",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "vessel_316ti",
+      "label": "Chamber, jacket and doors made of stainless steel 316Ti",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        307.91999450000003,
+        495.83999625,
+        322.2000005
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1003 Chamber, jacket and doors made of stainless steel 316Ti"
+    },
+    {
+      "field": "catalogue_HVDA1004",
+      "semantic_key": "catalogue_HVDA1004",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "catalogue_HVDA1004",
+      "label": "Chamber equipped with 2 extractable shelves",
+      "category": "Raw / administrative",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        322.79999150000003,
+        495.83999625,
+        337.0799975
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1004 Chamber equipped with 2 extractable shelves"
+    },
+    {
+      "field": "catalogue_HVDA1005",
+      "semantic_key": "catalogue_HVDA1005",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "catalogue_HVDA1005",
+      "label": "Set up for controlling a loading or unloading conveyor - needs to be ordered every time the sterilizer is",
+      "category": "Raw / administrative",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        348.48000725,
+        495.83999625,
+        362.75999075000004
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1005 Set up for controlling a loading or unloading conveyor - needs to be ordered every time the sterilizer is\nequipped or is foreseen to be equipped with a conveyor(s). Specify in order check list if on loading or unloading\nside or both"
+    },
+    {
+      "field": "polishing",
+      "semantic_key": "polishing",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "polishing",
+      "label": "Chamber and doors polish finishing",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        293.879993,
+        495.83999625,
+        308.15999975
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1002 Chamber and doors polish finishing"
+    },
+    {
+      "field": "catalogue_HVDA1006",
+      "semantic_key": "catalogue_HVDA1006",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "catalogue_HVDA1006",
+      "label": "Air differential seal - on unloading side only. When the air differential seal is needed on loading side, the",
+      "category": "Raw / administrative",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        381.71998925,
+        495.83999625,
+        395.999996
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1006 Air differential seal - on unloading side only. When the air differential seal is needed on loading side, the\nchamber of the sterilizer must be turned around 180 degrees. Then the unloading side becomes the\nmaintenance side and an additional touch screen must be ordered on the new unloading side\nMACHINE CONNECTIONS"
+    },
+    {
+      "field": "pressure_reducer",
+      "semantic_key": "pressure_reducer",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "pressure_reducer",
+      "label": "Pressure reducer for indirect steam (\"I\" , \"E/I\" version) - to meet fluid specification parameters of the",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        426.24000125000003,
+        495.83999625,
+        440.400005
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1007 Pressure reducer for indirect steam (\"I\" , \"E/I\" version) - to meet fluid specification parameters of the\nautoclave"
+    },
+    {
+      "field": "clean_steam_reducer",
+      "semantic_key": "clean_steam_reducer",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "clean_steam_reducer",
+      "label": "Pressure reducer for clean steam (\"V\", \"E/V\" version) - to meet fluid specification parameters of the",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        447.35998099999995,
+        495.83999625,
+        461.51998475000005
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1008 Pressure reducer for clean steam (\"V\", \"E/V\" version) - to meet fluid specification parameters of the\nautoclave\nPROCESS QUALITY"
+    },
+    {
+      "field": "ir_sensor",
+      "semantic_key": "ir_sensor",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "ir_sensor",
+      "label": "4D IR SENSOR - complete system for monitoring steam saturation & penetration of every sterilization cycle,",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        492.599987,
+        495.83999625,
+        506.88001625
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1010 4D IR SENSOR - complete system for monitoring steam saturation & penetration of every sterilization cycle,\nit does not need any other predisposition. The automatic performance of the heating, leak test and B&D test\nrequires the Autostart function option"
+    },
+    {
+      "field": "ir_sensor_setup",
+      "semantic_key": "ir_sensor_setup",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "ir_sensor_setup",
+      "label": "Set up for 4D IR SENSOR - predisposition for future installation",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        518.400005,
+        495.83999625,
+        532.56000875
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1011 Set up for 4D IR SENSOR - predisposition for future installation"
+    },
+    {
+      "field": "thermocouple_fitting",
+      "semantic_key": "thermocouple_fitting",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "thermocouple_fitting",
+      "label": "Thermocouple fitting",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        533.51998475,
+        495.83999625,
+        547.6799885
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1012 Thermocouple fitting"
+    },
+    {
+      "field": "steam_quality_pipework",
+      "semantic_key": "steam_quality_pipework",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "steam_quality_pipework",
+      "label": "Pipework for testing clean steam quality - in compliance with EN 285",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.43998725,
+        548.6400110000001,
+        495.7200165,
+        562.9199945
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1013 Pipework for testing clean steam quality - in compliance with EN 285"
+    },
+    {
+      "field": "degassing",
+      "semantic_key": "degassing",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "degassing",
+      "label": "Degassing system for process water- on top of the autoclave, exceeding standard height",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        563.999996,
+        495.83999625,
+        578.15999975
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1014 Degassing system for process water- on top of the autoclave, exceeding standard height"
+    },
+    {
+      "field": "air_detector",
+      "semantic_key": "air_detector",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "air_detector",
+      "label": "Automatic air detector system - according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. The",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        581.999996,
+        495.83999625,
+        596.2799795000001
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1015 Automatic air detector system - according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. The\nsystem allows also manual operation\nCONTROL OPTIONS"
+    },
+    {
+      "field": "unloading_hmi",
+      "semantic_key": "unloading_hmi",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "unloading_hmi",
+      "label": "7” touch screen HMI - on unloading side. Slave screen, with extended functionality (open/close door, cycles",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        622.800014,
+        495.83999625,
+        636.96001775
+      ],
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1016 7” touch screen HMI - on unloading side. Slave screen, with extended functionality (open/close door, cycles\nselection, run cycles, alarms management)"
+    },
+    {
+      "field": "autostart",
+      "semantic_key": "autostart",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "autostart",
+      "label": "Autostart function option - automatic timer function for heating up steam generator and chamber. When",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        648.96001775,
+        495.83999625,
+        663.24000125
+      ],
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1017 Autostart function option - automatic timer function for heating up steam generator and chamber. When\nthe autoclave is warmed up, the function can automatically run a Bowie&Dick test cycle (according to machine\noption configuration i.e. 4DIR Sensor)"
+    },
+    {
+      "field": "acoustic_signal",
+      "semantic_key": "acoustic_signal",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "acoustic_signal",
+      "label": "Acoustic signal for \"End cycle\" and in case of alarms",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        674.51998475,
+        495.83999625,
+        688.6799885
+      ],
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1018 Acoustic signal for \"End cycle\" and in case of alarms"
+    },
+    {
+      "field": "ups",
+      "semantic_key": "ups",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "ups",
+      "label": "UPS - Uninterruptible power supply",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        689.75999075,
+        495.83999625,
+        704.03997425
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1019 UPS - Uninterruptible power supply"
+    },
+    {
+      "field": "alarm_contacts",
+      "semantic_key": "alarm_contacts",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "alarm_contacts",
+      "label": "Potential free contacts for alarms - connected to machine status: in cycle, cycle completed, in alarm",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.199982,
+        703.800014,
+        495.83999625,
+        718.0799975
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1020 Potential free contacts for alarms - connected to machine status: in cycle, cycle completed, in alarm"
+    },
+    {
+      "field": "catalogue_HVDA1021",
+      "semantic_key": "catalogue_HVDA1021",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "catalogue_HVDA1021",
+      "label": "Barcode handscanner - for operator and loading rack identification (loading rack identification can be",
+      "category": "Raw / administrative",
+      "page": 4,
+      "widget_rect": [
+        481.6799925,
+        724.199978,
+        495.35998499999994,
+        738.599987
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1021 Barcode handscanner - for operator and loading rack identification (loading rack identification can be\nconnected to a program number)"
+    },
+    {
+      "field": "technical_gauges",
+      "semantic_key": "technical_gauges",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "technical_gauges",
+      "label": "Technical area's gauges set + door closing warning buzzer - for C14 compliance - according to HTM 01-",
+      "category": "Product feature",
+      "page": 4,
+      "widget_rect": [
+        481.6799925,
+        748.199978,
+        495.35998499999994,
+        762.48000725
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1022 Technical area's gauges set + door closing warning buzzer - for C14 compliance - according to HTM 01-\n01 for Australia, Canada, Ireland, Norway, UK."
+    },
+    {
+      "field": "independent_recorder",
+      "semantic_key": "independent_recorder",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "independent_recorder",
+      "label": "Independent recorder with temperature and pressure probes and display - for C14 compliance -",
+      "category": "Product feature",
+      "page": 5,
+      "widget_rect": [
+        483.599991,
+        134.27999075000002,
+        497.2799835,
+        148.5599975
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1023 Independent recorder with temperature and pressure probes and display - for C14 compliance -\naccording to HTM 01-01for Australia, Canada, Ireland, Norway, UK."
+    },
+    {
+      "field": "catalogue_HVDA1024",
+      "semantic_key": "catalogue_HVDA1024",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "catalogue_HVDA1024",
+      "label": "Set up for independent recorder, temperature and pressure probes - for C14 compliance - according",
+      "category": "Raw / administrative",
+      "page": 5,
+      "widget_rect": [
+        483.599991,
+        156.24000124999998,
+        497.2799835,
+        170.639999
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1024 Set up for independent recorder, temperature and pressure probes - for C14 compliance - according\nto HTM 01-01for Australia, Canada, Ireland, Norway, UK.\nFURTHER OPTIONS"
+    },
+    {
+      "field": "side_paneling",
+      "semantic_key": "side_paneling",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "side_paneling",
+      "label": "Right and left side paneling",
+      "category": "Product feature",
+      "page": 5,
+      "widget_rect": [
+        483.599991,
+        191.999996,
+        497.2799835,
+        206.40000499999996
+      ],
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1025 Right and left side paneling"
+    },
+    {
+      "field": "back_paneling",
+      "semantic_key": "back_paneling",
+      "value": "Unknown",
+      "raw_value": "Unknown",
+      "form_name": "back_paneling",
+      "label": "Back paneling - single door version only",
+      "category": "Product feature",
+      "page": 5,
+      "widget_rect": [
+        483.599991,
+        207.24000124999998,
+        497.2799835,
+        221.63998775000005
+      ],
+      "selection_state": "Unknown",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1026 Back paneling - single door version only"
+    },
+    {
+      "field": "floor_anchoring",
+      "semantic_key": "floor_anchoring",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "floor_anchoring",
+      "label": "Floor anchoring",
+      "category": "Product feature",
+      "page": 5,
+      "widget_rect": [
+        483.599991,
+        221.75999075000004,
+        497.2799835,
+        236.15999975
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1027 Floor anchoring"
+    },
+    {
+      "field": "shipping_disassembly",
+      "semantic_key": "shipping_disassembly",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "shipping_disassembly",
+      "label": "Disassembling VS for internal transport on site (total width 1000mm)-Components attached for safe",
+      "category": "Product feature",
+      "page": 5,
+      "widget_rect": [
+        483.599991,
+        252.59998700000006,
+        497.2799835,
+        266.999996
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1028 Disassembling VS for internal transport on site (total width 1000mm)-Components attached for safe\nexternal transport. Total width reduced to 1000 mm by separating the doors and part of the frame/piping\n(estimated onsite further disassembling an hour and reassembling time approx. ½ day, to be calculated by\nlocal service/installation team) (not available for VS 3 models)"
+    },
+    {
+      "field": "shipping_disassembly_HVDA1029",
+      "semantic_key": "shipping_disassembly_HVDA1029",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "shipping_disassembly_HVDA1029",
+      "label": "Disassembling VS for internal transport on site (total width 915mm) - Components attached for safe",
+      "category": "Raw / administrative",
+      "page": 5,
+      "widget_rect": [
+        483.599991,
+        294.59998700000006,
+        497.2799835,
+        308.999996
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1029 Disassembling VS for internal transport on site (total width 915mm) - Components attached for safe\nexternal transport. Total width reduced to 915 mm by separating the doors, part of the frame/piping and door\nmechanism (estimated onsite further disassembling an hour and reassembling time approx. 1 day, to be\ncalculated by local service/installation team)"
+    },
+    {
+      "field": "drip_tray",
+      "semantic_key": "drip_tray",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "drip_tray",
+      "label": "Stainless steel base tray for water dripping containment",
+      "category": "Product feature",
+      "page": 5,
+      "widget_rect": [
+        483.599991,
+        323.63998775000005,
+        497.51998875000004,
+        337.91999450000003
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "HVDA1030 Stainless steel base tray for water dripping containment\nNTS\nDescription. For detailed description refer to product technical documents on website reserved area."
+    },
+    {
+      "field": "thermocouple_fitting_99F95806800",
+      "semantic_key": "thermocouple_fitting_99F95806800",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "thermocouple_fitting_99F95806800",
+      "label": "Thermocouple fitting",
+      "category": "Raw / administrative",
+      "page": 5,
+      "widget_rect": [
+        481.3200075,
+        397.07999750000005,
+        495.35998499999994,
+        411.11997575000004
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "99F95806800 Thermocouple fitting\nDescription. For detailed description refer to product technical documents on website reserved area."
+    },
+    {
+      "field": "consumables",
+      "semantic_key": "consumables",
+      "value": "Not selected",
+      "raw_value": "Not selected",
+      "form_name": "consumables",
+      "label": "Consumables start-up kit - SteelcoSure indicators: N° 40 SteelcoSure",
+      "category": "Order specification",
+      "page": 5,
+      "widget_rect": [
+        481.3200075,
+        465.11997575000004,
+        495.35998499999994,
+        479.15999975
+      ],
+      "selection_state": "Not selected",
+      "source_method": "flattened_vector_and_text",
+      "evidence": "99F95814800 Consumables start-up kit - SteelcoSure indicators: N° 40 SteelcoSure\nBowie&Dick tests + N° 2 door gaskets + N° 1 air break filter"
+    }
+  ],
+  "warnings": [
+    "Flattened Rev.04 checklist: vector/text extraction only; review all values. Image-only or outlined text cannot be read automatically.",
+    "Blank template reference: VS 4 - Order Check List.04 new.pdf (SHA-256 c6055d6eafb2d10cd933c66905a0bfbfbddb694c2210bf9aee141202c56a6013). Pre-existing template marks are not customer selections.",
+    "Page 2: mark already present or unclear in blank template; not accepted as a customer selection.",
+    "Page 3: mark already present or unclear in blank template; not accepted as a customer selection.",
+    "Page 4: mark already present or unclear in blank template; not accepted as a customer selection."
+  ],
+  "first_page_text": "Order check list VS 4  \nSTEELCO S.p.A \nVia Balegante 27 - 31039 RIESE PIO X (TV) \nTel. 0039 0423 7561 - Fax 0039 0423 755528 - www.steelcogroup.com - e-mail: info@steelcogroup.com \nCapitale sociale Euro 3.000.000,00 iv - C.F./P.IVA e Numero Registro Imprese di Treviso: 04311220265 - REA TV 339832 \nRev.04 \nDocument filled in by: Customer name: Project Reference & Location:\nDelivery address: Transport method: Order number:  Date:\nRequested Delivery date: \nVS 4 – models\nSteam sterilizing autoclaves \nStandard configuration: \nItem List Price €\nSingle door version \nVS 4/1  clean steam functioning (V) HVDA0000 \nDouble door version \nVS 4/2  clean steam functioning (V) HVDA0001 \nQuantity: \nelectrical connection 400V\n3 +N 50Hz\n(for alternative electrical\nconnections prices on request)\n fully assembled (total width\n1250mm)\n ECO 1 water saving\nconfiguration\n 7” touch screen HMI (on\nloading side only)\n printer on loading side\n blow off lines of the safety\nvalves collected (to specify if\nbelow or above)\n chamber gaskets inflated by\nsteam\nloading side paneling (loading\nand back side paneling on \ndouble door models) \nDestination country: \nPackaging: \nControl panel Language: \nInstallation country* \n*subject to verification of commercial agreements and product \nregistrations. Version for installation in Russian Federation are equipped \nwith ø 100 mm pressure gauges. \nUser manual language: \n",
+  "status": "review_required",
+  "extraction_version": 4,
+  "template_reference": {
+    "filename": "VS 4 - Order Check List.04 new.pdf",
+    "sha256": "c6055d6eafb2d10cd933c66905a0bfbfbddb694c2210bf9aee141202c56a6013",
+    "support": "Rev.04 vector/text review"
+  },
+  "raw_form_fields": {},
+  "source_standard_configuration": "",
+  "commercial_assessment": {
+    "model": "VS 4/1",
+    "suggestions": [
+      {
+        "field": "unit_model",
+        "selected_value": "VS 4/1",
+        "description": "VS 4/1",
+        "commercial_code": "HVDA0000",
+        "sap_sales_material": "1109092",
+        "model": "VS 4/1",
+        "reference_status": "REFERENCE MATCH - NOT APPROVED",
+        "review_basis": "Extracted; not confirmed",
+        "catalogue_revision": "2026 / Rev.25",
+        "workbook_scope": "not dependant",
+        "workbook_evidence": "K-VS-412-G1-5.xlsx / Sales options Vertical G1.5 / row 4",
+        "pdf_evidence": "Pricelist VS 1.5.pdf / page 2 / VS 4",
+        "include_when": "not dependant",
+        "exclude_when": "",
+        "notes": ""
+      }
+    ],
+    "gaps": [
+      {
+        "field": "steam_feeding",
+        "detail": "Steam supply alternative is unknown."
+      },
+      {
+        "field": "technical_area",
+        "detail": "Technical selection \"Unknown\" retained; no individual commercial code or engineering BOM rule supplied."
+      },
+      {
+        "field": "generator_purge",
+        "detail": "Technical selection \"Not included\" retained; no individual commercial code or engineering BOM rule supplied."
+      },
+      {
+        "field": "prion_cycle",
+        "detail": "Technical selection \"Not included\" retained; no individual commercial code or engineering BOM rule supplied."
+      },
+      {
+        "field": "altitude",
+        "detail": "Technical selection \"Unknown\" retained; no individual commercial code or engineering BOM rule supplied."
+      },
+      {
+        "field": "softened_water",
+        "detail": "Technical selection \"Unknown\" retained; no individual commercial code or engineering BOM rule supplied."
+      },
+      {
+        "field": "blow_off_collection",
+        "detail": "Technical selection \"Unknown\" retained; no individual commercial code or engineering BOM rule supplied."
+      },
+      {
+        "field": "unloading_hmi",
+        "detail": "No confirmed selected state; no commercial code derived."
+      },
+      {
+        "field": "autostart",
+        "detail": "No confirmed selected state; no commercial code derived."
+      },
+      {
+        "field": "acoustic_signal",
+        "detail": "No confirmed selected state; no commercial code derived."
+      },
+      {
+        "field": "side_paneling",
+        "detail": "No confirmed selected state; no commercial code derived."
+      },
+      {
+        "field": "back_paneling",
+        "detail": "No confirmed selected state; no commercial code derived."
+      }
+    ],
+    "door_configuration": "Single door",
+    "capacity_stu": "4",
+    "source_standard_configuration": "",
+    "catalogue_standard_configuration": [
+      {
+        "family": "VS 4",
+        "page": 2,
+        "text": "• electrical connection 400V 3∿ 50Hz \n(for alternative electrical connections prices on request) \n• fully assembled (total width 1250mm) \n• ECO 1 water saving configuration \n• 7” touch screen HMI (on loading side only) \n• printer on loading side \n• blow off lines of the safety valves collected (to specify if below or above) \n• chamber gaskets inflated by steam \n• loading side paneling (loading and back side paneling on double door models) \n• water pressure switches for incoming water lines \nNot including: loading rack",
+        "source_file": "Pricelist VS 1.5.pdf",
+        "catalogue_revision": "2026 / Rev.25"
+      }
+    ],
+    "source_conflicts": [
+      {
+        "commercial_code": "HVDA0109",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 8/1 / VS 8/2",
+        "pricelist_scope": "VS 6",
+        "workbook_row": "23",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "8"
+      },
+      {
+        "commercial_code": "HVDA0113",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 10/1 / VS 10/2",
+        "pricelist_scope": "VS 8",
+        "workbook_row": "26",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "14"
+      },
+      {
+        "commercial_code": "HVDA0114",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 10/1 / VS 10/2",
+        "pricelist_scope": "VS 8",
+        "workbook_row": "27",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "14"
+      }
+    ],
+    "version_warning": "The reference catalogue is valid 16 February–31 December 2026. Matches are reference suggestions, not a verified historical configuration.",
+    "bom_gaps": [
+      {
+        "commercial_code": "HVDA0000",
+        "description": "VS 4/1",
+        "sap_sales_material": "1109092",
+        "technical_component": "",
+        "quantity": "",
+        "status": "UNRESOLVED - engineering BOM relationship missing"
+      }
+    ],
+    "bom_status": "NOT READY - technical mapping and quantities not approved"
+  }
+}

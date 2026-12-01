@@ -1,0 +1,29 @@
+{
+  "model": "VS080NED",
+  "doors": 1,
+  "steam": "E",
+  "steam_description": "Internal electric steam generator",
+  "side": "Right",
+  "alias_unconfirmed": true,
+  "source": "VS08/VS08.xlsx, sheet Legende, rows 14-22",
+  "checks": [
+    "Number of doors must be 1.",
+    "Steam supply must match: Internal electric steam generator.",
+    "Utility room must be on the right side.",
+    "Use the exact model only; check quantities and parent positions separately.",
+    "Check options, connection routing, voltage and revision against the order."
+  ],
+  "master_positions": 0,
+  "root_present": false,
+  "history_orders": 0,
+  "history_rows": 0,
+  "history_nonpositive": 0,
+  "orders": [],
+  "findings": [
+    "No exact-model master positions are available in the uploaded file.",
+    "The additional zero and equivalence to VS08 are unconfirmed.",
+    "Optional-position conditions and an independent expected BOM still require confirmation."
+  ],
+  "material_candidates": [],
+  "next_step": "Obtain an exact-model reference and confirm the code meaning."
+}

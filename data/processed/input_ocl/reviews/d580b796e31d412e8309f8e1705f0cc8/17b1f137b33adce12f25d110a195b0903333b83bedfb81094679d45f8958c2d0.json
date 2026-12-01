@@ -1,0 +1,3153 @@
+{
+  "file": "source.pdf",
+  "sha256": "17b1f137b33adce12f25d110a195b0903333b83bedfb81094679d45f8958c2d0",
+  "pages": 6,
+  "fields": {
+    "Button1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text1": {
+      "/V": "Alan Delgado",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text3": {
+      "/V": "Stock 2026",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text4": {
+      "/V": "Mexico city",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text5": {
+      "/V": "01-2026",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Datum6_af_date": {
+      "/V": "27/01/2026",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Dropdown7": {
+      "/V": "Sea",
+      "/DV": "Truck (Standard)",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Truck (Standard)",
+        "Air",
+        "Sea"
+      ],
+      "/Opt": [
+        "Truck (Standard)",
+        "Air",
+        "Sea"
+      ]
+    },
+    "Datum9_af_date": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text2": {
+      "/V": "Steelco Mex",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box7": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box7.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box7.0.0": {
+      "/V": "/Off",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box7.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box7.1.0": {
+      "/V": "/Ja",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Text8": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text8.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text8.1": {
+      "/V": "52900",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text10": {
+      "/V": "5",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text13": {
+      "/V": "Mexico",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Dropdown15": {
+      "/V": "Spanish",
+      "/DV": "English",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Chinese",
+        "Croatian",
+        "Danish",
+        "Dutch",
+        "English",
+        "Finnish",
+        "French",
+        "German",
+        "Italian",
+        "Polish",
+        "Russian",
+        "Slovenian",
+        "Spanish",
+        "Swedish"
+      ],
+      "/Opt": [
+        "Chinese",
+        "Croatian",
+        "Danish",
+        "Dutch",
+        "English",
+        "Finnish",
+        "French",
+        "German",
+        "Italian",
+        "Polish",
+        "Russian",
+        "Slovenian",
+        "Spanish",
+        "Swedish"
+      ]
+    },
+    "Dropdown14": {
+      "/V": "Wooden crate (Standard)",
+      "/DV": "Wooden crate (Standard)",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Wooden crate (Standard)",
+        "Wooden crate + Barrier bag"
+      ],
+      "/Opt": [
+        "Wooden crate (Standard)",
+        "Wooden crate + Barrier bag"
+      ]
+    },
+    "Text12": {
+      "/V": "Mexico",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Dropdown16": {
+      "/V": "Spanish",
+      "/DV": "English",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Chinese",
+        "Croatian",
+        "Danish",
+        "Dutch",
+        "English",
+        "Finnish",
+        "French",
+        "German",
+        "Italian",
+        "Polish",
+        "Russian",
+        "Slovenian",
+        "Spanish",
+        "Swedish"
+      ],
+      "/Opt": [
+        "Chinese",
+        "Croatian",
+        "Danish",
+        "Dutch",
+        "English",
+        "Finnish",
+        "French",
+        "German",
+        "Italian",
+        "Polish",
+        "Russian",
+        "Slovenian",
+        "Spanish",
+        "Swedish"
+      ]
+    },
+    "Steam feeding": {
+      "/V": "/Keuze2",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze1",
+        "/Keuze2",
+        "/Keuze3",
+        "/Keuze4",
+        "/Keuze5"
+      ],
+      "/Opt": ""
+    },
+    "technical AREA": {
+      "/V": "/Keuze6",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze6",
+        "/keaze 7"
+      ],
+      "/Opt": ""
+    },
+    "software": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze1",
+        "/Keuze2"
+      ],
+      "/Opt": ""
+    },
+    "prion": {
+      "/V": "/Keuze1",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze3",
+        "/Keuze1"
+      ],
+      "/Opt": ""
+    },
+    "Altitude": {
+      "/V": "/Keuze2",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze1",
+        "/Keuze2"
+      ],
+      "/Opt": ""
+    },
+    "network": {
+      "/V": "/Keuze2",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze2",
+        "/Keuze1"
+      ],
+      "/Opt": ""
+    },
+    "softened water": {
+      "/V": "/Keuze3",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze3",
+        "/Keuze1"
+      ],
+      "/Opt": ""
+    },
+    "steam supply": {
+      "/V": "/Keuze3",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze3",
+        "/Keuze1"
+      ],
+      "/Opt": ""
+    },
+    "Text9": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.0": {
+      "/V": "4506.00",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.1.0": {
+      "/V": "502",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.7": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.9": {
+      "/V": "495",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.10": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.11": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.8": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5.1.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5.1.1.0": {
+      "/V": "/Ja",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.7": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.9": {
+      "/V": "/Ja",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.10": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.11": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.8": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Heating config": {
+      "/V": "/Keuze1",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze1",
+        "/Keuze2",
+        "/Keuze3",
+        "/Keuze5"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.0.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.5.1": {
+      "/V": "/Ja",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5.6": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.5.6.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.5.6.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.5.6.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.5.6.0.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Text20": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.0.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.1": {
+      "/V": "1004",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.6": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.6.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.6.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.6.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.6.0.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.0": {
+      "/V": "1692.00",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.1.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.1.1.2": {
+      "/V": "1439.00",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.1.1.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.0": {
+      "/V": "2",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.1.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.1.1.2": {
+      "/V": "1",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.1.1.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Discount": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Discount_2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Print as PDF": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Price list year": {
+      "/V": "2025",
+      "/DV": "2025",
+      "/FT": "/Ch",
+      "/_States_": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "/Opt": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ]
+    }
+  },
+  "widgets": [
+    {
+      "name": "Button1",
+      "page": 1,
+      "state": "",
+      "rect": [
+        196.901,
+        781.199,
+        413.903,
+        801.199
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Button1",
+      "page": 1,
+      "state": "",
+      "rect": [
+        197.368,
+        758.427,
+        414.371,
+        778.427
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text1",
+      "page": 1,
+      "state": "",
+      "rect": [
+        42.7105,
+        679.249,
+        192.711,
+        701.249
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text3",
+      "page": 1,
+      "state": "",
+      "rect": [
+        379.301,
+        680.033,
+        551.636,
+        702.033
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text4",
+      "page": 1,
+      "state": "",
+      "rect": [
+        42.7105,
+        641.241,
+        192.711,
+        663.241
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text5",
+      "page": 1,
+      "state": "",
+      "rect": [
+        379.693,
+        641.633,
+        462.296,
+        663.633
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Datum6_af_date",
+      "page": 1,
+      "state": "",
+      "rect": [
+        466.359,
+        641.241,
+        551.706,
+        663.241
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Dropdown7",
+      "page": 1,
+      "state": "",
+      "rect": [
+        209.634,
+        642.849,
+        363.137,
+        662.849
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Datum9_af_date",
+      "page": 1,
+      "state": "",
+      "rect": [
+        42.7105,
+        596.571,
+        192.711,
+        618.571
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text2",
+      "page": 1,
+      "state": "",
+      "rect": [
+        209.634,
+        679.249,
+        359.634,
+        701.249
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 1,
+      "state": "/Off",
+      "rect": [
+        272.321,
+        309.644,
+        283.162,
+        320.44
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 1,
+      "state": "/Ja",
+      "rect": [
+        272.713,
+        287.478,
+        283.227,
+        298.165
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Text8",
+      "page": 1,
+      "state": "",
+      "rect": [
+        285.913,
+        309.494,
+        347.658,
+        320.076
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text8",
+      "page": 1,
+      "state": "",
+      "rect": [
+        285.491,
+        287.588,
+        347.236,
+        297.952
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text10",
+      "page": 1,
+      "state": "",
+      "rect": [
+        40.7512,
+        234.215,
+        93.1618,
+        256.215
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text13",
+      "page": 1,
+      "state": "",
+      "rect": [
+        40.7512,
+        197.662,
+        199.764,
+        219.662
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Dropdown15",
+      "page": 1,
+      "state": "",
+      "rect": [
+        40.7512,
+        115.359,
+        199.348,
+        135.359
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Dropdown14",
+      "page": 1,
+      "state": "",
+      "rect": [
+        40.7512,
+        158.016,
+        199.348,
+        178.016
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text12",
+      "page": 1,
+      "state": "",
+      "rect": [
+        351.048,
+        197.662,
+        501.048,
+        219.662
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Dropdown16",
+      "page": 1,
+      "state": "",
+      "rect": [
+        351.832,
+        115.359,
+        502.2,
+        135.359
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Steam feeding",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        36.5999,
+        668.083,
+        50.7732,
+        682.256
+      ],
+      "appearances": [
+        "/Keuze1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Steam feeding",
+      "page": 2,
+      "state": "/Keuze2",
+      "rect": [
+        140.454,
+        668.083,
+        154.627,
+        682.256
+      ],
+      "appearances": [
+        "/Keuze2",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Steam feeding",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        242.618,
+        668.083,
+        256.791,
+        682.256
+      ],
+      "appearances": [
+        "/Keuze3",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Steam feeding",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        347.672,
+        668.083,
+        361.845,
+        682.256
+      ],
+      "appearances": [
+        "/Keuze4",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Steam feeding",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        452.944,
+        668.083,
+        467.118,
+        682.256
+      ],
+      "appearances": [
+        "/Keuze5",
+        "/Off"
+      ]
+    },
+    {
+      "name": "technical AREA",
+      "page": 2,
+      "state": "/Keuze6",
+      "rect": [
+        34.7272,
+        606.97,
+        48.9004,
+        621.143
+      ],
+      "appearances": [
+        "/Keuze6",
+        "/Off"
+      ]
+    },
+    {
+      "name": "technical AREA",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        293.131,
+        606.97,
+        307.304,
+        621.143
+      ],
+      "appearances": [
+        "/Off",
+        "/keaze 7"
+      ]
+    },
+    {
+      "name": "software",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        33.44,
+        514.865,
+        47.6132,
+        529.038
+      ],
+      "appearances": [
+        "/Keuze1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "software",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        292.258,
+        515.648,
+        306.431,
+        529.822
+      ],
+      "appearances": [
+        "/Keuze2",
+        "/Off"
+      ]
+    },
+    {
+      "name": "prion",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        34.7491,
+        430.308,
+        48.9223,
+        444.481
+      ],
+      "appearances": [
+        "/Keuze3",
+        "/Off"
+      ]
+    },
+    {
+      "name": "prion",
+      "page": 2,
+      "state": "/Keuze1",
+      "rect": [
+        292.188,
+        431.092,
+        306.361,
+        445.265
+      ],
+      "appearances": [
+        "/Keuze1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Altitude",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        33.4181,
+        363.77,
+        47.5913,
+        377.944
+      ],
+      "appearances": [
+        "/Keuze1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Altitude",
+      "page": 2,
+      "state": "/Keuze2",
+      "rect": [
+        291.822,
+        363.77,
+        305.995,
+        377.944
+      ],
+      "appearances": [
+        "/Keuze2",
+        "/Off"
+      ]
+    },
+    {
+      "name": "network",
+      "page": 2,
+      "state": "/Keuze2",
+      "rect": [
+        35.271,
+        247.331,
+        49.4442,
+        261.504
+      ],
+      "appearances": [
+        "/Keuze2",
+        "/Off"
+      ]
+    },
+    {
+      "name": "network",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        291.534,
+        247.331,
+        305.707,
+        261.504
+      ],
+      "appearances": [
+        "/Keuze1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "softened water",
+      "page": 2,
+      "state": "/Keuze3",
+      "rect": [
+        35.0486,
+        177.04,
+        49.2218,
+        191.212
+      ],
+      "appearances": [
+        "/Keuze3",
+        "/Off"
+      ]
+    },
+    {
+      "name": "softened water",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        293.06,
+        177.432,
+        307.233,
+        191.605
+      ],
+      "appearances": [
+        "/Keuze1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "steam supply",
+      "page": 2,
+      "state": "/Keuze3",
+      "rect": [
+        34.5538,
+        109.569,
+        48.7269,
+        123.742
+      ],
+      "appearances": [
+        "/Keuze3",
+        "/Off"
+      ]
+    },
+    {
+      "name": "steam supply",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        292.566,
+        109.96,
+        306.739,
+        124.133
+      ],
+      "appearances": [
+        "/Keuze1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Text9",
+      "page": 3,
+      "state": "",
+      "rect": [
+        28.0686,
+        572.847,
+        556.664,
+        662.257
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text19",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.729,
+        652.93,
+        555.021,
+        666.675
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.629,
+        593.629,
+        495.346,
+        608.13
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Text19",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.729,
+        637.22,
+        555.021,
+        650.966
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text19",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.729,
+        621.511,
+        555.021,
+        635.257
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Text19",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.729,
+        607.802,
+        555.021,
+        621.548
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "4",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.853,
+        593.237,
+        554.897,
+        606.954
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Heating config",
+      "page": 4,
+      "state": "/Keuze1",
+      "rect": [
+        481.401,
+        652.675,
+        495.575,
+        666.848
+      ],
+      "appearances": [
+        "/Keuze1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Heating config",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.401,
+        637.584,
+        495.575,
+        651.757
+      ],
+      "appearances": [
+        "/Keuze2",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Heating config",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.401,
+        623.493,
+        495.575,
+        637.667
+      ],
+      "appearances": [
+        "/Keuze3",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Heating config",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.401,
+        608.53,
+        495.575,
+        622.703
+      ],
+      "appearances": [
+        "/Keuze5",
+        "/Off"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.237,
+        563.603,
+        495.738,
+        577.712
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.853,
+        564.778,
+        554.897,
+        578.495
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "/Ja",
+      "rect": [
+        481.237,
+        548.71,
+        495.738,
+        562.819
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.237,
+        519.817,
+        495.738,
+        533.926
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.237,
+        504.924,
+        495.738,
+        519.033
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.237,
+        483.162,
+        495.738,
+        497.271
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.853,
+        549.102,
+        554.897,
+        562.819
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.853,
+        520.209,
+        554.897,
+        533.926
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.853,
+        505.316,
+        554.897,
+        519.033
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.853,
+        483.554,
+        554.897,
+        497.271
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.237,
+        533.817,
+        495.738,
+        547.926
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.853,
+        534.209,
+        554.897,
+        547.926
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.892,
+        461.086,
+        496.393,
+        475.195
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 4,
+      "state": "",
+      "rect": [
+        499.508,
+        461.478,
+        555.552,
+        475.195
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        479.928,
+        425.443,
+        494.429,
+        439.552
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.237,
+        409.546,
+        495.738,
+        423.655
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        480.582,
+        390.47,
+        495.083,
+        404.58
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        497.544,
+        425.835,
+        553.588,
+        439.552
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.853,
+        409.938,
+        554.897,
+        423.655
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.198,
+        390.862,
+        554.242,
+        404.579
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.892,
+        356.196,
+        496.393,
+        370.305
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "8",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.892,
+        341.063,
+        496.393,
+        355.172
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Ja",
+      "rect": [
+        481.892,
+        325.407,
+        496.393,
+        339.516
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.892,
+        311.431,
+        496.393,
+        325.54
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.892,
+        297.374,
+        496.393,
+        311.483
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        499.508,
+        356.588,
+        555.552,
+        370.305
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "8",
+      "page": 4,
+      "state": "",
+      "rect": [
+        499.508,
+        341.455,
+        555.552,
+        355.172
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        499.508,
+        325.799,
+        555.552,
+        339.516
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        499.508,
+        311.822,
+        555.552,
+        325.54
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        499.508,
+        297.765,
+        555.552,
+        311.483
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        482.341,
+        276.229,
+        495.945,
+        290.481
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 4,
+      "state": "",
+      "rect": [
+        499.189,
+        276.229,
+        555.871,
+        290.481
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        482.341,
+        254.231,
+        495.945,
+        268.483
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 4,
+      "state": "",
+      "rect": [
+        499.189,
+        254.231,
+        555.871,
+        268.483
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        483.578,
+        231.266,
+        497.182,
+        245.517
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 4,
+      "state": "",
+      "rect": [
+        500.421,
+        231.266,
+        557.103,
+        245.517
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Ja",
+      "rect": [
+        481.967,
+        193.961,
+        495.571,
+        208.212
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.967,
+        178.71,
+        495.571,
+        192.961
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.967,
+        164.162,
+        495.571,
+        178.414
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.967,
+        149.768,
+        495.571,
+        164.02
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        481.967,
+        122.104,
+        495.571,
+        136.355
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.81,
+        193.961,
+        555.492,
+        208.212
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.81,
+        178.71,
+        555.492,
+        192.961
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.81,
+        164.162,
+        555.492,
+        178.414
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.81,
+        149.768,
+        555.492,
+        164.02
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "5",
+      "page": 4,
+      "state": "",
+      "rect": [
+        498.81,
+        122.104,
+        555.492,
+        136.355
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 5,
+      "state": "/Off",
+      "rect": [
+        481.308,
+        663.885,
+        495.272,
+        677.849
+      ],
+      "appearances": [
+        "/Ja",
+        "/Off"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 5,
+      "state": "",
+      "rect": [
+        498.326,
+        663.885,
+        554.617,
+        677.849
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 5,
+      "state": "",
+      "rect": [
+        506.181,
+        545.629,
+        556.799,
+        560.029
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "0",
+      "page": 5,
+      "state": "",
+      "rect": [
+        481.744,
+        545.629,
+        499.199,
+        560.029
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 5,
+      "state": "",
+      "rect": [
+        507.563,
+        431.303,
+        558.181,
+        445.703
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 5,
+      "state": "",
+      "rect": [
+        481.817,
+        431.303,
+        499.272,
+        445.703
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 5,
+      "state": "",
+      "rect": [
+        507.49,
+        390.286,
+        558.108,
+        404.686
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 5,
+      "state": "",
+      "rect": [
+        481.744,
+        390.286,
+        499.199,
+        404.686
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 5,
+      "state": "",
+      "rect": [
+        507.49,
+        275.086,
+        558.108,
+        289.486
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "1",
+      "page": 5,
+      "state": "",
+      "rect": [
+        481.744,
+        275.086,
+        499.199,
+        289.486
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Discount",
+      "page": 6,
+      "state": "",
+      "rect": [
+        39.5642,
+        579.277,
+        556.348,
+        621.796
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Discount_2",
+      "page": 6,
+      "state": "",
+      "rect": [
+        39.5642,
+        501.839,
+        556.348,
+        547.152
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Print as PDF",
+      "page": 6,
+      "state": "",
+      "rect": [
+        170.42,
+        197.043,
+        406.544,
+        261.288
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Button1",
+      "page": 6,
+      "state": "",
+      "rect": [
+        49.4783,
+        172.885,
+        532.067,
+        192.899
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Button1",
+      "page": 6,
+      "state": "",
+      "rect": [
+        187.103,
+        160.947,
+        389.861,
+        176.758
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Price list year",
+      "page": 6,
+      "state": "",
+      "rect": [
+        85.9212,
+        670.438,
+        162.11,
+        691.834
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    }
+  ],
+  "first_page_text": "Order check list VS 3  \nSTEELCO S.p.A \nVia Balegante 27 - 31039 RIESE PIO X (TV) \nTel. 0039 0423 7561 - Fax 0039 0423 755528 - www.steelcogroup.com - e-mail: info@steelcogroup.com  \nCapitale sociale Euro 3.000.000,00 iv - C.F./P.IVA e Numero Registro Imprese di Treviso: 04311220265 - REA TV 339832 \nRev.04 \n Document filled in by: Customer name: Project Reference & Location: \n Delivery address: Transport method: Order number:  Date: \nR\nequested Delivery date: \nVS 3 – models \nSteam sterilizing autoclaves \nStandard configuration: \nItem List Price € \nSingle door version \nVS 3/1  clean steam functioning (V) HVCA0002 \nDouble door version \nVS 3/2  clean steam functioning (V) HVCA0003 \nQuantity: \n• electrical connection 400V 3∿+N\n50Hz\n(for alternative electrical\nc\nonnections prices on request)\n• fully assembled (total width\n1000mm)\n• ECO 1 water saving configuration\n• 7” touch screen HMI (on loading\nside only)\n• printer on loading side\n• blow off lines of the safety valves\ncollected (to specify if below or\nabove)\n• chamber gaskets inflated by\nsteam\n• loading side paneling (loading\nand back side paneling on double\ndoor models)\nD\nestination country: \nP\nackaging: \nC\nontrol panel Language: \nIns\ntallation country* \n*\nsubject to verification of commercial agreements and product \nregistrations. Version for installation in Russian Federation are equipped \nwith ø 100 mm pressure gauges. \nUser manual language: \n",
+  "format_method": "pypdf",
+  "error": "",
+  "ocl_format": "old"
+}

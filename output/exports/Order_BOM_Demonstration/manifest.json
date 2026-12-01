@@ -1,0 +1,30 @@
+[
+  {
+    "file": "DEMO_VS08NES_without_acoustic_signal.xlsx",
+    "order_id": "HYPOTHETICAL-NEW-NES",
+    "machine_code": "VS08NES",
+    "order_units": 2,
+    "status": "INCOMPLETE_DRAFT",
+    "positions": 648,
+    "unresolved_checks": 1,
+    "reviewer": "DEMONSTRATION - simulated order decisions",
+    "configuration_sha256": "49bba3b5e27be570fb03c3ef25737bd2e66e470f3535f1a966c1c655223903ca",
+    "master_sha256": "69de983096b2c79b10ea92ddded464519128c79ae965e4ac90657d7761bece1e",
+    "rule_revision": "VS08-ORDER-DRAFT-1",
+    "scope": "Derived from master occurrences and reviewed order decisions. No supplied order BOM copied. Not a production release."
+  },
+  {
+    "file": "DEMO_VS08NES_with_acoustic_signal.xlsx",
+    "order_id": "HYPOTHETICAL-NEW-NES",
+    "machine_code": "VS08NES",
+    "order_units": 2,
+    "status": "INCOMPLETE_DRAFT",
+    "positions": 650,
+    "unresolved_checks": 1,
+    "reviewer": "DEMONSTRATION - simulated order decisions",
+    "configuration_sha256": "a0583da31a21f968fc7bcdc7242162a44000420c19732db572ade3f34fda5c4d",
+    "master_sha256": "69de983096b2c79b10ea92ddded464519128c79ae965e4ac90657d7761bece1e",
+    "rule_revision": "VS08-ORDER-DRAFT-1",
+    "scope": "Derived from master occurrences and reviewed order decisions. No supplied order BOM copied. Not a production release."
+  }
+]

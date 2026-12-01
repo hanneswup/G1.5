@@ -1,0 +1,60 @@
+{
+  "id": "7cb3438fe36b4f0d9224683fe81a1101",
+  "filename": "OCL 150-26_26000398.pdf",
+  "sha256": "7fee1c0db1b5e9db68e4393e40caffacf3634d0a5254696144b932fb97d455e8",
+  "pages": 11,
+  "ocl_format": "old",
+  "model": "",
+  "fields": [],
+  "warnings": [
+    "This template is not approved for automatic G1.5 interpretation. Form values are shown as raw values only.",
+    "No form values or reliable field values were detected. Scans require manual review; OCR is not available yet."
+  ],
+  "first_page_text": "Order check list VS 8  \nSTEELCO S.p.A \nVia Balegante 27 - 31039 RIESE PIO X (TV) \nTel. 0039 0423 7561 - Fax 0039 0423 755528 - www.steelcogroup.c om - e-mail: info@steelcogroup.com \nCapitale sociale Euro 3.000.000,00 iv - C.F./P.IVA e Numero Reg istro Imprese di Treviso: 04311220265 - REA TV 339832 \nRev.03 \n Document filled in by: Customer name: Project Reference & Locat ion: \n Delivery address: Transport method: Order number:  Date: \nRequested Delivery date: \nVS 8 – models \nSteam sterilizing autoclaves \nStandard configuration: \nItem List Price € \nSingle door version \nVS 8/1  clean steam functioning (V) HVDA0004 \nDouble door version \nVS 8/2  clean steam functioning (V) HVDA0005 \nQuantity: \nx electrical connection 400V\n3؀+N 50Hz\n(for alternative electrical\nconnections prices on request)\nx fully assembled (total width\n1250mm)\nx ECO 1 water saving\nconfiguration\nx 7” touch screen HMI (on\nloading side only)\nx printer on loading side\nx blow off lines of the safety\nvalves collected (to specify if\nbelow or above)\nx chamber gaskets inflated by\nsteam\nx loading side paneling (loading\nand back side paneling on \ndouble door models) \nDestination country: \nPackaging: \nControl panel Language: \nInstallation country* \n*subject to verification of commercial agreements and product \nregistrations. Version for installation in Russian Federation are equipped \nwith ø 100 mm pressure gauges. \nUser manual language: \nCT Lai CAH Klang\nMalaysia PO#26-014 4/2/26Sea\n3/3/26\nReintech Sdn Bhd\n✔\n1\nMalaysia\nEnglish\nWooden crate (Standard)\nMalaysia\nEnglish",
+  "status": "review_required",
+  "extraction_version": 4,
+  "template_reference": null,
+  "raw_form_fields": {},
+  "source_standard_configuration": "",
+  "commercial_assessment": {
+    "model": "",
+    "suggestions": [],
+    "gaps": [],
+    "door_configuration": "Unknown",
+    "capacity_stu": "",
+    "source_standard_configuration": "",
+    "catalogue_standard_configuration": [],
+    "source_conflicts": [
+      {
+        "commercial_code": "HVDA0109",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 8/1 / VS 8/2",
+        "pricelist_scope": "VS 6",
+        "workbook_row": "23",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "8"
+      },
+      {
+        "commercial_code": "HVDA0113",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 10/1 / VS 10/2",
+        "pricelist_scope": "VS 8",
+        "workbook_row": "26",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "14"
+      },
+      {
+        "commercial_code": "HVDA0114",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 10/1 / VS 10/2",
+        "pricelist_scope": "VS 8",
+        "workbook_row": "27",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "14"
+      }
+    ],
+    "version_warning": "The reference catalogue is valid 16 February–31 December 2026. Matches are reference suggestions, not a verified historical configuration.",
+    "bom_gaps": [],
+    "bom_status": "NOT READY - technical mapping and quantities not approved"
+  }
+}

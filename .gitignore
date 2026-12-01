@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.env
+.env.*
+.streamlit/secrets.toml
+data/uploads/
+output/test-results/
+dist/
+
+.ocr_cache/
+.pdf_tools/

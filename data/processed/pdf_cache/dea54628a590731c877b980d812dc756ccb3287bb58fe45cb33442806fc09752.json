@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/21000091_21-000015_21000298.pdf",
+  "sha256": "dea54628a590731c877b980d812dc756ccb3287bb58fe45cb33442806fc09752",
+  "pages": 3,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "# 21000091_21-000015_21000298\n\nQuelle: 21000091_21-000015_21000298.pdf\n\n> Automatische Texterkennung; Lesereihenfolge und Tabellen können vom PDF abweichen.\n\n## Seite 1\n\nORDERCHECKLIST\nSteam sterilizers VS line\nREV.01\n22/12/2016\nCustomer detail - Cliente\nCustomer name\nPurchase Order Nr.\nB13384 Bate\nCliente\n88-019\nNr. Ordine\nProject Reference\nRequire Shipment Date\nO.CUICCCOUBS\nLter& -l\nRiferimentoprogetto\nData di consegna\nIGObIO\nSterilizerModel-Modello sterilizzatore\nMadel vs 8 (2.0)\nModel\nNumber of doors\nNumero di porte\nor\nPowerSupply-Tipologia di alimentazione\nSteam feeding system\nSistema dialimentazione\nEN\nifcustomconfiguration,pleasespecify\nspecificarelasoluzionepersonalizzata\nElectrical connection\n400V50Hz3~+PE\nCollegamentoelettrico\n400V60Hz3~+PE\nifotherconfiguration,pleasespecify\nspecificare la soluzionepersonalizzata\nService Area\nLeft/Sx\nRight/Dx\nμ otampmble\nVano tecnico\nor\nOperator panel language setting\nUser manual language\ndutoh\nLingua pannello di controllo\nLingua manuale operatore\nUtility Connections - Allacciamenti\nFrom the top\nFrom thebottom\nDall'alto\nDalbasso\nElectricalconnection\nAllacciamentoelettrico\nor\nWater connections\nSoftenedTapwaterforthevacuumpump\n*conn.D\nAllacciamentiidrici\nAcquaaddolcitaperlapompadelvuoto\n* Conn.\nor\nROorDIwaterforthesteamgenerator\n*conn.\nPeril generatoredi vapore\n*g Conn.\nor\nSteamconnection (forall modelsexceptforEversions)\n*conn.0\nAllacciamentovapore (pertutiimodelliadesclusionedelleversioniE)\n* Conn.\nor\nCompressedairconnection\nAllacciamentoariacompressa\nor\nDrain connection\n*conn.0\nAllacciamentoscarico\n* Conn.\n\n",
+  "format_method": "markdown_fallback",
+  "error": "IndexError: list index out of range",
+  "ocl_format": "old"
+}

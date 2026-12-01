@@ -1,0 +1,291 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 6 /Kids [ 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R ] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 3991 >>
+stream
+BT /F2 8 Tf 0.22 0.35 0.46 rg 1 0 0 1 48 806.00 Tm (G1.5 VALIDATOR  |  WETTBEWERBSVERGLEICH) Tj ET
+BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 772.00 Tm (G1.5 Validator – Vergleich mit der Konkurrenz) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 733.00 Tm (Technische und fachliche Bewertung | Stand: 3. November 2026) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 703.00 Tm (Gesamturteil) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 677.00 Tm (Die Konkurrenz ist bei der automatischen Konfiguration derzeit weiter. Unsere Lösung ist) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 662.50 Tm (stärker bei der Prüfung der Eingaben, der Rückverfolgbarkeit und dem Umgang mit ungeklärten) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 648.00 Tm (Entscheidungen. Für das Ziel „OCL eingeben und direkt eine auftragsspezifische Stückliste) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 633.50 Tm (erhalten“ bietet der andere Anbieter aktuell den breiteren Funktionsumfang. Eine nachgewiesen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 619.00 Tm (produktionsfähige Stückliste liefert seine Datei dadurch noch nicht automatisch.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 588.50 Tm (Was untersucht wurde) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 562.50 Tm (Konkurrenz: Konkurenz/Configuratore_G15_v0.4.xlsx. Untersucht wurden Tabellenstruktur,) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 548.00 Tm (Eingaben, Regeln, Validierungen, Formeln, technische Daten und gespeicherte Ergebnisse. Unsere) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 533.50 Tm (Vergleichsbasis umfasst die aktuelle Python-/Streamlit-Implementierung, insbesondere) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 519.00 Tm (order_bom.py, forward.py, decode.py, validate.py und die zugehörige Dokumentation.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 495.50 Tm (Die Konkurrenzdatei wurde ausgelesen, jedoch nicht in Excel neu berechnet. Aussagen über das) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 481.00 Tm (Beispielergebnis beziehen sich auf den gespeicherten Stand; Aussagen zur Berechnungslogik auf) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 466.50 Tm (die hinterlegten Formeln. Laufzeit, interaktive Bedienbarkeit und Excel-Kompatibilität wurden) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 452.00 Tm (nicht praktisch getestet. Der Vergleich betrifft die vorliegende Datei, nicht weitere mögliche) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 437.50 Tm (Leistungen des Anbieters.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 407.00 Tm (Wichtigste Entscheidung) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 381.00 Tm (Wir sollten die fachliche Rollenlogik und den breiteren Regelumfang als Vorbild nutzen.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 366.50 Tm (Gleichzeitig sollten wir unsere Quellenbelege, offenen Punkte, konkreten Einbaupositionen und) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 352.00 Tm (Freigabeschranken erhalten. Der größte nächste Nutzen liegt in mehr geprüftem) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 337.50 Tm (Konfigurationswissen und einer automatischen Baugruppenauswahl.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 307.00 Tm (Prüfergebnis unserer Software) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 281.00 Tm (Gezielt ausgeführt wurden tests/test_order_bom.py, tests/test_forward.py und) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 266.50 Tm (tests/test_pipeline.py: 43 Tests bestanden. Das bestätigt das geprüfte Programmverhalten. Die) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 252.00 Tm (fachliche Vollständigkeit der erzeugten Stücklisten erfordert weiterhin einen unabhängigen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 237.50 Tm (Sollvergleich.) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 48 32.00 Tm (3. November 2026  |  Bewertung und Untersuchungsumfang) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 505 32 Tm (1 / 6) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4179 >>
+stream
+BT /F2 8 Tf 0.22 0.35 0.46 rg 1 0 0 1 48 806.00 Tm (G1.5 VALIDATOR  |  WETTBEWERBSVERGLEICH) Tj ET
+BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 772.00 Tm (Aufbau und Arbeitsweise) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 733.00 Tm (Die Datei ist ein formelbasierter Excel-Konfigurator. Die OCL-Werte werden manuell) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 718.50 Tm (eingetragen. Das Modell wird berechnet und gegen die AS400-Masterdaten geprüft. Regeln) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 704.00 Tm (übersetzen OCL-Merkmale in technische Rollen; die Rollen bestimmen modellabhängige Baugruppen.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 689.50 Tm (Aus den gewählten Zweigen entsteht die Ergebnisstückliste.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 659.00 Tm (Hinterlegter Umfang) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 633.00 Tm (99 Maschinenmodelle verschiedener Größen; 89.851 Master-Datenzeilen; 47 Konfigurationsfelder;) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 618.50 Tm (45 Fachregeln, davon 33 zur Auswahl von Baugruppen, 9 für Warnungen und 3 für Informationen.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 604.00 Tm (Hinzu kommen 26 Validierungen. Die Regelkonfidenz verteilt sich auf 23 hohe, 17 mittlere und 5) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 589.50 Tm (niedrige Einstufungen. Diese Zahlen belegen Umfang, keine fachliche Richtigkeit.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 559.00 Tm (Wesentliche Tabellen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 533.00 Tm (INPUT_CONFIG: Eingaben, Defaults, effektive Werte und Meldungen. RULES_ENGINE: Bedingungen,) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 518.50 Tm (Aktionen, Rollen, Konfidenz und Evidenz. VALIDATIONS: Unverträglichkeiten und Pflichtrollen.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 504.00 Tm (SELEZIONE_L1: alternative Baugruppen und Auswahlstatus. LOG: angewendete Regeln. BOM_RESULT:) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 489.50 Tm (konfigurierte Ergebnisansicht. D_MASTER und weitere D_-Blätter: technische Referenzdaten.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 459.00 Tm (Ergebnisansichten) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 433.00 Tm (COMPLETA: vollständige Explosion laut Dateibeschreibung. NETTA: Mengenverrechnung und) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 418.50 Tm (Ausblendung negativer beziehungsweise vollständig kompensierter Positionen. ODP:) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 404.00 Tm (AS400-orientierte Ansicht mit Phantomlogik. L1: erste Baugruppenebene. Die genaue Eignung) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 389.50 Tm (jeder Ansicht für einen ERP-Prozess muss fachlich bestätigt werden.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 359.00 Tm (Weitere nützliche Funktionen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 333.00 Tm (Die Gruppen-/Variantenkombination wird zu einer Konfigurationskennung zusammengeführt und mit) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 318.50 Tm (vorhandenen AS400-Konfigurationen verglichen. Anwender sehen, ob eine Kombination bereits) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 304.00 Tm (vorhanden ist oder neu angelegt werden muss. Historische Materialhäufigkeiten unterstützen die) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 289.50 Tm (Prüfung. Laut README arbeitet die Datei ohne Makros; die Berechnung erfolgt über Formeln.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 259.00 Tm (Praktischer Nutzen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 233.00 Tm (Die Lösung ermöglicht einen kurzen Weg von manuell erfassten Merkmalen zur ausgewählten) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 218.50 Tm (Baugruppenstruktur. Besonders der breite Regelkatalog und der AS400-Abgleich sind gegenüber) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 204.00 Tm (unserer aktuellen Auftragsableitung relevante Vorteile.) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 48 32.00 Tm (3. November 2026  |  Funktionsumfang des anderen Anbieters) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 505 32 Tm (2 / 6) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 4426 >>
+stream
+BT /F2 8 Tf 0.22 0.35 0.46 rg 1 0 0 1 48 806.00 Tm (G1.5 VALIDATOR  |  WETTBEWERBSVERGLEICH) Tj ET
+BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 772.00 Tm (Stärken im direkten Vergleich) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 733.00 Tm (OCL-Erfassung: Bei der Konkurrenz werden Werte manuell übertragen. Unsere Anwendung liest) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 718.50 Tm (unterstützte PDF-Vorlagen aus und ermöglicht anschließend eine dokumentierte Prüfung. Vorteil) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 704.00 Tm (bei uns; unbekannte Vorlagen und nicht unterstützte Inhalte bleiben manuell zu prüfen.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 680.50 Tm (Automatische Auswahl: Die Konkurrenz enthält einen breiteren Regelkatalog für Baugruppen.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 666.00 Tm (Unsere aktuelle Auftragsableitung bietet begrenzte Vorschläge und verlangt zahlreiche) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 651.50 Tm (explizite Entscheidungen. Hier ist die Konkurrenz weiter.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 628.00 Tm (Modellabdeckung: Die Konkurrenz enthält 99 Modelle. Unser aktueller VS08-Prüfworkflow) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 613.50 Tm (behandelt 20 exakte Codes; VS080 wird in der Auftragsableitung gesperrt. Die breitere) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 599.00 Tm (Datenhaltung im Repository bedeutet keine gleichwertige automatische Konfigurationsabdeckung.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 575.50 Tm (Erklärbarkeit: Beide Lösungen machen Regeln und Entscheidungen sichtbar. Unsere Lösung) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 561.00 Tm (dokumentiert zusätzlich Quellenpositionen, Reviewstände, Prüfer, offene Punkte und) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 546.50 Tm (hashgebundene Eingabestände. Das ist für spätere Nachprüfung wertvoll.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 523.00 Tm (Betrieb: Eine Excel-Datei lässt sich für vorhandene Excel-Anwender einfach weitergeben. Unsere) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 508.50 Tm (Python-/Streamlit-Struktur ist besser für automatisierte Verarbeitung und gezielte) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 494.00 Tm (Softwaretests geeignet. Eine belastbare Messung von Bedienaufwand oder Leistung erfolgte) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 479.50 Tm (nicht.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 449.00 Tm (Die Rollenlogik übernehmen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 423.00 Tm (Die stärkste Architekturidee lautet: OCL-Merkmal -> technische Rolle -> modellabhängige) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 408.50 Tm (Baugruppenposition. Beispiele: 316L-Mantel -> CORPO = INOX316; elektrische Versorgung ->) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 394.00 Tm (TENSIONE; Fördertechnikvorbereitung -> PREDISP_MAC. Dadurch werden fachliche Bedeutung und) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 379.50 Tm (konkrete Materialzuordnung getrennt gepflegt.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 356.00 Tm (Unsere Auftragsableitung enthält derzeit neun explizite Material-/Beschreibungszuordnungen für) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 341.50 Tm (einige Optionen. Eine Rollenebene würde das Erweitern auf weitere Modelle erleichtern.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 327.00 Tm (Konkrete Vorkommen, Mengen, Quellen und Freigaben müssen dabei weiterhin erhalten bleiben.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 296.50 Tm (Den tatsächlichen Arbeitsprozess abbilden) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 270.50 Tm (Die Konkurrenz unterscheidet Angaben aus der OCL, Angaben aus Notizen, Planerentscheidungen,) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 256.00 Tm (reine Softwarefunktionen und Optionen ohne Masterzweig. Diesen umfassenderen Eingabekatalog) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 241.50 Tm (sollten wir übernehmen. Auch AS400-Konfigurationsabgleich und eine kompakte) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 227.00 Tm (Baugruppenübersicht bieten direkten Anwendernutzen.) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 48 32.00 Tm (3. November 2026  |  Direkter Vergleich und übernehmenswerte Ansätze) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 505 32 Tm (3 / 6) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 4586 >>
+stream
+BT /F2 8 Tf 0.22 0.35 0.46 rg 1 0 0 1 48 806.00 Tm (G1.5 VALIDATOR  |  WETTBEWERBSVERGLEICH) Tj ET
+BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 772.00 Tm (Befunde mit technischem Bezug) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 726.00 Tm (1. „OK“ trotz nicht erfüllter Anforderungen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 700.00 Tm (Im gespeicherten Beispiel ist VS06PVS ausgewählt. Die Fördertechnikvorbereitung DOPPIO wird) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 685.50 Tm (als nicht verfügbar gemeldet; vorhanden sei nur SINGOLO. Auch SETTO_P3 = CON_PANNELLI ist) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 671.00 Tm (nicht verfügbar; genannt wird SALDATO. Trotzdem zeigt BOM_RESULT!C6 „OK“. Die Statusformel) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 656.50 Tm (berücksichtigt blockierende Fehler, aber nicht diese Warnungen. Eine nicht erfüllte) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 642.00 Tm (Anforderung sollte einen eindeutigen unvollständigen Konfigurationsstatus erzeugen.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 611.50 Tm (2. Fehlende Eingaben werden häufig durch Defaults ersetzt) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 585.50 Tm (Hinterlegt sind unter anderem eine Tür, Direktdampf, Technikseite rechts, 400 V / 50 Hz und) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 571.00 Tm (für viele Optionen „Nein“. Das spart Arbeit, vermischt jedoch fehlend, ungeprüft, abgewählt) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 556.50 Tm (und bestätigter Standard. Die effektiven Werte werden zwar angezeigt, eine technische) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 542.00 Tm (Bestätigung folgt daraus nicht.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 518.50 Tm (Die Rollenwertformel enthält zudem eine modellabhängige Ersatzwahl: Bei leerer Eingabe und) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 504.00 Tm (unpassendem Default kann unter bestimmten Bedingungen der einzige vorhandene Rollenwert) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 489.50 Tm (eingesetzt werden. Das kann sinnvoll sein, muss aber sichtbar und bestätigt sein. Einziger) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 475.00 Tm (Masterwert bedeutet nicht automatisch passender Auftragswert.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 444.50 Tm (3. Konfidenz ist keine Freigabeschranke) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 418.50 Tm (Fünf Regeln sind niedrig abgesichert. Dazu gehören beispielsweise HMI-Ausführungen,) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 404.00 Tm (Luftdichtungen und Schreibervorbereitung. Die Auswahlformeln verwenden Aktivierung und) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 389.50 Tm (Bedingungen; die Konfidenz verhindert die automatische Auswahl nicht. Semantische Vermutungen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 375.00 Tm (können damit die Stückliste verändern.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 344.50 Tm (4. Nettoverrechnung über gleiche Materialnummern) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 318.50 Tm (CALC_BOM verrechnet negative Mengen in NETTA mit positiven Positionen derselben) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 304.00 Tm (Materialnummer. Der Verrechnungsschlüssel unterscheidet dabei nicht konkrete Einbauposition,) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 289.50 Tm (Elternbaugruppe und Einheit. Vollständig kompensierte Baugruppen können einschließlich) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 275.00 Tm (untergeordneter Positionen ausgeblendet werden. Bei mehrfach verbauten Materialien kann dies) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 260.50 Tm (die falsche Einbaustelle treffen. Die fachliche Zulässigkeit ist aus der Datei nicht) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 246.00 Tm (nachgewiesen.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 215.50 Tm (5. Historie beweist keine Vollständigkeit) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 189.50 Tm (Materialhäufigkeiten und Evidenztexte helfen beim Prüfen. Sie ersetzen keinen unabhängigen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 175.00 Tm (Sollnachweis für Positionen, Mengen und Revisionen. Auch häufig beobachtete Kombinationen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 160.50 Tm (können für eine neue Konfiguration unzutreffend sein.) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 48 32.00 Tm (3. November 2026  |  Konkrete Schwächen und Risiken der Konkurrenz) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 505 32 Tm (4 / 6) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 4802 >>
+stream
+BT /F2 8 Tf 0.22 0.35 0.46 rg 1 0 0 1 48 806.00 Tm (G1.5 VALIDATOR  |  WETTBEWERBSVERGLEICH) Tj ET
+BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 772.00 Tm (Was wir erhalten und verbessern sollten) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 726.00 Tm (Stärken der aktuellen Auftragsableitung) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 700.00 Tm (Das Ergebnis ist an Masterstand, OCL-/Reviewstand, Entscheidungen, Prüfer und Maschinenanzahl) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 685.50 Tm (gebunden. Wiederholte Materialien bleiben getrennte Einbauvorkommen. Mengen werden entlang der) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 671.00 Tm (Elternhierarchie berechnet. Fehlerhafte Hierarchien blockieren die Ableitung. Unbekannte) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 656.50 Tm (Optionen und ungeklärte Mengen bleiben als offene Punkte sichtbar.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 633.00 Tm (Die Status BLOCKED, INCOMPLETE_DRAFT und ENGINEERING_DRAFT grenzen Entwürfe klar ab.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 618.50 Tm (ENGINEERING_DRAFT ist keine Produktionsfreigabe. Historische Auftragsstücklisten werden nicht) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 604.00 Tm (als neu konfigurierte Ergebnisse ausgegeben. Quellen- und Entscheidungsbelege erleichtern) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 589.50 Tm (spätere Prüfungen.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 559.00 Tm (Größte Schwäche: fehlende freigegebene Fachinhalte) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 533.00 Tm (validator/forward_mappings.csv enthält derzeit nur die Kopfzeile.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 518.50 Tm (validator/forward_profiles.json enthält eine leere Liste. Der strenge Vorwärtsmechanismus ist) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 504.00 Tm (implementiert, aber die erforderlichen freigegebenen Zuordnungen und Vollständigkeitsprofile) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 489.50 Tm (fehlen. Technische Infrastruktur allein erzeugt deshalb noch keine freigegebene automatische) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 475.00 Tm (Konfiguration.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 451.50 Tm (Parallel existiert die Auftragsableitung aus Master und auftragsbezogenen Entscheidungen. Sie) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 437.00 Tm (erzeugt tatsächliche Entwürfe, benötigt aber mehr technische Anwenderentscheidungen als die) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 422.50 Tm (Konkurrenz. Ein Vorschlag oder eine Bestätigung für einen einzelnen Auftrag ist noch keine) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 408.00 Tm (allgemein freigegebene Regel.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 384.50 Tm (Wir haben gegenwärtig mehr Prüfmechanik als freigegebenes Konfigurationswissen. Die Konkurrenz) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 370.00 Tm (formalisiert mehr Auswahlwissen, setzt dessen Unsicherheit aber weniger konsequent in) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 355.50 Tm (Ergebnisstatus um.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 325.00 Tm (Punkt zur geöffneten Datei decode.py) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 299.00 Tm (Der generische Decoder interpretiert dreistellige Kapazitätssegmente rechnerisch. Der neuere) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 284.50 Tm (VS08-Workflow behandelt VS080 dagegen bewusst gesondert; die Auftragsableitung unterstützt) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 270.00 Tm (diese Codes nicht. Diese Behandlung sollte vereinheitlicht werden. Der generische) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 255.50 Tm (Syntax-/Kapazitätsdecoder und die fachliche Zulässigkeit eines exakten Modells müssen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 241.00 Tm (konsistente Aussagen liefern.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 210.50 Tm (Weitere Abhängigkeiten) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 184.50 Tm (Vollständige Automatisierung benötigt unter anderem Regeln für Werkstoffe, Spannung,) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 170.00 Tm (Generatorausführungen, Anschlüsse, Optionen, Mengenbasis und Revisionen. Fehlende Angaben) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 155.50 Tm (sollten erst nach bestätigter Standardentscheidung automatisch ergänzt werden. Für negative) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 141.00 Tm (Mengen brauchen wir eine fachlich definierte Interpretation vor einer ERP-Ausgabe.) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 48 32.00 Tm (3. November 2026  |  Unsere Lösung: Stärken und offene Lücken) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 505 32 Tm (5 / 6) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 4804 >>
+stream
+BT /F2 8 Tf 0.22 0.35 0.46 rg 1 0 0 1 48 806.00 Tm (G1.5 VALIDATOR  |  WETTBEWERBSVERGLEICH) Tj ET
+BT /F2 20 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 772.00 Tm (Empfohlene nächsten Schritte) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 726.00 Tm (Priorität 1: Gemeinsamen Benchmark aufbauen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 700.00 Tm (Reale Aufträge mit unabhängig bestätigten Sollstücklisten auswählen. Beide Lösungen mit) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 685.50 Tm (denselben bestätigten Merkmalen prüfen. Verglichen werden konkrete Positionen,) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 671.00 Tm (Elternbeziehungen, Materialien, Mengen und Einheiten. Ein bloßer Materialnummernvergleich) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 656.50 Tm (reicht nicht. Modell- und Revisionsstand müssen zum Soll passen.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 626.00 Tm (Priorität 2: Rollenmodell und geprüfte Regeln ergänzen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 600.00 Tm (Eine pflegbare Rollenebene einführen und die Konkurrenzregeln einzeln als Kandidaten prüfen.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 585.50 Tm (Zuerst Werkstoffe, Spannung, Generatoren, Anschlüsse und wichtige Optionsabhängigkeiten) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 571.00 Tm (abdecken. Für jede Regel Geltungsbereich, konkrete Vorkommen, Mengen, Nachweis und Freigabe) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 556.50 Tm (festhalten. Niedrige Konfidenz darf nicht stillschweigend produktiv werden.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 526.00 Tm (Priorität 3: Eingaben und Ergebnisstatus schärfen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 500.00 Tm (Unbekannt, abgewählt und bestätigten Standard getrennt führen. Nicht erfüllte Anforderungen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 485.50 Tm (müssen im Gesamtstatus sichtbar bleiben. Softwarefunktionen und planerische Entscheidungen) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 471.00 Tm (explizit erfassen. AS400-Konfigurationsabgleich und kompakte Baugruppenprüfung ergänzen.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 440.50 Tm (Priorität 4: Mengen und ERP-Ausgabe fachlich absichern) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 414.50 Tm (Negative Mengen, Ausgleichsbeziehungen, Einheiten, Phantomlogik und Ausgabeansichten separat) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 400.00 Tm (bestätigen. Keine materialnummernweite Verrechnung als zulässig voraussetzen. Erst danach eine) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 385.50 Tm (verbindliche ERP-Ausgabe definieren und gegen erwartete Ergebnisse prüfen.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 355.00 Tm (Abnahmefälle) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 329.00 Tm (Mindestens prüfen: Standardauftrag; einzelne aktivierte Option; Optionskombination;) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 314.50 Tm (unzulässige Kombination; fehlende Pflichtangabe; nicht verfügbarer Wunsch; wiederholtes) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 300.00 Tm (Material in mehreren Baugruppen; negative Menge; Revisionwechsel. Erwartung ist jeweils) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 285.50 Tm (entweder der bestätigte Sollumfang oder ein eindeutiger offener beziehungsweise blockierter) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 271.00 Tm (Status.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 240.50 Tm (Lokale Quellen und Nachweise) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 214.50 Tm (Konkurrenz: Konkurenz/Configuratore_G15_v0.4.xlsx, insbesondere README, INPUT_CONFIG,) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 200.00 Tm (RULES_ENGINE, VALIDATIONS, BOM_RESULT und CALC_BOM. Eigene Quellen: src/loris/order_bom.py,) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 185.50 Tm (forward.py, decode.py und validate.py; validator/forward_mappings.csv und) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 171.00 Tm (forward_profiles.json; docs/STREAMLIT_README.md, ORDER_BOM_DERIVATION.md, FORWARD_BOM.md und) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 156.50 Tm (HISTORICAL_LEARNING.md.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 133.00 Tm (Testnachweis: 43 bestandene Tests aus test_order_bom.py, test_forward.py und test_pipeline.py.) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 118.50 Tm (Auswertung auf Grundlage des am 3. November 2026 vorliegenden lokalen Projektstands; keine) Tj ET
+BT /F1 10.5 Tf 0.12 0.16 0.20 rg 1 0 0 1 48 104.00 Tm (unabhängige fachliche Produktionsabnahme.) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 48 32.00 Tm (3. November 2026  |  Prioritäten, Abnahme und Quellen) Tj ET
+BT /F1 8 Tf 0.40 0.44 0.48 rg 1 0 0 1 505 32 Tm (6 / 6) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000157 00000 n 
+0000000254 00000 n 
+0000000356 00000 n 
+0000004399 00000 n 
+0000004541 00000 n 
+0000008772 00000 n 
+0000008914 00000 n 
+0000013392 00000 n 
+0000013535 00000 n 
+0000018174 00000 n 
+0000018318 00000 n 
+0000023173 00000 n 
+0000023317 00000 n 
+0000028174 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R >>
+startxref
+28318
+%%EOF

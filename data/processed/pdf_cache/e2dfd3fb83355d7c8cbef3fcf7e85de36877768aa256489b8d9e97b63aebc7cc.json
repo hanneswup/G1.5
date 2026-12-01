@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/24000214_24-000074_24000738.pdf",
+  "sha256": "e2dfd3fb83355d7c8cbef3fcf7e85de36877768aa256489b8d9e97b63aebc7cc",
+  "pages": 5,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "",
+  "format_method": "pdfplumber",
+  "error": "",
+  "ocl_format": "unknown"
+}

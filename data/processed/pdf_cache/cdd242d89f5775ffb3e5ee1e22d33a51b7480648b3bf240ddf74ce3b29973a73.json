@@ -1,0 +1,2209 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/23000509_23-000191_23001602.pdf",
+  "sha256": "cdd242d89f5775ffb3e5ee1e22d33a51b7480648b3bf240ddf74ce3b29973a73",
+  "pages": 6,
+  "fields": {
+    "Button1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Document filled in by": {
+      "/V": "Khaled Sallam",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Delivery address": {
+      "/V": "Rua Samuel Heusi, 190 - Centro Itajaí, SC, Brasil",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Customer name": {
+      "/V": "D&I Comércio de Equipamentos Médicos Ltda",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Project Reference & Location": {
+      "/V": "Feira Hospitalar/Exhibition",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Order number": {
+      "/V": "PO-2700-23F",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Date": {
+      "/V": "08/03/2023",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Transport method": {
+      "/V": "Sea",
+      "/DV": "Truck (Standard)",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Truck (Standard)",
+        "Air",
+        "Sea"
+      ],
+      "/Opt": [
+        "Truck (Standard)",
+        "Air",
+        "Sea"
+      ]
+    },
+    "Destination country": {
+      "/V": "Brazil",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Quantity": {
+      "/V": "1",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Installation country": {
+      "/V": "Brazil",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Packaging": {
+      "/V": "Wooden cage (Standard)",
+      "/DV": "Wooden cage + Barrier bag",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Wooden cage (Standard)",
+        "Wooden cage + Barrier bag"
+      ],
+      "/Opt": [
+        "Wooden cage (Standard)",
+        "Wooden cage + Barrier bag"
+      ]
+    },
+    "Unit model": {
+      "/V": "VS 6/2",
+      "/DV": "VS 12/2",
+      "/FT": "/Ch",
+      "/_States_": [
+        "VS 3/1",
+        "VS 3/2",
+        "VS 4/1",
+        "VS 4/2",
+        "VS 6/1",
+        "VS 6/2",
+        "VS 8/1",
+        "VS 8/2",
+        "VS 10/1",
+        "VS 10/2",
+        "VS 12/1",
+        "VS 12/2"
+      ],
+      "/Opt": [
+        "VS 3/1",
+        "VS 3/2",
+        "VS 4/1",
+        "VS 4/2",
+        "VS 6/1",
+        "VS 6/2",
+        "VS 8/1",
+        "VS 8/2",
+        "VS 10/1",
+        "VS 10/2",
+        "VS 12/1",
+        "VS 12/2"
+      ]
+    },
+    "Steam feeding": {
+      "/V": "/Scelta3",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Standard",
+        "/Scelta1",
+        "/Scelta2",
+        "/Scelta3",
+        "/Scelta4"
+      ],
+      "/Opt": ""
+    },
+    "Group1": {
+      "/V": "/Right side",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Right side",
+        "/Scelta1"
+      ],
+      "/Opt": ""
+    },
+    "software setting": {
+      "/V": "/Scelta1",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta1",
+        "/Scelta2"
+      ],
+      "/Opt": ""
+    },
+    "above 2000 meters asl": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Altitude": {
+      "/V": "/Scelta3",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta3",
+        "/Scelta1"
+      ],
+      "/Opt": ""
+    },
+    "elec conn": {
+      "/V": "/Scelta3",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta3",
+        "/Scelta4"
+      ],
+      "/Opt": ""
+    },
+    "elec supply": {
+      "/V": "/Scelta8",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta5",
+        "/Scelta8"
+      ],
+      "/Opt": ""
+    },
+    "compressed air supply": {
+      "/V": "/Scelta9",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta6",
+        "/Scelta9"
+      ],
+      "/Opt": ""
+    },
+    "steam supply": {
+      "/V": "/Scelta6",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta5",
+        "/Scelta6"
+      ],
+      "/Opt": ""
+    },
+    "blow off": {
+      "/V": "/Scelta2",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta1",
+        "/Scelta2"
+      ],
+      "/Opt": ""
+    },
+    "collection": {
+      "/V": "/Scelta4",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta4",
+        "/Scelta3"
+      ],
+      "/Opt": ""
+    },
+    "Notes": {
+      "/V": "User manual language and the Control panel language in PORTUGUESE/ Electrical Connections: 380 V 3∿+N 60Hz",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Group2": {
+      "/V": "/Scelta2",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta1",
+        "/Scelta2"
+      ],
+      "/Opt": ""
+    },
+    "Price list year": {
+      "/V": "2023",
+      "/DV": "2021",
+      "/FT": "/Ch",
+      "/_States_": [
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019"
+      ],
+      "/Opt": [
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019"
+      ]
+    },
+    "Discount": {
+      "/V": "50% discount for a demo machine (Feira Hospitalar/Exhibition)",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Discount_2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Print as PDF": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Control panel language": {
+      "/V": "ENGLISH",
+      "/DV": "RUSSIAN",
+      "/FT": "/Ch",
+      "/_States_": [
+        "CHINESE",
+        "CROATIAN",
+        "DANISH",
+        "DUTCH",
+        "ENGLISH",
+        "FINNISH",
+        "FRENCH",
+        "GERMAN",
+        "ITALIAN",
+        "POLISH",
+        "RUSSIAN",
+        "SLOVENIAN",
+        "SPANISH",
+        "SWEDISH"
+      ],
+      "/Opt": [
+        "CHINESE",
+        "CROATIAN",
+        "DANISH",
+        "DUTCH",
+        "ENGLISH",
+        "FINNISH",
+        "FRENCH",
+        "GERMAN",
+        "ITALIAN",
+        "POLISH",
+        "RUSSIAN",
+        "SLOVENIAN",
+        "SPANISH",
+        "SWEDISH"
+      ]
+    },
+    "User Manual language": {
+      "/V": "ENGLISH",
+      "/DV": "RUSSIAN",
+      "/FT": "/Ch",
+      "/_States_": [
+        "CHINESE",
+        "CROATIAN",
+        "DANISH",
+        "DUTCH",
+        "ENGLISH",
+        "FINNISH",
+        "FRENCH",
+        "GERMAN",
+        "ITALIAN",
+        "POLISH",
+        "RUSSIAN",
+        "SLOVENIAN",
+        "SPANISH",
+        "SWEDISH"
+      ],
+      "/Opt": [
+        "CHINESE",
+        "CROATIAN",
+        "DANISH",
+        "DUTCH",
+        "ENGLISH",
+        "FINNISH",
+        "FRENCH",
+        "GERMAN",
+        "ITALIAN",
+        "POLISH",
+        "RUSSIAN",
+        "SLOVENIAN",
+        "SPANISH",
+        "SWEDISH"
+      ]
+    },
+    "Softened": {
+      "/V": "/Scelta4",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta4",
+        "/Scelta2"
+      ],
+      "/Opt": ""
+    },
+    "Remoted steam generator type": {
+      "/V": "None",
+      "/DV": "1x4SG3 E 32",
+      "/FT": "/Ch",
+      "/_States_": [
+        "None",
+        "1x4SG3 E 32",
+        "1x4SG3 E 48",
+        "1x4SG3 E 64",
+        "1x4SG3 E 80",
+        "1x4SG3 I",
+        "1x4SG3 E/I 32",
+        "1x4SG3 E/I 48",
+        "1x4SG3 E/I 64",
+        "1x4SG3 E/I 80",
+        "2x4SG3 E 96",
+        "2x4SG3 E 128",
+        "2x4SG3 E 160",
+        "2x4SG3 I",
+        "2x4SG3 E/I 96",
+        "2x4SG3 E/I 128",
+        "2x4SG3 E/I 160",
+        "3x4SG3 E 192",
+        "3x4SG3 E 240",
+        "3x4SG3 I",
+        "3x4SG3 E/I 192",
+        "3x4SG3 E/I 240"
+      ],
+      "/Opt": [
+        "None",
+        "1x4SG3 E 32",
+        "1x4SG3 E 48",
+        "1x4SG3 E 64",
+        "1x4SG3 E 80",
+        "1x4SG3 I",
+        "1x4SG3 E/I 32",
+        "1x4SG3 E/I 48",
+        "1x4SG3 E/I 64",
+        "1x4SG3 E/I 80",
+        "2x4SG3 E 96",
+        "2x4SG3 E 128",
+        "2x4SG3 E 160",
+        "2x4SG3 I",
+        "2x4SG3 E/I 96",
+        "2x4SG3 E/I 128",
+        "2x4SG3 E/I 160",
+        "3x4SG3 E 192",
+        "3x4SG3 E 240",
+        "3x4SG3 I",
+        "3x4SG3 E/I 192",
+        "3x4SG3 E/I 240"
+      ]
+    },
+    "Visual": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Eco 2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Jacket 316 L": {
+      "/V": "/Off",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Polishing": {
+      "/V": "/Off",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Remoted vacuum pump": {
+      "/V": "None",
+      "/DV": "RCV 70",
+      "/FT": "/Ch",
+      "/_States_": [
+        "None",
+        "RCV 70",
+        "RCV 110",
+        "RCV 140"
+      ],
+      "/Opt": [
+        "None",
+        "RCV 70",
+        "RCV 110",
+        "RCV 140"
+      ]
+    },
+    "316 Ti": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Frame for vacuum pumps": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Pressure reducer I and E": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box31": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box32": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box33": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box35": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box36": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box37": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box38": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box46": {
+      "/V": "/Sì",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box47": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box48": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box39": {
+      "/V": "/Sì",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box40": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box43": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box44": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box41": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box45": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box450": {
+      "/V": "/Off",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Barcode": {
+      "/V": "None",
+      "/DV": "Loading+ Unloading side",
+      "/FT": "/Ch",
+      "/_States_": [
+        "None",
+        "Loading side",
+        "Unloading side",
+        "Loading+ Unloading side"
+      ],
+      "/Opt": [
+        "None",
+        "Loading side",
+        "Unloading side",
+        "Loading+ Unloading side"
+      ]
+    },
+    "Connection to conveyors": {
+      "/V": "None",
+      "/DV": "Loading+ Unloading side",
+      "/FT": "/Ch",
+      "/_States_": [
+        "None",
+        "Loading side",
+        "Unloading side",
+        "Loading+ Unloading side"
+      ],
+      "/Opt": [
+        "None",
+        "Loading side",
+        "Unloading side",
+        "Loading+ Unloading side"
+      ]
+    },
+    "NCG sensor": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Validation": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "IQ OQ FAT": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Checkbox 51": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box489": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box490": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Sì",
+        "/Off"
+      ],
+      "/Opt": ""
+    }
+  },
+  "widgets": [
+    {
+      "name": "Button1",
+      "page": 1,
+      "state": "",
+      "rect": [
+        195.351,
+        765.587,
+        412.354,
+        785.587
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Button1",
+      "page": 1,
+      "state": "",
+      "rect": [
+        196.901,
+        780.807,
+        413.903,
+        800.807
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Document filled in by",
+      "page": 1,
+      "state": "",
+      "rect": [
+        35.375,
+        684.883,
+        185.375,
+        701.813
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Delivery address",
+      "page": 1,
+      "state": "",
+      "rect": [
+        35.375,
+        644.799,
+        185.375,
+        664.109
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Customer name",
+      "page": 1,
+      "state": "",
+      "rect": [
+        212.253,
+        685.123,
+        362.776,
+        701.573
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Project Reference & Location",
+      "page": 1,
+      "state": "",
+      "rect": [
+        381.832,
+        685.096,
+        563.937,
+        700.58
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Order number",
+      "page": 1,
+      "state": "",
+      "rect": [
+        381.832,
+        644.772,
+        469.387,
+        663.116
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Date",
+      "page": 1,
+      "state": "",
+      "rect": [
+        479.473,
+        644.772,
+        563.937,
+        663.116
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Transport method",
+      "page": 1,
+      "state": "",
+      "rect": [
+        212.27,
+        645.282,
+        362.759,
+        663.626
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Destination country",
+      "page": 1,
+      "state": "",
+      "rect": [
+        127.317,
+        217.024,
+        261.344,
+        239.43
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Quantity",
+      "page": 1,
+      "state": "",
+      "rect": [
+        390.719,
+        267.289,
+        432.879,
+        287.368
+      ],
+      "appearances": [
+        "/Resources",
+        "/Filter",
+        "/BBox"
+      ]
+    },
+    {
+      "name": "Installation country",
+      "page": 1,
+      "state": "",
+      "rect": [
+        439.204,
+        219.024,
+        573.437,
+        241.43
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Packaging",
+      "page": 1,
+      "state": "",
+      "rect": [
+        88.333,
+        151.959,
+        261.344,
+        173.406
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Unit model",
+      "page": 1,
+      "state": "",
+      "rect": [
+        89.87,
+        265.89,
+        261.344,
+        285.969
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Control panel language",
+      "page": 1,
+      "state": "",
+      "rect": [
+        142.371,
+        100.144,
+        261.344,
+        120.144
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "User Manual language",
+      "page": 1,
+      "state": "",
+      "rect": [
+        451.206,
+        153.259,
+        573.437,
+        173.259
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Steam feeding",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        33.128,
+        639.061,
+        51.128,
+        657.061
+      ],
+      "appearances": [
+        "/Standard",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Steam feeding",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        136.503,
+        639.061,
+        154.503,
+        657.061
+      ],
+      "appearances": [
+        "/Scelta1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Steam feeding",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        241.681,
+        639.061,
+        259.681,
+        657.061
+      ],
+      "appearances": [
+        "/Scelta2",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Steam feeding",
+      "page": 2,
+      "state": "/Scelta3",
+      "rect": [
+        345.855,
+        639.061,
+        363.855,
+        657.061
+      ],
+      "appearances": [
+        "/Scelta3",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Steam feeding",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        451.818,
+        639.061,
+        469.818,
+        657.061
+      ],
+      "appearances": [
+        "/Scelta4",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Group1",
+      "page": 2,
+      "state": "/Right side",
+      "rect": [
+        32.401,
+        576.191,
+        50.401,
+        594.191
+      ],
+      "appearances": [
+        "/Right side",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Group1",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        286.178,
+        576.191,
+        304.178,
+        594.191
+      ],
+      "appearances": [
+        "/Scelta1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "software setting",
+      "page": 2,
+      "state": "/Scelta1",
+      "rect": [
+        32.401,
+        488.865,
+        50.401,
+        506.865
+      ],
+      "appearances": [
+        "/Scelta1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "software setting",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        286.178,
+        488.865,
+        304.178,
+        506.865
+      ],
+      "appearances": [
+        "/Scelta2",
+        "/Off"
+      ]
+    },
+    {
+      "name": "above 2000 meters asl",
+      "page": 2,
+      "state": "",
+      "rect": [
+        417.932,
+        340.541,
+        548.492,
+        353.621
+      ],
+      "appearances": []
+    },
+    {
+      "name": "Altitude",
+      "page": 2,
+      "state": "/Scelta3",
+      "rect": [
+        32.401,
+        337.081,
+        50.401,
+        355.081
+      ],
+      "appearances": [
+        "/Scelta3",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Altitude",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        286.178,
+        337.081,
+        304.178,
+        355.081
+      ],
+      "appearances": [
+        "/Scelta1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "elec conn",
+      "page": 2,
+      "state": "/Scelta3",
+      "rect": [
+        31.841,
+        217.803,
+        49.841,
+        235.803
+      ],
+      "appearances": [
+        "/Scelta3",
+        "/Off"
+      ]
+    },
+    {
+      "name": "elec conn",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        287.532,
+        218.286,
+        305.532,
+        236.286
+      ],
+      "appearances": [
+        "/Scelta4",
+        "/Off"
+      ]
+    },
+    {
+      "name": "elec supply",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        287.532,
+        149.157,
+        305.532,
+        167.157
+      ],
+      "appearances": [
+        "/Scelta5",
+        "/Off"
+      ]
+    },
+    {
+      "name": "elec supply",
+      "page": 2,
+      "state": "/Scelta8",
+      "rect": [
+        31.841,
+        149.157,
+        49.841,
+        167.157
+      ],
+      "appearances": [
+        "/Scelta8",
+        "/Off"
+      ]
+    },
+    {
+      "name": "compressed air supply",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        287.532,
+        80.92,
+        305.532,
+        98.92
+      ],
+      "appearances": [
+        "/Scelta6",
+        "/Off"
+      ]
+    },
+    {
+      "name": "compressed air supply",
+      "page": 2,
+      "state": "/Scelta9",
+      "rect": [
+        31.841,
+        80.437,
+        49.841,
+        98.437
+      ],
+      "appearances": [
+        "/Scelta9",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Group2",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        286.178,
+        404.245,
+        304.178,
+        422.245
+      ],
+      "appearances": [
+        "/Scelta1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Group2",
+      "page": 2,
+      "state": "/Scelta2",
+      "rect": [
+        32.401,
+        404.245,
+        50.401,
+        422.245
+      ],
+      "appearances": [
+        "/Scelta2",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Softened",
+      "page": 3,
+      "state": "/Off",
+      "rect": [
+        287.532,
+        644.429,
+        305.532,
+        662.429
+      ],
+      "appearances": [
+        "/Scelta2",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Softened",
+      "page": 3,
+      "state": "/Scelta4",
+      "rect": [
+        32.323,
+        644.429,
+        50.323,
+        662.429
+      ],
+      "appearances": [
+        "/Scelta4",
+        "/Off"
+      ]
+    },
+    {
+      "name": "steam supply",
+      "page": 3,
+      "state": "/Off",
+      "rect": [
+        287.532,
+        576.335,
+        305.532,
+        594.335
+      ],
+      "appearances": [
+        "/Scelta5",
+        "/Off"
+      ]
+    },
+    {
+      "name": "steam supply",
+      "page": 3,
+      "state": "/Scelta6",
+      "rect": [
+        32.323,
+        576.335,
+        50.323,
+        594.335
+      ],
+      "appearances": [
+        "/Scelta6",
+        "/Off"
+      ]
+    },
+    {
+      "name": "blow off",
+      "page": 3,
+      "state": "/Off",
+      "rect": [
+        287.532,
+        507.794,
+        305.532,
+        525.794
+      ],
+      "appearances": [
+        "/Scelta1",
+        "/Off"
+      ]
+    },
+    {
+      "name": "blow off",
+      "page": 3,
+      "state": "/Scelta2",
+      "rect": [
+        32.323,
+        507.794,
+        50.323,
+        525.794
+      ],
+      "appearances": [
+        "/Scelta2",
+        "/Off"
+      ]
+    },
+    {
+      "name": "collection",
+      "page": 3,
+      "state": "/Off",
+      "rect": [
+        287.532,
+        438.714,
+        305.532,
+        456.714
+      ],
+      "appearances": [
+        "/Scelta3",
+        "/Off"
+      ]
+    },
+    {
+      "name": "collection",
+      "page": 3,
+      "state": "/Scelta4",
+      "rect": [
+        32.323,
+        438.714,
+        50.323,
+        456.714
+      ],
+      "appearances": [
+        "/Scelta4",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Notes",
+      "page": 3,
+      "state": "",
+      "rect": [
+        35.41,
+        305.625,
+        559.378,
+        392.76
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Remoted steam generator type",
+      "page": 4,
+      "state": "",
+      "rect": [
+        500.437,
+        633.143,
+        556.029,
+        647.834
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Visual",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.146,
+        653.751,
+        525.32,
+        667.925
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Eco 2",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.146,
+        601.066,
+        525.32,
+        615.239
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Jacket 316 L",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.146,
+        586.125,
+        525.32,
+        600.298
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Polishing",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.146,
+        570.92,
+        525.32,
+        585.093
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Remoted vacuum pump",
+      "page": 4,
+      "state": "",
+      "rect": [
+        502.676,
+        541.805,
+        557.019,
+        555.818
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "316 Ti",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        556.615,
+        525.296,
+        570.789
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Frame for vacuum pumps",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        527.247,
+        525.296,
+        541.42
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Pressure reducer I and E",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        474.739,
+        525.296,
+        488.912
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box31",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        459.888,
+        525.296,
+        474.062
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box32",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        398.547,
+        525.296,
+        412.72
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box33",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        375.78,
+        525.296,
+        389.953
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box35",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        360.921,
+        525.296,
+        375.094
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box36",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        346.23,
+        525.296,
+        360.403
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box37",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.364,
+        331.975,
+        525.055,
+        345.665
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box38",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        313.291,
+        525.296,
+        327.465
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box46",
+      "page": 4,
+      "state": "/Sì",
+      "rect": [
+        511.401,
+        107.241,
+        525.574,
+        121.415
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box47",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.401,
+        92.9,
+        525.574,
+        107.073
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box48",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.401,
+        78.622,
+        525.574,
+        92.796
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box39",
+      "page": 4,
+      "state": "/Sì",
+      "rect": [
+        511.401,
+        234.168,
+        525.574,
+        248.342
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box40",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.401,
+        218.827,
+        525.574,
+        233.0
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box43",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.401,
+        163.22,
+        525.574,
+        177.394
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box44",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.401,
+        141.879,
+        525.574,
+        156.052
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box41",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.401,
+        204.012,
+        525.574,
+        218.185
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box45",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.401,
+        256.605,
+        525.574,
+        270.778
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box450",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.331,
+        279.764,
+        525.504,
+        293.937
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Barcode",
+      "page": 4,
+      "state": "",
+      "rect": [
+        483.613,
+        185.89,
+        554.674,
+        199.467
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Connection to conveyors",
+      "page": 4,
+      "state": "",
+      "rect": [
+        484.777,
+        509.355,
+        555.838,
+        522.932
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "NCG sensor",
+      "page": 4,
+      "state": "/Off",
+      "rect": [
+        511.188,
+        424.741,
+        525.361,
+        438.914
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Validation",
+      "page": 5,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        542.727,
+        525.296,
+        556.901
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "IQ OQ FAT",
+      "page": 5,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        527.583,
+        525.296,
+        541.756
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Checkbox 51",
+      "page": 5,
+      "state": "",
+      "rect": [
+        511.123,
+        600.225,
+        525.296,
+        614.399
+      ],
+      "appearances": []
+    },
+    {
+      "name": "Check Box489",
+      "page": 5,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        644.046,
+        525.296,
+        658.22
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box490",
+      "page": 5,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        617.349,
+        525.296,
+        631.523
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Check Box489",
+      "page": 5,
+      "state": "/Off",
+      "rect": [
+        510.986,
+        686.088,
+        525.159,
+        700.262
+      ],
+      "appearances": [
+        "/Sì",
+        "/Off"
+      ]
+    },
+    {
+      "name": "Price list year",
+      "page": 6,
+      "state": "",
+      "rect": [
+        85.921,
+        670.438,
+        162.11,
+        691.834
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Discount",
+      "page": 6,
+      "state": "",
+      "rect": [
+        39.564,
+        579.277,
+        556.348,
+        621.796
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Type",
+        "/Subtype",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Discount_2",
+      "page": 6,
+      "state": "",
+      "rect": [
+        39.564,
+        501.839,
+        556.348,
+        547.152
+      ],
+      "appearances": []
+    },
+    {
+      "name": "Print as PDF",
+      "page": 6,
+      "state": "",
+      "rect": [
+        170.42,
+        197.043,
+        406.544,
+        261.288
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Button1",
+      "page": 6,
+      "state": "",
+      "rect": [
+        147.006,
+        176.812,
+        429.957,
+        193.554
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    },
+    {
+      "name": "Button1",
+      "page": 6,
+      "state": "",
+      "rect": [
+        187.103,
+        160.947,
+        389.861,
+        176.758
+      ],
+      "appearances": [
+        "/Matrix",
+        "/Resources",
+        "/Filter",
+        "/BBox",
+        "/Subtype",
+        "/Type",
+        "/FormType"
+      ]
+    }
+  ],
+  "first_page_text": "Available options checklist  \nSTEELCO S.p.A \nVia Balegante 27 - 31039 RIESE PIO X (TV) \nTel. 0039 0423 7561 - Fax 0039 0423 755528 - www.steelcogroup.com - e-mail: info@steelcogroup.com \nCapitale sociale Euro 3.000.000,00 iv - C.F./P.IVA e Numero Registro Imprese di Treviso: 04311220265 - REA TV 339832 \n Document filled in by: Customer name: Project Reference & Location: \n Delivery address: Transport method: Order number:       Date: \nVS – models \nSteam sterilizing autoclaves \nStandard configuration: \n• electrical conn. 400V 3∿+N 50Hz\n• fully assembled (total width 1.000 mm\nVS 3, 1.250 mm VS 4, total with 1.100mm\nVS 6 to VS 12)\n• ECO 1 water saving configuration\n• 7” touch screen HMI (on loading\nside only)\n• printer on loading side\n• blow off lines of the safety valves\ncollected (to specify if below or\nabove)\n• chamber gaskets inflated by steam\n• loading side paneling (loading and\nback side paneling on double door\nmodels)\nUnit model _______________________ Quantity _________ \nDestination country _______________ Installation country*____________________\n*subject to verification of commercial agreements and product \nregistrations. Version for installation in Russian Federation are equipped \nwith ø 100 mm pressure gauges.\nPackaging _______________________ User manual language __________________ \nControl panel language __________ \nRev.01",
+  "format_method": "pypdf",
+  "error": "",
+  "ocl_format": "new"
+}

@@ -1,0 +1,1535 @@
+[
+  {
+    "file": "00_INPUT Documents/BOM Master AND BOM multi-level OdP EXAMPLE.xlsx",
+    "sheet": "BOM G1.5 Machine (OdP 26000742)",
+    "rows": 656,
+    "columns": 8,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "1:#",
+          "2:Level",
+          "3:Father Material",
+          "4:Sequence",
+          "5:Son Material",
+          "6:Material handling phase",
+          "7:Son Material Description",
+          "8:Qty."
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/BOM Master AND BOM multi-level OdP EXAMPLE.xlsx",
+    "sheet": "BOM G1.5 Master (VS12NVD)",
+    "rows": 776,
+    "columns": 8,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "1:#",
+          "2:Level",
+          "3:Father Material",
+          "4:Sequence",
+          "5:Son Material",
+          "6:Material handling phase",
+          "7:Son Material Description",
+          "8:Qty."
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Cusano BOM grp_variant.xlsx",
+    "sheet": "Query1",
+    "rows": 27018,
+    "columns": 10,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "1:COD_PADRE",
+          "2:DESCRIZIONE_P",
+          "3:COD_COMPONENTE",
+          "4:DESCRIZIONE",
+          "5:SEQUENZA",
+          "6:CI",
+          "7:OPERAZIONE",
+          "8:GR",
+          "9:VARIANTE",
+          "10:DESCRIZIONE_C"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Cusano BOM grp_variant.xlsx",
+    "sheet": "Foglio1",
+    "rows": 1,
+    "columns": 1,
+    "header_candidates": [],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Historical Components OdP of G1.5.xlsx",
+    "sheet": "MATOP00F",
+    "rows": 883816,
+    "columns": 5,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "1:Ordine di Produzione",
+          "2:Articolo Ordine di Produzione",
+          "3:Articolo BOM",
+          "4:Descr. articolo BOM",
+          "5:Quantità"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Historical Components OdP of G1.5.xlsx",
+    "sheet": "Foglio1",
+    "rows": 102,
+    "columns": 1,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "1:LISTA CODICI"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Master multi-level BOM extraction Liv8 G1.5.xlsx",
+    "sheet": "Input",
+    "rows": 102,
+    "columns": 1,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "1:LISTA CODICI"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Master multi-level BOM extraction Liv8 G1.5.xlsx",
+    "sheet": "Output",
+    "rows": 89094,
+    "columns": 30,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "1:#",
+          "2:Livello",
+          "3:Padre",
+          "4:Sequenza",
+          "5:Figlio",
+          "6:Fase asserv.",
+          "7:Descrizione",
+          "8:CU",
+          "9:Ta",
+          "10:Tp",
+          "11:Tg",
+          "12:Famiglia",
+          "13:Costo 6",
+          "14:Costo per Macchina",
+          "15:Unità di Misura",
+          "16:M/B",
+          "17:Cod. Fornitore",
+          "18:Fornitore",
+          "19:Data inizio validità",
+          "20:Data fine validità",
+          "21:Disegno",
+          "22:Assemblato in Linea",
+          "23:LINEA"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Master multi-level BOM extraction Liv8 G1.5.xlsx",
+    "sheet": "Foglio1",
+    "rows": 66,
+    "columns": 1,
+    "header_candidates": [],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "Configuratore",
+    "rows": 1468,
+    "columns": 16383,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "15:MODELLI",
+          "19:MAT. RECIPIENTE",
+          "22:FINITURA RECIPIENTE",
+          "25:TENSIONE ELETTRICA",
+          "28:VERSIONE",
+          "31:ALIMEN.GUARNIZIONI",
+          "34:ECO",
+          "37:GRUPPO GENER. VUOTO",
+          "40:RIDUTTORE DI PRESSIONE LINEA VAPORE",
+          "43:TEST ARIA",
+          "46:TEST VAPORE",
+          "49:DEGASATORE",
+          "52:SISTEMA DI CARICO DEL PRODOTTO",
+          "55:CONVOGL. VDS",
+          "58:MANOMETRI VANO TECNICO (C14)",
+          "61:PANNELLATURE OPTIONAL",
+          "64:SMONTAGGIO",
+          "67:VASCA RECUPERO CONDENSE",
+          "70:ANCORAGGIO ANTISIMICO",
+          "73:MANOMETRI",
+          "76:CONTATTI AUSILIARI",
+          "79:PANNELLI OP. HMI",
+          "82:UPS",
+          "85:STEELCODATA",
+          "88:REGISTR. INDIP. (C14)",
+          "91:RFID PER OPERATORE",
+          "94:BARCODE SCANNER",
+          "97:AUTOSTART",
+          "100:ISOLAMENTO ACUSTICO",
+          "103:PRESSOSTATO AGGIUNTIVO PS70/PS70A",
+          "106:SCARICO AUT. GV",
+          "109:CONN.LATO CARICO",
+          "112:LINGUA HMI",
+          "115:IMBALLO"
+        ]
+      },
+      {
+        "row": 80,
+        "labels": [
+          "14:DESCRIZIONE",
+          "15:CAMPO",
+          "17:NOTE PROVVISORIE",
+          "19:CODICE UDI ?"
+        ]
+      },
+      {
+        "row": 118,
+        "labels": [
+          "1:VS4",
+          "2:VS6",
+          "3:VS8",
+          "4:VS10",
+          "5:VS12",
+          "6:N",
+          "7:P",
+          "8:V",
+          "9:E",
+          "10:I",
+          "11:EV",
+          "12:EI",
+          "14:FILTRO",
+          "15:Numero parte",
+          "16:Revisione",
+          "17:Descrizione",
+          "18:QTÀ",
+          "19:CODICE",
+          "20:Link DISEGNO",
+          "21:SPARE PART GROUP"
+        ]
+      }
+    ],
+    "note": "sparse/form layout; declared columns inflated by formatting"
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "Revisioni",
+    "rows": 41,
+    "columns": 4,
+    "header_candidates": [
+      {
+        "row": 2,
+        "labels": [
+          "1:01",
+          "2:Variato le formule di + di 400 codici per inserire versione VS SC ; Aggiunto codici nuovi BM per VS SC ; Aggiunto revisione al nome file ; aggiunto foglio Revisioni. Inserito particolari per opt antisismico anche su serie H e Verticali con vaschetta raccogligocce.",
+          "3:N/A"
+        ]
+      },
+      {
+        "row": 5,
+        "labels": [
+          "1:04",
+          "2:Aggiunto portatarga SELO per mercato Cinese H1091252A; aggiunto cod. H2165790A per le VS6H con degasatore; aggiornato revisione pannelli; aggiunto codici 4DS-UPS; aggiunto cod. H9025127A e H9025128A per QE VS4G2; aggiunto cod. H0300548A anche per VS SLIM;aggiunto lingua RUMENO",
+          "3:N/A"
+        ]
+      },
+      {
+        "row": 8,
+        "labels": [
+          "1:07",
+          "2:Revisionato assieme ADS per passaggio cavi con sistema Icotek; Rimosso nota \"togliere dal BM\" sul codice I25117 - Aggiunto formule per opzione manometri Cina - Messo qtà Sensore NCG a zero perché gestito come accessorio - Rimesso formula aggiornamento automatico filtro - Aggiunto pannello boccaporto con asole per Hupfer - aggiunto PT con opzione NANODAC",
+          "3:N/A"
+        ]
+      },
+      {
+        "row": 11,
+        "labels": [
+          "1:10",
+          "2:EC 026-24 _ Cambiato i gruppi pompa/scambiatori da KELVION a ONDA - H0300933A, H0300934A, H0300935A, H0300936A, H0300937A, H0300939A (+ aggiunto bypass su ECO2) + corretto bug su CHOICE NOT ALLOWED sulle tensioni. + revisionato gruppi H0264400E, H0299110D, H0300206B, H0299225A, H0299226A, H0299227A, H0299228A, H3014700B + aggiunto componenti con predisposizione 4d + Cambiato LIVELLO VISIVO H5071936B in H0300855A+ aggiunto formula su H2165836A + cambiato assieme movimentazione porta da H0286200 a H0300071B + H0300548B->C",
+          "3:709/24",
+          "4:2024-08-27 00:00:00"
+        ]
+      },
+      {
+        "row": 12,
+        "labels": [
+          "1:11",
+          "2:EC_042_24  modifiche distinte QE per cambio codici PILZ. I24112 passa a I27692. I24984 passa a I27691. A seguito della gestione cablaggio porte da parte nell'UT vengono portate a 0 i codici relativi all'HMI e memoria. Di conseguenza viene aggiornata la revisione dei BM relativi / formule su codici H5067000,H5072655\nRiga 1035: eliminata formula =SE($O$77=$AB$2;\"X\";\"\") --> Non verrà più richiesto di togliere 1x I25116 quando versione solo \"V\" in quanto codice già non presente negli assiemi BM\nAggiornamento revisione assiemi\nAggiunto H2164631A quando ci sono i conveyor\nRevisionato assieme pompe remotate ECO1 - ECO2  (25/10/1968)\nRevisionato copertina VS15/2 H (13/11/2024)",
+          "3:scheda 6/25",
+          "4:2024-01-16 00:00:00"
+        ]
+      },
+      {
+        "row": 14,
+        "labels": [
+          "1:13",
+          "2:Aggiunto flessibile I25967 L=2000  e I25870 L=1400 per utenze Chilled + H0264600F\nAggiunto N°1 pz dl cod. H2165790B\nRevisionato dis. H2164886C--> D\nAggiunto assiemi H0301093A - H0301094A Per vers. 8-10-12 SC (16/12/24)\nRevisionato H5069800D-->E   H5071993C-->D  (17/12/24)\nAggiunto codici QE e BM per vers. pompa olio (20/12/24)\nTolto livellostato dal tank di scarico con POMPE REMOTATE\nSistemato formule per pannelli VS H G2 con manometri WIKA x CINA (Ora escono, poi ci sono al primo livello le indicazioni x togliere i manometri standard e aggiungere i Wika)\nSistemato formula per H4086900, non usciva con opzione conveyor da ambo i lati\nRevisionato cod. H0299618 da \"A\" a \"B\" e H0299625 da \"A\" a \"B\".\nRevisionato H0300071B -> C  (sostituito riduttore motore e pistrina micro)\nRevisionato H0261400C -> D  -  H0261500B -> C     (piastrina micro)\nInserito versione SW / Disegno elettrico e Manuale - Perchè la modifica del pulsante di reset deve essere congiunta\nInserito quadro elettrico per pompe remotate H9025349A (mancava)\nModificato formule per assiemi resistenze (non uscivano con modelli SC)\nAssiemi resistenze generatore da Rev.B a Rev.C (introduzione resistenze 415V)\nAggiunto formule e codici nuovi per assiemi resistenze da 220/230/380V 50/60hz - H9025355A-H9025356A-H9025357A-H9025358A-H9025359A-H9025360A-H9025361A\nAggiornato H5072057A->B tolto valvola manuale su gruppo AIR DETECTOR come da modifica in p&id\nRevisionato assiemi tetto di tutte le VS Slim e Serie H (No SC) 13/03/25  (aggiunto fori per pannellatura aggiuntiva SteelcoRevisionato \nRevisionato assieme Air Tight VS slim",
+          "3:scheda 272/25",
+          "4:2025-03-18 00:00:00"
+        ]
+      },
+      {
+        "row": 15,
+        "labels": [
+          "1:14",
+          "2:Aggiunte righe con assorbimenti elettrici per etichetta certificazione MDR\nAggiunto campo scelta macchina smontata o intera (25/03/25)\nAggiunto imballi - casse intere (25/03/25)\nRevisionato gruppo Eco Vac H0301079A--> B (25/03/25)\nRevisionato basamenti telaio VS SLIM 8-10-12 (27/03/25)\nAggiornamento codici gruppo pneumatico per configurazione Indirect Steam + Air Detector\nPer tensione 220V/50Hz e 220V/60Hz aggiunta formula > SCELTA NON AMMESSA\nModifica formule per assiemi resistenze 220/230/380V > 64kW e 80kW disponibili solo per 380V, non disponibile per 220V e 230V\nAggiunti assieme resistenze + cavi per serie SC (non andavano bene quelli della serie V > Serie SC prevede cavi più lunghi)\nRevisionati gruppi H5068200D -> E     H5071989C -> D  (03/04/2025)\nRevisionato assiemi H5071972E-H5071962E- H5071961C-H5071983C-H5072082D-H5072077B-H5072081B-H5072350C-H5072351B-H5072352C (sostituito flangia H5018200C con la H5072690A) (04-04-25)\nRevisionato H0300171C-->D (sostituito viti tensionamento cinghia) (11-04-2025)\nRevisionati assiemi BM unità SC per allineamento cablaggio Covi con SMC\nAggiunte righe con l'indicazione dello schema pneumatico in uso\nInserita colonna \"U\" SPARE PART GROUP - indicazione del gruppo per gli esplosi \nSostituito H0300322A con H0300804B FILTRO SCARICO VS G2 H NEW\nSostituito H0165700A con H0300812B FILTRO SCARICO CAMERA VS CON LINGUETTE\nCambiato codice convertitore DC/DC per accessorio bar code da I27070 (fuori produzione) a I28321\nAggiunto lingua BULGARO (29/08/25)"
+        ]
+      },
+      {
+        "row": 16,
+        "labels": [
+          "1:15",
+          "2:Aggiornamento BM versioni EV/EI N HMI 10\" (30/04/2025)\nCon accessorio INDIPENDENT RECORDER comparivano 2 Nanodac > Sistemato (05/05/2025) P.P.\nCon accessorio SET UP INDIPENDENT RECORDER compariva sonda PT100 con cavo siliconico > Sostituito codice I09944C con codice I04071 (05/05/2025) P.P.\nSostituzione codici per passaggio da Metalwork a SMC (05/05/2025) P.P.\nAggiunto a menu, la selezione se PREDISPOSIZIONE o presenza CONVEYOR - Aggiunto kit BUMPER (31/07/25)BG.\nModificato formula su codice \nSteelcoData è uno standard dal 2023 > Rimossi dal 1° livello i relativi componenti, aggiunti negli assiemi QE (05/05/2025) P.P.\nAggiunto 1xI23095 con accessorio o predisposizione INDIPENDENT RECORDER (05/05/2025) P.P.\nTolta formula per codice I26795 (H9025280A) > Viene inserito direttamente nei BM versione N (08/05/2025) P.P.\nFormula errata per assieme QE pompa remotata H9025349A > Sistemato (08/05/2025) P.P.\nRimosse formule per codici H9024598A, I23866 e I22569 (accessorio 4D sensor) > non usati, già inclusi nel cablaggio rapido Covi (09/05/2025) P.P.\nRimosse formule per codici H9024856A e I26858 (prolunghe sonde PT1000) > non più necessari con sonde da 5m (09/05/2025) P.P.\nMancava codice quadro elettrico potenza per G2 H 12U, veniva selezionato quello per le 15U-18U ma la componestistica è diversa > Inserito H9025396 (19/05/2025) P.P.\nPer G2 H versione \"I\" veniva selezionato il quadro elettrico versione \"E, EV, EI\" > Aggiunti quadri elettrici H9025397A, H9025398A, H9025399A, H9025400A, H9025401A, H9025402A, H9025403A, H9025404A per versione \"I\" (19/05/2025) P.P.\nPer G2 revisionato assiemi e disegni (richiesta rif. \"Miglioramento continuo\" punti 69-70-73-74-75-76-78-87-88, più vari aggiornamneti di distinte) - H0299094C -->D, H0299156E-->F, H0286700D-->E, H0299098C-->D, H0299091D-->E, H5069800E-->F, H5071993D-->E, H4097200C-->D, H0299387C-->D, H0299402B-->C, H2164691A-->B, H2164961A-->B, H0299015B-->C, H0299020B-->C, H0299019B-->C, H0299023C-->D, H0299022C-->D, H0299014B-->C. (20/06/2025 - B.M.)\nPer G2 revisionata assiemi e disegni (rif. Bertolini) H0299016A-->B, H0299021A-->B, H0299024B-->C, H0286200C-->E (aggiornato distinta, sostituito da H0300071E), H0300071D-->E, H7072010B-->C, H0300935A-->B, H0300937A-->B, H0301093A-->B, H0301094A-->B, H0301123A-->B sostituisce H0299381D, H0301124A-->B sostituisce H0299380D  (24/07/2025 - B.M.)\nPer G2 Slim versione EI modificate formule in modo da selezionare assieme resistenze serie SC che prevede il cavo 500mm più lungo. Essendoci il tubo per l'ingresso del vapore industriale in prossimità del lato SX del carter resistenze, è necessario effettuare l'ingresso cavi sul lato DX del carter ma capovolgendo il quadro elettrico per il trasporto i cavi risultavano corti. (18/06/2025) P.P.\nSostituzione degli assiemi BM a seguito dell'introduzione del progetto MES. (23/06/2025) P.P.\nAggiunti cablaggi Covi per box conveyor e accessori esterni QE3 (25/06/2025) P.P.\nAggiuntI codici assieme H0*** box conveyor (25/06/2025) P.P.\nAggiornate revisioni schema elettrico per Slim e H da \"Q\" a \"R\" e per SC da \"D\" a \"E\" (10/07/20258) P.P.\nAggiornate revisioni schema pneumatico per Slim e H da \"D\" a \"E\" (10/07/20258) P.P.\nAggiunta indicazione schema elettrico per box conveyor (10/07/2025) P.P.\nModificato formula su codice H2165836B (Usciva sempre e non solo con le SC) 25/07/25 B.G.\nPer accessorio UPS eliminati singoli codici e aggiunto assieme. Si elimina inoltre la scatola Gewiss e si aggiunge una staffa a misura (25/07/2025) P.P.\nAggiunto assieme H0301358A (per versione pompe remotate in colonna) ed eliminato i pz singoli che lo componevano (31/07/25 -  S.M.)\nRevisionato e aggiornato H0299110D-->E, H0264500E-->F, H0300936A-->B, H0300935B-->C, H0299094D-->E  (08/08/2025 B.M.)\nAggiunto supporto scatola bumpers H2166365A (02/09/25 BG)\nAggiunti assiemi per predisposizione conveyors (04/09/2025) P.P.\nGruppi pompa delle VS8/10/12 +VS6/9H sostituito pompa I22832 con Speck VZ75 - H0300936B->H0301094B;H0300935C->H0301093B; H0264500F->H0300206C (BG 05/09/25)\nAggiunto lingua: TURCO (Richiesta di Loris Bellon 22/09/2025)\nAggiunto lingua: LITUANO (Richiesta di Loris Bellon 01/10/2025)\nCodice 400026 sostituito con 054705400 (24/10/2025) P.P.",
+          "3:1248/25",
+          "4:2025-09-18 00:00:00"
+        ]
+      },
+      {
+        "row": 17,
+        "labels": [
+          "1:16",
+          "2:Inserito 4D SENSOR NEW 2025 su SLIM + H e relative Predisposizioni - (I23308->H0301446A; H0298995A->H0301432A; H0299492A->H0301433A; H0299092A->H0301437A; H0299936A->H0301438A; H0299490A->H0301439A)\nVariato formule e qtà per codice H2164775 (uscivano qtà errate con le VS G2 SC)\nPer versione 380/60hz aggiunto codice della pompa da togliere I23159 -> I22832 (togliere)\nAggiunto nota aggiuntiva sulle connessioni USB o ethernet a pannello frontale -> NON USARE\nRevisionato il cod. H0301190 da \"A\" a \"B\"\nRevisionato cod. H0300548 da D a E (cambiato dado in gabbia da M5 a M6) M.S 03/11/2025\nRevisionato cod. H0300206C-->D, H0301391A-->B (09/09/2025 - M.B.)\nRevisionato cod. H5069500D-->E, H5068100C-->D, (rif. punti 103 e 114 miglioramento continuo 05/11/2025 - M.B.)  \nAggiunto cod. P4382246039 -STAFFA PER PANNELLO REMOTATO CONVEYOR - ( 04/11/2025 - M.B.) \nCreato nuovo codice H0301528A sotituisce H2165462C revisionato in -->D (Rif. punto141 miglioramento continuo 07/11/2025 - M.B.)\nAggiunto pompa olio cod. H02301499A e cod. H0301498A per VS 18H  L.T.\nAggiunto cod. H0301512A (scarico camera pompa olio) e cod. H0301522A (scarico camera con guarniz. aria) per VS 18H   L.T.\nAggiunto cod. H0301500A (semi telaio generatore con Ecovac) per VS 18H  L.T.\nRevisionato cod. H0299179B-->C L.T.\nAggiunto H2166419A (solo per vers. pompa olio VS6) (M.S. 10/11/25)\nTolto a primo livello I20984 - errore / obsoleto (BG)\nPer G2 Slim quadro ribaltabile (versione smontabile) necessari cablaggi resistenze più lunghi >>> usati medesimi assiemi delle G2 SC che hanno il cavo 0,5m più lungo (28/11/2025) P.P.",
+          "3:1622/25",
+          "4:2025-11-18 00:00:00"
+        ]
+      },
+      {
+        "row": 18,
+        "labels": [
+          "1:17",
+          "2:Variato formule imballi SC (H8009309A; H8009310B; H8009311B; H8009312A; H8009313A) per integrare versione \"SMONTATA\". Aggiunto H8009623A per VS 12 SC SMONTATA.    L.T.\nAggiunto le gabbie come opzione di imballo (H8009379A; H8009348A; H8009380A; H8009355A; H8009384A; H8009362A; H8009386A; H8009368A; H8009391A; H8009471A; H8009477A; H8009482A; H8009486A; H8009490A; H8009521A; H8009536A; H8009542A; H8009549A; H8009563A; H8009628A)   L.T.\nRevisionato cod. H0300090C(assieme telaio tetto vs8); H0300632C (telaio vs8); H0298929C (assieme basamento) aggiunto forature per consentire Smontaggio per VS 8 SC  L.T.\nRevisionato palo cod. H2164775E (per consentire opzione smontaggio G2 SC) e variata quantità per VS 8 SC  L.T.\nRevisionata piastra supporto Q.E. cod. H2165393C; H2165711B  (per consentire opzione smontaggio G2 SC)  L.T.\nAggiunta staffa cod. H2166421A per quadro smontabile VS SC  L.T.\nAggiornato distinte H0301093B-->C;H0301094B-->C;H0300206D-->E;H0301124C-->D;H0301123C-->D (M.B. - 03/12/2025)\nAggiornato distinte H5068100D-->E; H5069500E-->F Creati nuovi codici H5072773A e H5072775A (M.B. - 02/02/2026)  \nAggiornato distinte H0298871B-->C; H0286700E-->F; H0299094E-->F; H0299095A-->B; H0299138A-->B; H0299156F-->G.  (Creati nuovi Flexible Hose, rif. EC) I28933-I28934-I28935, su indicazioni di Bertolini e Palmieri  (M.B. - 12/02/2026)\nRevisione di codici (rif. punto 147 miglioramento continuo) H2164887C-->D agg. aperture passaggio cavi; H2165067A-->B agg. aperture passaggio cavi; H2165071A-->B agg. lunghezza. \nAgg. Cartigli e allineato codici a disegno come AS400: H2165072A; H2165069A; H2165074A; H2165068A (M.B. - 18/02/2026)\nAgg.distinte, (rif. Punto 42 Cambio posizione termostati su torre di raffreddamento). H0264700E-->F; Nuovo codice H2166431A; H0299143D-->E; agg. H0299148E; H0264600F-->G; agg.H0301124D; H0299382D-->E; H0299378D-->E;\nH0299383D-->E; agg. H0299376E. (M.B. 24/02/2026)\nAgg. distinta H0264400E-->F eliminato nipplo curva di scarico (M.B. 02/03/2026)\nAgg. grafico H0264800A contiene H4087200B-->C aumentata scanalatura (M.B. 02/03/2026)     \nAggiunto nota a configuratore che il BARCODE da ambo i lati non è previsto a listino\nAggiunto opzione Isolamento acustico (cod. kit pannelli H3016608B; H3016624A; H3016625A; H3016627A, H3016628A; H3016618A; H3016619A; H3016620A; H3016621A; H3016622A; H3016623A; H3016595B; H3016617B; H3016629A; H3016630A; H3016631A; H3016632A) L.T.\nRevisionato i 2 assiemi gruppo pompa olio - H0301077B--> C   H0301079B--> C   (revisionato sottoassiemi H0301052A--> B  H0301053B-->C) S.M. 11/02/2026   \nRevisionato assiemi tetto VS 4 SC (H0300082A-->B e H0300630A-->B). Modificato posizione inserti causa interferenza. L.T.\nRevisione nuova del 4D Sensor (nuova testa in alluminio + case nero + sede chiave su clamp) H0301446C  BG 25/02/26\nRevisionato gruppo scarico camera per VS 18H Ecovac (H0301512A --> H0301512B) L.T.\nAggiunto nuovo gruppo torre di raffreddamento VS 18H Ecovac (H0301591A)  L.T.\nRevisionati gruppi pompa olio per VS 18H (H0301498A --> H0301498B  ; H0301499A --> H0301499B) (apportati aggiustamenti al piping)  L.T.\nAggiornata la versione software dopo approvazione EC. 2.01.29  BG\nRevisionato assiemi e lamiera pannello HMI per aumetare intaglio cerniera ed evitare interferenza durante chiusura (H0300035B; H0299620C; H0300111B; H0299899C; H0300210B; H0299626C; H0300211B; H0299900C; \nRevisionato i 2 assiemi gruppo pompa olio - H0301077C--> D   H0301079C--> D  (cambiato i codici delle pompe con codici H) L.T.\nRevisionato TELAIO TETTO VS 8 G2 (ADS) cod. H0300158E (sono stati aggioranti omega per G2 SC per opzione smontaggio q.e.) L.T.\nRevisionato gruppo INGRESSO VAPORE CAMERA cod. H5068100F (tolta cofigurazione SX e aggiunto isolante su tubo flessibile) L.T.\nRevisionato basamento VS6 + guide pompa (H0298937B - H2164805B aggiunto asole per pompa olio) M. S.",
+          "3:285/26 -  26I1210FS119",
+          "4:2026-03-13 00:00:00"
+        ]
+      },
+      {
+        "row": 19,
+        "labels": [
+          "1:18",
+          "2:Inserito pannelli HMI remotati LC/LP per G2 SC (H0301628A; H0301629A; H0301630A; H0301631A)  L.T.\nRevisionato assieme scarico intercapedine - tolto gomito (H5071957B->C  H5067900C->D) M.S. 11/03/26\nAggiunto assieme Gruppo pompa con FT Belimed solo per VS 6/1 slim ed SC e VS 6/2 Slim ed SC (H0301619A) M.S. 11/03/26\ninserito assiemi nuovi scarico camera e intercapedine per vers. VS6 con fascio tubiero (H0301648A; H0301652A; H0301651A) M.S. 16/03/26\nRevisionato staffa per trassporto q.e. G2 SC (H2166421B) per evitare interferenza con inserti  su tetto L.T.\nRevisionato pannelli tetto G2 SC (H2166421B; H4100969B; H4100970B; H4100971B; H4100972B; H4100973B; H4100974B; H4100975B; H4100977B; H4100978B; H4100980B; H4100981B; H4100982B; H4100984B; H4100985B; H4100986B; H4100988B): rivisto posizionamento asole per fissaggio su tetto.  L.T.\nRevisionato pannelli G2 H0299702D; H0299164D; H0299388F per aggiunta staffa mancante H4100956A (staffa per RJ45)   L.T.\nPer 4D (completo e predisposizione) tolti singoli codici a 1° livello e aggiunti assiemi H9025684A e H9025685A (P.P. 17/03/2026)\nRevisionato staffa supporto blocco Q.E. H2165705C per aggiunta fori per consentire doppio posizionamento del pistoncino a molla. L.T.\nRevisionati gruppi pompa olio per VS 18H (H0301498B --> H0301498C  ; H0301499B --> H0301499C) (apportati aggiustamenti al piping)  L.T.\nRevisionato gruppo torre di raffreddamento VS 18H Ecovac (H0301591A --> H0301591B) (apportati aggiustamenti al piping) L.T\nRevisionato piping \"Utenza softened water\" cod. H5072272 per utilizzo con configurazione ECOVAC  L.T\nCreato nuovo gruppo H5072791 (UTENZA SOFTENED WATER ECOVAC (+PS70) - VS G2) per configurazione ECOVAC  L.T.\nRevisionato basamento VS6 (H0298937B -> \"C\"  H2164805B -> \"C\") M.S. 23/03/26 \nRevisionato basamento VS8 (H0298929C -> \"D\"  H2152300D -> \"E\") M.S. 23/03/26\nRevisionato basamento VS12 (H0298864B -> \"C\"  H2152500D -> \"E\") M.S. 26/03/26\nRevisionato basamento VS10 (H0298944B -> \"C\"  H2164813C -> \"D\") M.S. 27/03/26\nAggiunto assieme Gruppo pompa con FT Belimed solo per VS 12/1 slim ed SC e VS 12/2 Slim ed SC (H0301664A) M.S. 26/03/26\nRevisionato scarico camera VS8-10-12 (H5068300E-> \"F\")  M.S. 27/03/26\nRev. disegni aggiunto cavo di messa a terra Gr. pompa vuoto G2: H0300934A-->B; H0300933A-->B; H0300935C-->D; H0300936B-->C; H0300937B-->C; H0300939A-->B; H0264400F-->G; H0299110E-->F.  Punto 158 Migl. Cont.(M.B. 25/03/2026)\nSostituzione staffa supporto cablaggio da Zeta 2 \" a COVI. Revisione agg. disegni: H0299685B-->C; H0299690B-->C; H0299689B-->C; H0299692B-->C; H0299688B-->C; H0299691B-->C; H0299695B-->C; H0299696B-->C; H0299150B-->C; H0299853B-->C; H0299854B-->C; H0299090C-->D; H0299107C-->D; H0300256A-->C H0300257A-->C; H0300258A-->C; H0300259A-->C; H0299154B-->C; H0299693B-->C; H0299694B-->C; H0300250A-->C; H0300251A-->C; H0300253A-->C; H0300254A-->C; Punto 163 Migl. Cont. (M.B. 26/03/2026)    \nEmissione codici nuovi con supporto cablaggi da Zeta 2 a COVI. H0301004A-->B; H0301007A-->B; H0301006A-->B; H0301001A-->B NB: la versione A non è mai stata caricata in AS400, ma a CAD la gestione è già in B (M.B. 26/03/2026)\nRevisionato H2165071B-->C aggiornato lunghezza, emissione H2166458A a completamento del Punto 147 Migl. Cont. (M.B. 26/03/2026)\nInserito supporto H0301611A per scarico camera VS H  L.T. (27/03/2026)\nInserita revisione del User Manual 2.1.1",
+          "3:439/26 - 26I1210GC162",
+          "4:2026-04-20 00:00:00"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "Estrazione assorbimenti ele.",
+    "rows": 9,
+    "columns": 23,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "1:Macchina",
+          "2:Unità",
+          "3:Versione",
+          "4:Serie",
+          "5:Conf. vapore",
+          "6:Pompa vuoto",
+          "8:Modello completo",
+          "9:Tensione",
+          "10:Frequenza",
+          "11:Potenza assorbita",
+          "12:Corrente assorbita",
+          "13:Fattore di potenza cosφ",
+          "14:Check",
+          "16:SA…",
+          "17:VS…",
+          "19:Descrizione conf. Vapore",
+          "20:Sigla",
+          "22:Calcoli effettuati"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "Power Consump. 400V 50Hz 3~+PE",
+    "rows": 229,
+    "columns": 20,
+    "header_candidates": [
+      {
+        "row": 4,
+        "labels": [
+          "1:Unità\nUnit",
+          "2:Tensione [V]\nVoltage [V]",
+          "3:Frequenza [Hz]\nFrequency [Hz]",
+          "4:Potenza assorbita [kW]\nInput power [kW]",
+          "5:Corrente assorbita [A]\nCurrent input [A]",
+          "6:Fattore di potenza cosφ\nPower factor cosφ",
+          "8:Potenza attiva [W]\nActive power [W]",
+          "9:Potenza reattiva [var]\nReactive power [var]",
+          "10:Potenza apparente [VA]\nApparent power [VA]",
+          "11:Pompa vuoto\nVacuum pump",
+          "12:Q.tà\nQ.ty",
+          "13:Pompa acqua\nWater pump",
+          "14:Q.tà\nQ.ty",
+          "15:Resistenze gen. vapore\nSteam gen. heaters",
+          "16:Q.tà\nQ.ty",
+          "17:Resistenza olio\nOil heater",
+          "18:Q.tà\nQ.ty",
+          "19:Alimentatore 24Vdc\n24Vdc power supply",
+          "20:Q.tà\nQ.ty"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "Power Consump. 380V 60Hz 3~+PE",
+    "rows": 229,
+    "columns": 20,
+    "header_candidates": [
+      {
+        "row": 4,
+        "labels": [
+          "1:Unità\nUnit",
+          "2:Tensione [V]\nVoltage [V]",
+          "3:Frequenza [Hz]\nFrequency [Hz]",
+          "4:Potenza assorbita [kW]\nInput power [kW]",
+          "5:Corrente assorbita [A]\nCurrent input [A]",
+          "6:Fattore di potenza cosφ\nPower factor cosφ",
+          "8:Potenza attiva [W]\nActive power [W]",
+          "9:Potenza reattiva [var]\nReactive power [var]",
+          "10:Potenza apparente [VA]\nApparent power [VA]",
+          "11:Pompa vuoto\nVacuum pump",
+          "12:Q.tà\nQ.ty",
+          "13:Pompa acqua\nWater pump",
+          "14:Q.tà\nQ.ty",
+          "15:Resistenze gen. vapore\nSteam gen. heaters",
+          "16:Q.tà\nQ.ty",
+          "17:Resistenza olio\nOil heater",
+          "18:Q.tà\nQ.ty",
+          "19:Alimentatore 24Vdc\n24Vdc power supply",
+          "20:Q.tà\nQ.ty"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "Technical Spec.  400V 50Hz",
+    "rows": 22,
+    "columns": 14,
+    "header_candidates": [
+      {
+        "row": 4,
+        "labels": [
+          "1:Descrizione utenza\nUser description",
+          "2:Descrizione articolo\nItem description",
+          "3:Codice articolo\nItem number",
+          "4:Monofase, bi/trifase\n1-phase, 2/3-phases",
+          "5:Tensione [V]\nVoltage [V]",
+          "6:Frequenza [Hz]\nFrequency [Hz]",
+          "7:Potenza nominale [kW]\nRated power [kW]",
+          "8:Corrente assorbita [A]\nCurrent input [A]",
+          "9:Fattore di potenza cosφ\nPower factor cosφ",
+          "10:Rendimento %\nEfficiency %",
+          "11:Potenza attiva [W]\nActive power [W]",
+          "12:Potenza reattiva [W]\nReactive power [W]",
+          "13:Potenza apparente [VA]\nApparent power [VA]",
+          "14:Sfasamento [deg]\nPhase shift [deg]"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "Technical Spec.  380V 60Hz",
+    "rows": 23,
+    "columns": 14,
+    "header_candidates": [
+      {
+        "row": 4,
+        "labels": [
+          "1:Descrizione utenza\nUser description",
+          "2:Descrizione articolo\nItem description",
+          "3:Codice articolo\nItem number",
+          "4:Monofase, bi/trifase\n1-phase, 2/3-phases",
+          "5:Tensione [V]\nVoltage [V]",
+          "6:Frequenza [Hz]\nFrequency [Hz]",
+          "7:Potenza nominale [kW]\nRated power [kW]",
+          "8:Corrente assorbita [A]\nCurrent input [A]",
+          "9:Fattore di potenza cosφ\nPower factor cosφ",
+          "10:Rendimento %\nEfficiency %",
+          "11:Potenza attiva [W]\nActive power [W]",
+          "12:Potenza reattiva [W]\nReactive power [W]",
+          "13:Potenza apparente [VA]\nApparent power [VA]",
+          "14:Sfasamento [deg]\nPhase shift [deg]"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "Lista Opzioni",
+    "rows": 55,
+    "columns": 24,
+    "header_candidates": [
+      {
+        "row": 3,
+        "labels": [
+          "10:note Gianni",
+          "20:45",
+          "21:- Bertolini / Bellon",
+          "22:identificare nel Configuratore  i codici che entrano come assiemi nei codici colonna B"
+        ]
+      },
+      {
+        "row": 5,
+        "labels": [
+          "9:VS080G20006",
+          "10:fatto prova con note \"da sottrarre\"",
+          "15:VS080G20038",
+          "20:46-48",
+          "21:- Bertolini / Bellon",
+          "22:identificare nel Configuratore  i codici che entrano come assiemi nei codici colonna I"
+        ]
+      },
+      {
+        "row": 8,
+        "labels": [
+          "2:VS080G20024",
+          "3:Acoustic signal for \"End cycle\" and in case of alarms",
+          "9:VS080G20009",
+          "22:1) Creare codici Phantom (tipo ciclo a prioni, no db/no ciclo) da inserire in scheda di produzione / conferma d'ordine / fatturazione per soddisfare MOMENTANEAMENTE commerciale Steelco"
+        ]
+      },
+      {
+        "row": 9,
+        "labels": [
+          "2:VS080G20025",
+          "3:UPS",
+          "9:VS080G20011",
+          "10:mancano assiemi remotati su configuratore",
+          "22:2) Creare DISTINTA COMMERCIALE in AS400, dove andremo a codificare con codici di listino, la MACCHINA STD + OPTIONAL ossia ->"
+        ]
+      },
+      {
+        "row": 10,
+        "labels": [
+          "2:VS080G20026",
+          "3:Potential free contacts for alarms",
+          "4:sono sempre presenti nel Quadro elettrico",
+          "9:VS080G20012"
+        ]
+      },
+      {
+        "row": 16,
+        "labels": [
+          "2:VS080G20034",
+          "3:Disassembling for shipment VS G2",
+          "9:VS080G20021",
+          "10:manca versione remotata su LC",
+          "19:Cosa",
+          "20:Codice",
+          "21:Prezzo",
+          "23:Distinta di produzione"
+        ]
+      },
+      {
+        "row": 21,
+        "labels": [
+          "9:VS080G20016",
+          "10:Set up for 4DIR SENSOR - predisposition for future installation",
+          "20:e questa spaccatura dovrà essere riportata in fattura / Conferma d'ordine",
+          "23:- componente A",
+          "24:300"
+        ]
+      },
+      {
+        "row": 29,
+        "labels": [
+          "3:i codici che entrano come assiemi nei codici colonna I"
+        ]
+      },
+      {
+        "row": 37,
+        "labels": [
+          "2:Le macchine sono sempre a VAPORE",
+          "19:(in pausa)",
+          "20:Bellon -> creare in anagrafica i codici VS commerciali che avranno TP 0,  esclusione pianificazione, come ->"
+        ]
+      },
+      {
+        "row": 53,
+        "labels": [
+          "22:3 digit sono il modello (V/H e taglia)"
+        ]
+      },
+      {
+        "row": 54,
+        "labels": [
+          "21:Codice Vendita",
+          "22:Codice configurazione"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "Progetto",
+    "rows": 31,
+    "columns": 5,
+    "header_candidates": [
+      {
+        "row": 8,
+        "labels": [
+          "2:1- Arrivare tramite scelte a identificare un prodotto e il suo codice (SA080PE_0001 - macchina configurata venduta)"
+        ]
+      },
+      {
+        "row": 9,
+        "labels": [
+          "2:2- Correlare scelte commerciali (macchina + opzioni std + opzioni addizionali) a codici di produzione interni;"
+        ]
+      },
+      {
+        "row": 14,
+        "labels": [
+          "1:1",
+          "2:Creazione codici Opzioni Addizionali, da inserire in conferma d'ordine e fatturazione attiva\n\nCodici con tipo parte 2, no Distinta Base, no cicli -> codici che verranno versati e fatturati (no costo, si prezzo). Gestione come la versione 1",
+          "3:Loris Bellon",
+          "4:01/01/2021 - 31/03/21",
+          "5:Da usare fino a Marzo 2021 - poi avranno distinta + cicla"
+        ]
+      },
+      {
+        "row": 16,
+        "labels": [
+          "1:3",
+          "2:Implementazioni distinte macchina nuda + ciclo dei codici optional std + optional listino.\nDiventeranno codici con tipo parte 2, con distinta base, cicli => avranno costo e prezzo.\n\nLa macchina completa configurata avrà una distinta generale composta da macchina nuda + componenti std + componenti listino",
+          "3:Loris Bellon (attività in AS400) + Esterno?\nGianni Bertolini (indicazione contenuti)\nCicli di lavoro (rilevazione tempi - esterno?)",
+          "4:Inizio 15/01/2021",
+          "5:Macchina nuda (basamento, telaio, … comune a tutte le macchine della stessa grandezza)\n\nSupporto a Loris Bellon per attività di inserimento in AS400."
+        ]
+      },
+      {
+        "row": 17,
+        "labels": [
+          "1:4",
+          "2:Definizione macchina configurata - quali sono le variabili da configurare per identificare una macchina voluta dal cliente?\n\nPrevedere anche dei campi vuoti, per eventuali opzioni aggiuntive.\n\nVariabili file \"Configuratore\" + Listino. Queste scelte vanno poi riportate in AS400.",
+          "3:Gianni Bertolini\nLoris Bellon\nCommerciale Steelco (?)",
+          "4:Inizio 31/03/2021",
+          "5:Oggi, l'ordine che arriva non è totalmente dettagliato e non consente di lanciare in produzione la macchina in tempi brevi. \nDopo ordine, scambio di email….e arrivo a definire la macchina."
+        ]
+      },
+      {
+        "row": 18,
+        "labels": [
+          "1:5",
+          "2:Definire flusso di domande per configurare la macchina e identificare codice configurato.\nPropedeutico che sia affrontato il punto 4.",
+          "3:Gianni Bertolini\nAmilcare Ziliani",
+          "4:Inizio 15/01/2021",
+          "5:Come test fino a quando affrontiamo il punto 4.\nUsiamo come test SA060PE_0001 - 0002- 0003"
+        ]
+      },
+      {
+        "row": 20,
+        "labels": [
+          "1:7",
+          "2:Scheda di produzione dovrà riportare i codici optional std + codici optional addizionali.\n\nConferma d'ordine dovrà riportare"
+        ]
+      },
+      {
+        "row": 28,
+        "labels": [
+          "2:C’è da capire come costruire in AS i codici (distinta base + ciclo) dei componenti “standard” + opzioni del listino (abbiamo già identificato cosa si dovrebbe fare, ma va condiviso e approvato);"
+        ]
+      },
+      {
+        "row": 29,
+        "labels": [
+          "2:C’è da capire cosa vogliamo che esca nella scheda di produzione e nelle conferme d’ordine verso cliente."
+        ]
+      },
+      {
+        "row": 31,
+        "labels": [
+          "2:2. Una volta affrontato il progetto e capito quale strada prendere, occorre evidenziare le risorse per la costruzione del modello (persone interne/stagisti/interinali) + risorse esterne = GAM/Amilcare."
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "Configurato - Confi(Gipros)",
+    "rows": 37,
+    "columns": 13,
+    "header_candidates": [
+      {
+        "row": 6,
+        "labels": [
+          "2:Nel configuratore vengono impostati i modelli che si possono costruire e che dipendono da:"
+        ]
+      },
+      {
+        "row": 11,
+        "labels": [
+          "1:Gruppo",
+          "2:Modello - Descrizione",
+          "7:Base",
+          "9:Vert / Orr",
+          "10:Gruppo",
+          "11:Scelta2",
+          "12:Scelta3",
+          "13:Scelta4"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "Configuratore commerciale",
+    "rows": 67,
+    "columns": 113,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "15:MODELS",
+          "19:Vessel Materials (Chamber, Jacket)",
+          "22:Chamber and doors finishing",
+          "25:Input Electric Voltage",
+          "28:VERSION",
+          "31:Chamber gaskets inflated by",
+          "34:Water saving system",
+          "37:GRUPPO GENER. VUOTO",
+          "40:Pressure reducer for",
+          "43:Air Tests",
+          "46:Steam Quality Tests",
+          "49:Degassing system for process water",
+          "52:Product loading system - predisposed for",
+          "55:Blow off lines of the safety valves collected",
+          "58:Technical area's gauges set + door closing warning buzzer (C14)",
+          "61:Extra paneling",
+          "64:Disassembling for shipment",
+          "67:Stainless steel base tray for water dripping containment",
+          "70:Floor anchoring",
+          "73:FREE FIELD",
+          "76:Potential free contacts for alarms",
+          "79:Operating Panels HMI",
+          "82:UPS - Uninterruptible power supply",
+          "85:Predisposed for STEELCODATA",
+          "88:REGISTR. INDIP. (C14)",
+          "91:RFID",
+          "94:Barcode handscanner",
+          "97:AUTOSTART",
+          "100:CICLO PRIONI",
+          "103:FREE FIELD",
+          "106:Automatic blow down",
+          "109:External connections",
+          "112:HMI Language"
+        ]
+      },
+      {
+        "row": 2,
+        "labels": [
+          "15:VS 4/1 G2 - Single door",
+          "16:001",
+          "19:Chamber AISI 316 / Jacket AISI 304 (STD)",
+          "20:0",
+          "22:Satin finishing (STD)",
+          "23:0",
+          "25:400V 50Hz (STD)",
+          "26:0",
+          "28:(V) Clean steam functioning (STD)",
+          "29:0",
+          "31:Steam (STD)",
+          "32:0",
+          "34:ECO 1 (STD)",
+          "35:1",
+          "37:Vacuum pump (STD)",
+          "38:1",
+          "40:Not required (STD)",
+          "41:0",
+          "43:Not required (STD)",
+          "44:0",
+          "46:Not required (STD)",
+          "47:0",
+          "49:Not required (STD)",
+          "50:0",
+          "52:Not required",
+          "53:0",
+          "55:Without any connection",
+          "56:0",
+          "58:Not required (STD)",
+          "59:0",
+          "61:Not required (STD)",
+          "62:0",
+          "64:Not required (STD)",
+          "65:0",
+          "67:Not required (STD)",
+          "68:0",
+          "70:Not required (STD)",
+          "71:0",
+          "73:ø63 (STD)",
+          "74:0",
+          "76:Not required (STD)",
+          "77:0",
+          "79:STD - Loading Side 7\" - Unloading Side 7\" (if present)",
+          "80:0",
+          "82:Not required (STD)",
+          "83:0",
+          "85:Not required (STD)",
+          "86:0",
+          "88:Not required (STD)",
+          "89:0",
+          "91:Not required (STD)",
+          "92:0",
+          "94:Not required (STD)",
+          "95:0",
+          "97:Not required (STD)",
+          "98:0",
+          "100:Not required",
+          "101:0",
+          "103:NO (STD)",
+          "104:0",
+          "106:Not required (STD)",
+          "107:0",
+          "109:Not required (STD)",
+          "110:0",
+          "112:English (STD)",
+          "113:0"
+        ]
+      },
+      {
+        "row": 3,
+        "labels": [
+          "15:VS 4/2 G2 - Double door",
+          "16:002",
+          "19:Chamber AISI 316 / Jacket AISI 316 (OPT)",
+          "20:1",
+          "22:Polish finishing (OPT)",
+          "23:1",
+          "25:400V 60Hz",
+          "26:1",
+          "28:(E) Electrical functioning",
+          "29:1",
+          "31:Compressed air (available only when combined with 4D sensor)",
+          "32:1",
+          "34:ECO 2 (connection to closed loop chilled water system required)",
+          "35:2",
+          "37:Remoted vacuum pump",
+          "38:4",
+          "40:Clean steam (\"V\", \"E/V\" version)",
+          "41:1",
+          "43:4D Sensor",
+          "44:1",
+          "46:Pipework for testing (in compliance with EN 285)",
+          "47:1",
+          "49:Yes (OPT)",
+          "50:1",
+          "52:Loading rack (only Internal rails - STD)",
+          "53:1",
+          "55:Above",
+          "56:1",
+          "58:Yes (OPT)",
+          "59:1",
+          "61:Right and left side paneling (+ roof ONLY in H Series)",
+          "62:1",
+          "64:Total width reduced to 950mm (only VS H Series)",
+          "65:1",
+          "67:Yes (OPT)",
+          "68:1",
+          "70:Yes (OPT)",
+          "71:1",
+          "73:ø100 (STD only for Russia)",
+          "74:1",
+          "76:Yes (OPT)",
+          "77:1",
+          "79:OPT - Loading Side 10\" - Unloading Side 7\" (if present)",
+          "80:1",
+          "82:Yes (OPT)",
+          "83:1",
+          "85:Yes (OPT)",
+          "86:1",
+          "88:Set up for independent recorder, temperature and pressure probes",
+          "89:1",
+          "91:Loading Side",
+          "92:1",
+          "94:Loading Side",
+          "95:1",
+          "97:Yes (OPT)",
+          "98:1",
+          "100:Yes (STD)",
+          "101:1",
+          "103:DO NOT USE",
+          "104:1",
+          "106:Yes (OPT)",
+          "107:1",
+          "109:USB",
+          "110:1",
+          "112:Italian",
+          "113:1"
+        ]
+      },
+      {
+        "row": 4,
+        "labels": [
+          "15:VS 6/1 G2 - Single door",
+          "16:003",
+          "19:Chamber AISI 316Ti / Jacket AISI 316Ti (OPT)",
+          "20:2",
+          "25:230V 50Hz",
+          "26:2",
+          "28:(I) Indirect steam functioning",
+          "29:2",
+          "37:Performance vacuum pump (Only VS 10,12-VS9H,15H)",
+          "38:5",
+          "40:Indirect steam (\"I\" , \"E/I\" version)",
+          "41:2",
+          "44:2",
+          "46:NCG",
+          "47:2",
+          "52:Sliding Internal trays (Only for VS4/6)",
+          "53:2",
+          "55:Below (STD)",
+          "56:2",
+          "61:Lateral side and back paneling (ONLY in 1 door models)",
+          "62:2",
+          "64:Total width reduced to 915mm (only VS H Series)",
+          "65:2",
+          "79:OPT - Loading Side 7\" Remoted on conveyor - Unloading side 7\" (if present)",
+          "80:2",
+          "88:Independent recorder with temperature and pressure probes and display",
+          "89:2",
+          "91:Unloading Side",
+          "92:2",
+          "94:Unloading Side",
+          "95:2",
+          "109:ETHERNET",
+          "110:2",
+          "112:German",
+          "113:2"
+        ]
+      },
+      {
+        "row": 5,
+        "labels": [
+          "15:VS 6/2 G2 - Double door",
+          "16:004",
+          "25:230V 60Hz",
+          "26:3",
+          "28:(E/V) Combined functioning: Electrical/Clean steam",
+          "29:3",
+          "37:Remoted Performance vacuum pump",
+          "38:6",
+          "43:Air Detector Automatic",
+          "44:3",
+          "46:Pipework EN285 + NCG",
+          "47:3",
+          "52:HUPFER trolleys (only internal rails, available only when combined with aut.conveyor, H series only)",
+          "53:3",
+          "64:Total height reduced to 1950 mm (only VS Series)",
+          "65:3",
+          "79:OPT - Loading Side 7\" + Unloading Side 7\" Remoted on conveyor",
+          "80:3",
+          "91:Loading + Unloading Side",
+          "92:3",
+          "94:Loading + Unloading Side",
+          "95:3",
+          "109:USB + ETHERNET",
+          "110:3",
+          "112:French",
+          "113:3"
+        ]
+      },
+      {
+        "row": 7,
+        "labels": [
+          "15:VS 8/2 G2 - Double door",
+          "16:006",
+          "31:NOT Passivated Boiler WITHOUT Visual water level check (STD)",
+          "32:0",
+          "43:4D + Air Detector Automatic",
+          "44:5",
+          "52:ATS Steelco (not available at the moment)",
+          "53:5",
+          "79:OPT - Loading Side 10\" + Unloading Side 7\" Remoted on conveyor",
+          "80:5",
+          "112:Spanish",
+          "113:5"
+        ]
+      },
+      {
+        "row": 8,
+        "labels": [
+          "15:VS 10/1 G2 - Single door",
+          "16:007",
+          "31:NOT Passivated Boiler WITH Visual water level check",
+          "32:1",
+          "43:predisposition for 4D Sensor",
+          "44:6",
+          "52:Automatic LOADING (or Easy Load aut. Loading System)",
+          "53:6",
+          "79:OPT - Loading Side 7\" - Unloading Side 10\"",
+          "80:6",
+          "112:Danish",
+          "113:6"
+        ]
+      },
+      {
+        "row": 9,
+        "labels": [
+          "15:VS 10/2 G2 - Double door",
+          "16:008",
+          "31:Passivated Boiler WITHOUT Visual water level check",
+          "32:2",
+          "52:Automatic UNLOADING (or Easy Load aut. Unloading System)",
+          "53:7",
+          "79:OPT - Loading Side 10\" - Unloading Side 10\"",
+          "80:7",
+          "112:Slovenian",
+          "113:7"
+        ]
+      },
+      {
+        "row": 10,
+        "labels": [
+          "15:VS 12/1 G2 - Single door",
+          "16:009",
+          "31:Passivated Boiler WITH Visual water level check",
+          "32:3",
+          "52:Autom. LOADING & UNLOADING (or Easy Load aut. Loading & Unloading System)",
+          "53:8",
+          "79:OPT - Loading Side 7\" - Unloading Side 7\" Full Capability",
+          "80:8",
+          "112:Chinese",
+          "113:8"
+        ]
+      },
+      {
+        "row": 32,
+        "labels": [
+          "14:DESCRIPTION",
+          "15:SELECTION",
+          "17:NOTE"
+        ]
+      },
+      {
+        "row": 38,
+        "labels": [
+          "14:Optional Steam Generator (Only E,I,EV,EI Version)",
+          "15:Passivated Boiler WITHOUT Visual water level check",
+          "16:2"
+        ]
+      },
+      {
+        "row": 41,
+        "labels": [
+          "14:Vacuum Generation Group",
+          "15:Performance vacuum pump (Only VS 10,12-VS9H,15H)",
+          "16:5",
+          "17:CHOICE NOT ALLOWED"
+        ]
+      },
+      {
+        "row": 60,
+        "labels": [
+          "14:Barcode handscanner",
+          "15:Not required (STD)",
+          "16:0"
+        ]
+      },
+      {
+        "row": 61,
+        "labels": [
+          "14:Autostart function option",
+          "15:Not required (STD)",
+          "16:0",
+          "26:Tipo parte",
+          "27:Descrizione",
+          "28:Make / Buy"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "00_INPUT Documents/Variant Configurator G2.xlsm",
+    "sheet": "costi",
+    "rows": 5347,
+    "columns": 8,
+    "header_candidates": [
+      {
+        "row": 4,
+        "labels": [
+          "1:Nr.",
+          "2:Nr. parte",
+          "3:Rev",
+          "4:Codice completo",
+          "5:Descrizione",
+          "6:QTÀ",
+          "7:PDF",
+          "8:DXF"
+        ]
+      },
+      {
+        "row": 37,
+        "labels": [
+          "1:5.4",
+          "2:H5009500",
+          "3:A",
+          "4:H5009500A",
+          "5:CUNEO DI CHIUSURA  PER CONNESSIONE TEST TERMOMETRICO RICAVATO DA RETTIFICATO TONDO DIAM. 50 mm",
+          "6:1",
+          "7:H5009500A",
+          "8:H5009500A"
+        ]
+      },
+      {
+        "row": 76,
+        "labels": [
+          "1:7.17",
+          "2:H2154900",
+          "3:B",
+          "4:H2154900B",
+          "5:FLANGIA SUPPORTO CUSCINETTO MOVIMENTAZIONE PORTA VS+",
+          "6:1",
+          "7:H2154900B",
+          "8:H2154900B"
+        ]
+      },
+      {
+        "row": 109,
+        "labels": [
+          "1:7.50",
+          "2:I23101",
+          "4:I23101",
+          "5:CUSCINETTO 61802 2RS SKF",
+          "6:4",
+          "7:I23101",
+          "8:I23101"
+        ]
+      },
+      {
+        "row": 111,
+        "labels": [
+          "1:7.52",
+          "2:I24555",
+          "4:I24555",
+          "5:CUSCIN. RAD/SFE AP.6202 2Z 15X35X11",
+          "6:1",
+          "7:I24555",
+          "8:I24555"
+        ]
+      },
+      {
+        "row": 114,
+        "labels": [
+          "1:8.1",
+          "2:011628",
+          "3:A",
+          "4:011628A",
+          "5:LIVELLO ST.RFS-1200NA KIT-FDMH56CBR",
+          "6:2",
+          "7:011628A",
+          "8:011628A"
+        ]
+      },
+      {
+        "row": 125,
+        "labels": [
+          "1:8.5.7",
+          "2:600789",
+          "3:A",
+          "4:600789A",
+          "5:RONDELLA D.33,5X22 X CORPO SONDA",
+          "6:1",
+          "7:600789A",
+          "8:600789A"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "02_Validation/Esempio VS06PES (0I14) - Scheda 640-26 - OdP 26001813.xlsx",
+    "sheet": "Foglio1",
+    "rows": 691,
+    "columns": 7,
+    "header_candidates": [
+      {
+        "row": 3,
+        "labels": [
+          "1:Lv",
+          "2:Padre",
+          "3:seq.",
+          "4:Figlio",
+          "5:UM",
+          "6:Qta",
+          "7:Tp"
+        ]
+      },
+      {
+        "row": 77,
+        "labels": [
+          "1:.2",
+          "2:H0301357A",
+          "3:10",
+          "4:ASSIEME SONDE LIVE",
+          "5:NR",
+          "6:1",
+          "7:0"
+        ]
+      },
+      {
+        "row": 78,
+        "labels": [
+          "1:..3",
+          "2:H0299574A",
+          "4:GR.SONDA LIV. GENE",
+          "5:NR",
+          "6:1",
+          "7:2"
+        ]
+      },
+      {
+        "row": 79,
+        "labels": [
+          "1:...4",
+          "2:H2165343A",
+          "4:TONDINO LIVELLO BA",
+          "5:NR",
+          "6:1",
+          "7:0"
+        ]
+      },
+      {
+        "row": 81,
+        "labels": [
+          "1:...4",
+          "2:I15606",
+          "3:10",
+          "4:SONDLIV. 3/8\"M INO",
+          "5:NR",
+          "6:1",
+          "7:4"
+        ]
+      },
+      {
+        "row": 82,
+        "labels": [
+          "1:..3",
+          "2:H0301354A",
+          "4:GRUPPO SONDA LIVEL",
+          "5:NR",
+          "6:1",
+          "7:2"
+        ]
+      },
+      {
+        "row": 83,
+        "labels": [
+          "1:...4",
+          "2:H2166328A",
+          "4:TONDINO LIVELLO BA",
+          "5:NR",
+          "6:1",
+          "7:0"
+        ]
+      },
+      {
+        "row": 85,
+        "labels": [
+          "1:...4",
+          "2:I15606",
+          "4:SONDLIV. 3/8\"M INO",
+          "5:NR",
+          "6:1",
+          "7:4"
+        ]
+      },
+      {
+        "row": 183,
+        "labels": [
+          "1:..3",
+          "2:I23101",
+          "3:10",
+          "4:CUSCINETTO 61802 2",
+          "5:NR",
+          "6:12",
+          "7:4"
+        ]
+      },
+      {
+        "row": 206,
+        "labels": [
+          "1:..3",
+          "2:I08000",
+          "3:10",
+          "4:CUSTOD.FISSA ANGOL",
+          "5:NR",
+          "6:2",
+          "7:4"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "02_Validation/VS04NES_0023.xlsx",
+    "sheet": "Foglio1",
+    "rows": 526,
+    "columns": 8,
+    "header_candidates": [
+      {
+        "row": 3,
+        "labels": [
+          "1:Livello",
+          "2:Codice articolo",
+          "3:Sequenza",
+          "4:Descrizione",
+          "5:U.M.",
+          "6:Quantità",
+          "7:Tipo parte"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "02_Validation/VS08PVD_0I03.xlsx",
+    "sheet": "BOM_RESULT",
+    "rows": 1086,
+    "columns": 24,
+    "header_candidates": [
+      {
+        "row": 10,
+        "labels": [
+          "1:#",
+          "2:Livello",
+          "3:Padre",
+          "4:Sequenza",
+          "5:Figlio",
+          "6:Fase asserv.",
+          "7:Descrizione",
+          "8:CU",
+          "9:Tp Figlio"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "02_Validation/VS08PVD_0I03.xlsx",
+    "sheet": "INPUT_CONFIG",
+    "rows": 50,
+    "columns": 4,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "1:Campo",
+          "2:Valore",
+          "3:Descrizione",
+          "4:Origine/Note"
+        ]
+      },
+      {
+        "row": 2,
+        "labels": [
+          "1:DerivedModelCode",
+          "2:VS08PVD",
+          "3:Codice modello AS400 derivato automaticamente",
+          "4:Calcolato da taglia + alimentazione + lato tecnico/porte"
+        ]
+      },
+      {
+        "row": 18,
+        "labels": [
+          "1:SoftenedWaterSupplyPosition",
+          "2:Top",
+          "3:Top / Bottom",
+          "4:OCL: softened water supply vacuum pump"
+        ]
+      },
+      {
+        "row": 22,
+        "labels": [
+          "1:SteamGeneratorGlassGauge",
+          "2:No",
+          "3:Yes/No",
+          "4:OCL: Visual water level check for steam generator by glass gauge"
+        ]
+      },
+      {
+        "row": 42,
+        "labels": [
+          "1:BarcodeScanner",
+          "2:No",
+          "3:Yes/No",
+          "4:OCL: barcode handscanner"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "02_Validation/VS08PVD_0I03.xlsx",
+    "sheet": "ODP",
+    "rows": 1,
+    "columns": 1,
+    "header_candidates": [],
+    "note": ""
+  },
+  {
+    "file": "02_Validation/VS08PVD_0I03.xlsx",
+    "sheet": "Distinta",
+    "rows": 459,
+    "columns": 8,
+    "header_candidates": [
+      {
+        "row": 3,
+        "labels": [
+          "1:Livello",
+          "2:Codice articolo",
+          "3:Sequenza",
+          "4:Descrizione",
+          "5:U.M.",
+          "6:Quantità",
+          "7:Tipo parte"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "G1.5 machine model.xlsx",
+    "sheet": "Decodifica",
+    "rows": 10,
+    "columns": 12,
+    "header_candidates": [
+      {
+        "row": 5,
+        "labels": [
+          "2:VS",
+          "3:030",
+          "4:N",
+          "5:E",
+          "6:D",
+          "9:Index",
+          "10:Description",
+          "11:Code",
+          "12:Meaning"
+        ]
+      },
+      {
+        "row": 6,
+        "labels": [
+          "1:Index",
+          "2:a",
+          "3:b",
+          "4:c",
+          "5:d",
+          "6:e",
+          "9:a",
+          "10:Machine Model",
+          "11:VS",
+          "12:Model G1.5"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "file": "G1.5 machine model.xlsx",
+    "sheet": "Legenda",
+    "rows": 21,
+    "columns": 2,
+    "header_candidates": [
+      {
+        "row": 1,
+        "labels": [
+          "1:Legenda codici"
+        ]
+      },
+      {
+        "row": 2,
+        "labels": [
+          "1:Celle in giallo/blu = modificabili. Aggiungi o correggi i codici qui: la scheda Decodifica si aggiorna da sola."
+        ]
+      },
+      {
+        "row": 5,
+        "labels": [
+          "1:Codice",
+          "2:Significato"
+        ]
+      },
+      {
+        "row": 14,
+        "labels": [
+          "1:Codice",
+          "2:Significato"
+        ]
+      },
+      {
+        "row": 18,
+        "labels": [
+          "1:e) Campo e) (non descritto nell'immagine)"
+        ]
+      },
+      {
+        "row": 19,
+        "labels": [
+          "1:Codice",
+          "2:Significato"
+        ]
+      }
+    ],
+    "note": ""
+  }
+]

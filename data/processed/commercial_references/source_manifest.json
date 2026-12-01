@@ -1,0 +1,20 @@
+[
+  {
+    "file": "00_INPUT Documents/Commercial references/2026-10-20/Pricelist VS 1.5.pdf",
+    "sha256": "1474e6949ee8b13116fb2865692b07014fae7c45cfde9eac2b1984ee3bb05189",
+    "size": 3316867,
+    "use": "reference_only_not_approved_rules"
+  },
+  {
+    "file": "00_INPUT Documents/Commercial references/2026-10-20/K-VS-412-G1-5.xlsx",
+    "sha256": "2a6629c6fc7d3574ef99f2db799514d50b036c3c4ecc727583fb1cc0bb5d28f8",
+    "size": 73327,
+    "use": "reference_only_not_approved_rules"
+  },
+  {
+    "file": "00_INPUT Documents/Commercial references/2026-10-20/Anruf mit Hamberger, Gesine Linn (3).docx",
+    "sha256": "a851c2215ba3cbc56d1d5173065dd20a1ec9a42c2f90d690513e4b5f8ed2f6c1",
+    "size": 3026687,
+    "use": "reference_only_not_approved_rules"
+  }
+]

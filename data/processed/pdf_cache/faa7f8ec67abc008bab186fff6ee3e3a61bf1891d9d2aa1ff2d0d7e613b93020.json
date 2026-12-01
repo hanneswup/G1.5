@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/21000309_21-000075_21000868.pdf",
+  "sha256": "faa7f8ec67abc008bab186fff6ee3e3a61bf1891d9d2aa1ff2d0d7e613b93020",
+  "pages": 4,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "# 21000309_21-000075_21000868\n\nQuelle: 21000309_21-000075_21000868.pdf\n\n> Automatische Texterkennung; Lesereihenfolge und Tabellen können vom PDF abweichen.\n\n## Seite 1\n\nORDERCHECKLIST\nSteam sterilizers vs line\nREV.01\n22/12/2016\nCustomer detail - Cliente\nCustomername\nPurchase Order Nr.\nCtinigue Sahel\n2AM000X Date\nCliente\nDate\nNr. Ordine\nProject Reference\nRequire Shipment Date\nRiferimento progetto\nData di consegna\nSterilizer Model -Modello sterilizzatore\nModel\nNumber of doors\nModello\nNumero diporte\nor\nPower Supply-Tipologia di alimentazione\nSteam feeding system\nSistema di alimentazione\nEN\nifcustomconfiguration,pleasespecify\nspecificare la soluzione personalizzata\nElectrical connection\n400V50Hz3~+PE\nCollegamento elettrico\n400V60Hz3~+PE\nifotherconfiguration,pleasespecify\nspecificare la soluzione personalizzata\nService Area\nLeft/Sx\nVano tecnico\nor\nRight/Dx\nOperatorpanellanguage setting\nUsermanual language\nLingua pannellodi controllo\nLingua manuale operatore\nens\nUtility Connections -Allacciamenti\nFromthetop\nFromthebottom\nDall'alto\nDalbasso\nElectrical connection\nAllacciamentoelettrico\nor\nWaterconnections\nSoftenedTapwaterforthevacuumpump\n*conn.0\nAllacciamentiidrici\nAcqua addolcitaperlapompadelvuoto\n* Conn.\nor\nRO orDIwaterforthe steamgenerator\n\"conn.0\nPer il generatore divapore\n*o Conn.\nor\nSteamconnection (forall models exceptforEversions)\n*conn.0\nAllacciamento vapore (pertutti imodelli adesclusione delle versioni E)\no Conn.\nor\nCompressedairconnection\nAllacciamentoariacompressa\nDrain connection\n*conn.0\nAllacciamento scarico\n50\n*o Conn.\n\n",
+  "format_method": "markdown_fallback",
+  "error": "",
+  "ocl_format": "old"
+}

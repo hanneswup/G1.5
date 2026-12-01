@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/22000672_22-000314_22002201.pdf",
+  "sha256": "a4dbb205cbb0e14d02051b7f5d957fc5a1aa2b5a4761337025475a596af2af12",
+  "pages": 3,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "ORDER CHECK LIST\nSteam sterilizers VS line\nREV.01             \n22/12/2016\nCustomer name\nCliente\nPurchase Order Nr.\nNr. Ordine\nRequire Shipment Date\nData di consegna\nDate\nData\nProject Reference\nRiferimento progetto\nModel \nModello\nService Area \nVano tecnico\nSteam feeding system \nSistema di alimentazione\nElectrical connection \nCollegamento elettrico\nNumber of doors \nNumero di porte 1\nE\nVS\nV I E/V E/I\nor\nor\n2\nOperator panel language setting \nLingua pannello di controllo\nUser manual language \nLingua manuale operatore\nif custom configuration, please specify \nspecificare la soluzione personalizzata\nif other configuration, please specify \nspecificare la soluzione personalizzata\nRight/DxLeft/Sx\nA\nB\nC\n400V 50Hz 3~ +PE 400V 60Hz 3~ +PE\nCustomer detail - Cliente\nSterilizer Model - Modello sterilizzatore\nPower Supply - Tipologia di alimentazione\n*conn. Ø \n*Ø Conn.\n*conn. Ø \n*Ø Conn.\n*conn. Ø \n*Ø Conn.\n*conn. Ø \n*Ø Conn.\nElectrical connection \nAllacciamento elettrico\nWater connections \nAllacciamenti idrici\nFrom the top \nDall’alto\nFrom the bottom \nDal basso\nSoftened Tap water for the vacuum pump \nAcqua addolcita per la pompa del vuoto\nRO or DI water for the steam generator \nPer il generatore di vapore\nDrain connection  \nAllacciamento scarico\nSteam connection (for all models except for E versions)\nAllacciamento vapore (per tutti i modelli ad esclusione delle versioni E) \nCompressed air connection \nAllacciamento aria compressa\nor\nor\nor\nor\nor\nD Utility Connections - Allacciamenti\nV\nE I\nV\nEE I\nV\nE I\nV\nEE I\nV\nE I\nV\nEE I\nV\nE I\nV\nEE I\nV\nE I\nV\nEE I\nALFAMEDIC d.o.o.\nCroatian\nEnglish/Croatian\nx\nx\n1\"\nend of June 2022\n3\nX\nSpecial hospital Agram\nX\n28042022-1\n28.04.2022.",
+  "format_method": "pypdf",
+  "error": "",
+  "ocl_format": "old"
+}

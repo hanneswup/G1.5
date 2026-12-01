@@ -1,0 +1,1010 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/25000260_25-000140_25000423.pdf",
+  "sha256": "ae1b2410717eb64b957d36ec3fc237983923a8a863fff02625fcc7eaedd35286",
+  "pages": 3,
+  "fields": {
+    "Price list year": {
+      "/V": "2023",
+      "/DV": "2021",
+      "/FT": "/Ch",
+      "/_States_": [
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019"
+      ],
+      "/Opt": [
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019"
+      ]
+    },
+    "Discount": {
+      "/V": "The current price list was used - 2024, the year indicator does not have 2024.",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Discount_2": {
+      "/V": "15% upon placing the purchase order and 85% 60 days after dispatch.",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Print as PDF": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Button1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Document filled in by": {
+      "/V": "Alan Delgado ",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Delivery address": {
+      "/V": "San Jose - Costa Rica ",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Customer name": {
+      "/V": "SinBioTec ",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Project Reference & Location": {
+      "/V": "Proyecto Naranjo - CCSS",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Order number": {
+      "/V": "69-STEAMD-2024",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Date": {
+      "/V": "12/08/2024",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Transport method": {
+      "/V": "Sea",
+      "/DV": "Truck (Standard)",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Truck (Standard)",
+        "Air",
+        "Sea"
+      ],
+      "/Opt": [
+        "Truck (Standard)",
+        "Air",
+        "Sea"
+      ]
+    },
+    "Destination country": {
+      "/V": "Costa Rica ",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Installation country": {
+      "/V": "Costa Rica ",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Packaging": {
+      "/V": "Wooden cage (Standard)",
+      "/DV": "Wooden cage + Barrier bag",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Wooden cage (Standard)",
+        "Wooden cage + Barrier bag"
+      ],
+      "/Opt": [
+        "Wooden cage (Standard)",
+        "Wooden cage + Barrier bag"
+      ]
+    },
+    "Control panel language": {
+      "/V": "SPANISH",
+      "/DV": "ENGLISH",
+      "/FT": "/Ch",
+      "/_States_": [
+        "ENGLISH",
+        "FRENCH",
+        "GERMAN",
+        "ITALIAN",
+        "SPANISH"
+      ],
+      "/Opt": [
+        "ENGLISH",
+        "FRENCH",
+        "GERMAN",
+        "ITALIAN",
+        "SPANISH"
+      ]
+    },
+    "User Manual language": {
+      "/V": "SPANISH",
+      "/DV": "ENGLISH",
+      "/FT": "/Ch",
+      "/_States_": [
+        "ENGLISH",
+        "FRENCH",
+        "GERMAN",
+        "ITALIAN",
+        "SPANISH"
+      ],
+      "/Opt": [
+        "ENGLISH",
+        "FRENCH",
+        "GERMAN",
+        "ITALIAN",
+        "SPANISH"
+      ]
+    },
+    "Quantity": {
+      "/V": "3",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "software setting": {
+      "/V": "/Scelta1",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta1",
+        "/Scelta2"
+      ],
+      "/Opt": ""
+    },
+    "Group2": {
+      "/V": "/Scelta2",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta1",
+        "/Scelta2"
+      ],
+      "/Opt": ""
+    },
+    "above 2000 meters asl": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Altitude": {
+      "/V": "/Scelta3",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta3",
+        "/Scelta1"
+      ],
+      "/Opt": ""
+    },
+    "collection": {
+      "/V": "/Scelta4",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Scelta3",
+        "/Scelta4"
+      ],
+      "/Opt": ""
+    },
+    "Notes": {
+      "/V": "Indispensable: Electrical connection 208V 3F+N 60Hz (No external converters or transformers), The Costa Rican government does not allow external transformers  ",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box32": {
+      "/V": "/Sì",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Off",
+        "/Sì"
+      ],
+      "/Opt": ""
+    },
+    "Check Box33": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Off",
+        "/Sì"
+      ],
+      "/Opt": ""
+    },
+    "Check Box35": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Off",
+        "/Sì"
+      ],
+      "/Opt": ""
+    },
+    "Check Box36": {
+      "/V": "/Sì",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Off",
+        "/Sì"
+      ],
+      "/Opt": ""
+    },
+    "Check Box37": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Off",
+        "/Sì"
+      ],
+      "/Opt": ""
+    },
+    "Check Box38": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Off",
+        "/Sì"
+      ],
+      "/Opt": ""
+    },
+    "Check Box45": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Off",
+        "/Sì"
+      ],
+      "/Opt": ""
+    },
+    "Check Box450": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Off",
+        "/Sì"
+      ],
+      "/Opt": ""
+    }
+  },
+  "widgets": [
+    {
+      "name": "Button1",
+      "page": 1,
+      "state": "",
+      "rect": [
+        195.351,
+        765.587,
+        412.354,
+        785.587
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Button1",
+      "page": 1,
+      "state": "",
+      "rect": [
+        196.901,
+        780.807,
+        413.903,
+        800.807
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Document filled in by",
+      "page": 1,
+      "state": "",
+      "rect": [
+        35.3745,
+        684.883,
+        185.375,
+        701.813
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Delivery address",
+      "page": 1,
+      "state": "",
+      "rect": [
+        35.3745,
+        644.799,
+        185.375,
+        664.109
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Customer name",
+      "page": 1,
+      "state": "",
+      "rect": [
+        212.253,
+        685.123,
+        362.776,
+        701.573
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Project Reference & Location",
+      "page": 1,
+      "state": "",
+      "rect": [
+        381.832,
+        685.096,
+        563.937,
+        700.58
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Order number",
+      "page": 1,
+      "state": "",
+      "rect": [
+        381.832,
+        644.772,
+        469.387,
+        663.116
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Date",
+      "page": 1,
+      "state": "",
+      "rect": [
+        479.473,
+        644.772,
+        563.937,
+        663.116
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Transport method",
+      "page": 1,
+      "state": "",
+      "rect": [
+        212.27,
+        645.282,
+        362.759,
+        663.626
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Destination country",
+      "page": 1,
+      "state": "",
+      "rect": [
+        127.317,
+        182.024,
+        261.344,
+        204.43
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Installation country",
+      "page": 1,
+      "state": "",
+      "rect": [
+        384.204,
+        182.024,
+        518.437,
+        204.43
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Packaging",
+      "page": 1,
+      "state": "",
+      "rect": [
+        343.496,
+        234.959,
+        518.437,
+        256.406
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Control panel language",
+      "page": 1,
+      "state": "",
+      "rect": [
+        142.371,
+        116.144,
+        261.344,
+        136.144
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "User Manual language",
+      "page": 1,
+      "state": "",
+      "rect": [
+        394.759,
+        116.144,
+        518.437,
+        136.144
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Quantity",
+      "page": 1,
+      "state": "",
+      "rect": [
+        79.719,
+        235.289,
+        121.879,
+        255.368
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "software setting",
+      "page": 2,
+      "state": "/Scelta1",
+      "rect": [
+        32.4008,
+        659.865,
+        50.4008,
+        677.865
+      ],
+      "appearances": [
+        "/Off",
+        "/Scelta1"
+      ]
+    },
+    {
+      "name": "software setting",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        286.178,
+        659.865,
+        304.178,
+        677.865
+      ],
+      "appearances": [
+        "/Off",
+        "/Scelta2"
+      ]
+    },
+    {
+      "name": "Group2",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        286.178,
+        580.245,
+        304.178,
+        598.245
+      ],
+      "appearances": [
+        "/Off",
+        "/Scelta1"
+      ]
+    },
+    {
+      "name": "Group2",
+      "page": 2,
+      "state": "/Scelta2",
+      "rect": [
+        32.4008,
+        580.245,
+        50.4008,
+        598.245
+      ],
+      "appearances": [
+        "/Off",
+        "/Scelta2"
+      ]
+    },
+    {
+      "name": "above 2000 meters asl",
+      "page": 2,
+      "state": "",
+      "rect": [
+        417.932,
+        508.541,
+        548.492,
+        521.621
+      ],
+      "appearances": []
+    },
+    {
+      "name": "Altitude",
+      "page": 2,
+      "state": "/Scelta3",
+      "rect": [
+        32.4008,
+        504.081,
+        50.4008,
+        522.081
+      ],
+      "appearances": [
+        "/Off",
+        "/Scelta3"
+      ]
+    },
+    {
+      "name": "Altitude",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        286.178,
+        504.081,
+        304.178,
+        522.081
+      ],
+      "appearances": [
+        "/Off",
+        "/Scelta1"
+      ]
+    },
+    {
+      "name": "collection",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        287.532,
+        427.714,
+        305.532,
+        445.714
+      ],
+      "appearances": [
+        "/Off",
+        "/Scelta3"
+      ]
+    },
+    {
+      "name": "collection",
+      "page": 2,
+      "state": "/Scelta4",
+      "rect": [
+        32.3232,
+        427.714,
+        50.3232,
+        445.714
+      ],
+      "appearances": [
+        "/Off",
+        "/Scelta4"
+      ]
+    },
+    {
+      "name": "Notes",
+      "page": 2,
+      "state": "",
+      "rect": [
+        34.8862,
+        343.998,
+        558.854,
+        386.665
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Check Box32",
+      "page": 2,
+      "state": "/Sì",
+      "rect": [
+        511.123,
+        256.547,
+        525.296,
+        270.72
+      ],
+      "appearances": [
+        "/Off",
+        "/Sì"
+      ]
+    },
+    {
+      "name": "Check Box33",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        225.78,
+        525.296,
+        239.953
+      ],
+      "appearances": [
+        "/Off",
+        "/Sì"
+      ]
+    },
+    {
+      "name": "Check Box35",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        180.849,
+        525.296,
+        195.022
+      ],
+      "appearances": [
+        "/Off",
+        "/Sì"
+      ]
+    },
+    {
+      "name": "Check Box36",
+      "page": 2,
+      "state": "/Sì",
+      "rect": [
+        511.123,
+        166.158,
+        525.296,
+        180.331
+      ],
+      "appearances": [
+        "/Off",
+        "/Sì"
+      ]
+    },
+    {
+      "name": "Check Box37",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        511.364,
+        151.903,
+        525.055,
+        165.593
+      ],
+      "appearances": [
+        "/Off",
+        "/Sì"
+      ]
+    },
+    {
+      "name": "Check Box38",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        133.219,
+        525.296,
+        147.393
+      ],
+      "appearances": [
+        "/Off",
+        "/Sì"
+      ]
+    },
+    {
+      "name": "Check Box45",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        511.385,
+        210.605,
+        525.034,
+        224.778
+      ],
+      "appearances": [
+        "/Off",
+        "/Sì"
+      ]
+    },
+    {
+      "name": "Check Box450",
+      "page": 2,
+      "state": "/Off",
+      "rect": [
+        511.123,
+        94.6916,
+        525.296,
+        108.865
+      ],
+      "appearances": [
+        "/Off",
+        "/Sì"
+      ]
+    },
+    {
+      "name": "Price list year",
+      "page": 3,
+      "state": "",
+      "rect": [
+        85.9212,
+        670.438,
+        162.11,
+        691.834
+      ],
+      "appearances": [
+        "/BBox",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Discount",
+      "page": 3,
+      "state": "",
+      "rect": [
+        39.5642,
+        579.277,
+        556.348,
+        621.796
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Discount_2",
+      "page": 3,
+      "state": "",
+      "rect": [
+        39.5642,
+        501.839,
+        556.348,
+        547.152
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Print as PDF",
+      "page": 3,
+      "state": "",
+      "rect": [
+        170.42,
+        197.043,
+        406.544,
+        261.288
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Button1",
+      "page": 3,
+      "state": "",
+      "rect": [
+        147.006,
+        176.812,
+        429.957,
+        193.554
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    },
+    {
+      "name": "Button1",
+      "page": 3,
+      "state": "",
+      "rect": [
+        187.103,
+        160.947,
+        389.861,
+        176.758
+      ],
+      "appearances": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type"
+      ]
+    }
+  ],
+  "first_page_text": "Available options checklist  \nSTEELCO S.p.A \nVia Balegante 27 - 31039 RIESE PIO X (TV) \nTel. 0039 0423 7561 - Fax 0039 0423 755528 - www.steelcogroup.com - e-mail: info@steelcogroup.com \nCapitale sociale Euro 3.000.000,00 iv - C.F./P.IVA e Numero Registro Imprese di Treviso: 04311220265 - REA TV 339832 \n Document filled in by: Customer name: Project Reference & Location: \n Delivery address: Transport method: Order number:       Date:\nVS 1 TT \nSteam sterilizing autoclaves \nStandard configuration: \n• electrical conn. 400V 3∿+N 50Hz\n• steam feeding system; built in\nelectrical steam generator\n• all hydraulic and electrical\nconnections from the back of the\nautoclave\n• fully assembled (total width 700\nmm)\n• 7” touch screen HMI\n• printer\n• chamber gaskets pushed by\ncompressed air (built-in air\ncompressor)\n• paneling front, sides, top and back\n• 1 semi extractable loading shelf at\nthe bottom of the chamber\nQua\nntity _________ Packaging _______________________ \nIn\nstallation country*____________________ \n*subject to verification of commercial agreements and product registrations.\nControl panel language __________ User manual language __________________ \nDestination country \nRev.00",
+  "format_method": "pypdf",
+  "error": "",
+  "ocl_format": "new"
+}

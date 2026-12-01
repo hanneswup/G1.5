@@ -1,0 +1,66 @@
+﻿machine_code,reason
+VS08NED,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08NED,No evidenced approved OCL-to-occurrence rules available.
+VS08NED,No approved completeness profile bound to the current mapping snapshot.
+VS08NES,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08NES,No evidenced approved OCL-to-occurrence rules available.
+VS08NES,No approved completeness profile bound to the current mapping snapshot.
+VS08NID,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08NID,No usable OCL order available for this exact model.
+VS08NID,No evidenced approved OCL-to-occurrence rules available.
+VS08NID,No approved completeness profile bound to the current mapping snapshot.
+VS08NIS,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08NIS,No usable OCL order available for this exact model.
+VS08NIS,No evidenced approved OCL-to-occurrence rules available.
+VS08NIS,No approved completeness profile bound to the current mapping snapshot.
+VS08NMD,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08NMD,No usable OCL order available for this exact model.
+VS08NMD,No evidenced approved OCL-to-occurrence rules available.
+VS08NMD,No approved completeness profile bound to the current mapping snapshot.
+VS08NMS,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08NMS,No usable OCL order available for this exact model.
+VS08NMS,No evidenced approved OCL-to-occurrence rules available.
+VS08NMS,No approved completeness profile bound to the current mapping snapshot.
+VS08NVD,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08NVD,No usable OCL order available for this exact model.
+VS08NVD,No evidenced approved OCL-to-occurrence rules available.
+VS08NVD,No approved completeness profile bound to the current mapping snapshot.
+VS08NVS,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08NVS,No usable OCL order available for this exact model.
+VS08NVS,No evidenced approved OCL-to-occurrence rules available.
+VS08NVS,No approved completeness profile bound to the current mapping snapshot.
+VS08PCD,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08PCD,No usable OCL order available for this exact model.
+VS08PCD,No evidenced approved OCL-to-occurrence rules available.
+VS08PCD,No approved completeness profile bound to the current mapping snapshot.
+VS08PCS,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08PCS,No usable OCL order available for this exact model.
+VS08PCS,No evidenced approved OCL-to-occurrence rules available.
+VS08PCS,No approved completeness profile bound to the current mapping snapshot.
+VS08PED,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08PED,No evidenced approved OCL-to-occurrence rules available.
+VS08PED,No approved completeness profile bound to the current mapping snapshot.
+VS08PES,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08PES,No evidenced approved OCL-to-occurrence rules available.
+VS08PES,No approved completeness profile bound to the current mapping snapshot.
+VS08PID,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08PID,No usable OCL order available for this exact model.
+VS08PID,No evidenced approved OCL-to-occurrence rules available.
+VS08PID,No approved completeness profile bound to the current mapping snapshot.
+VS08PIS,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08PIS,No usable OCL order available for this exact model.
+VS08PIS,No evidenced approved OCL-to-occurrence rules available.
+VS08PIS,No approved completeness profile bound to the current mapping snapshot.
+VS08PMD,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08PMD,No evidenced approved OCL-to-occurrence rules available.
+VS08PMD,No approved completeness profile bound to the current mapping snapshot.
+VS08PMS,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08PMS,No evidenced approved OCL-to-occurrence rules available.
+VS08PMS,No approved completeness profile bound to the current mapping snapshot.
+VS08PVD,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08PVD,No evidenced approved OCL-to-occurrence rules available.
+VS08PVD,No approved completeness profile bound to the current mapping snapshot.
+VS08PVS,All configurations require an explicit option domain and valid combination constraints; historical orders do not prove exhaustive coverage.
+VS08PVS,No usable OCL order available for this exact model.
+VS08PVS,No evidenced approved OCL-to-occurrence rules available.
+VS08PVS,No approved completeness profile bound to the current mapping snapshot.

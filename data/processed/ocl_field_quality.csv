@@ -1,0 +1,100 @@
+﻿field,filled_orders,denominator,fill_rate,distinct_values
+altitude,47,118,0.3983,"[""/Scelta1"", ""/Scelta3""]"
+barcode,28,118,0.2373,"[""None""]"
+blow_off,43,118,0.3644,"[""/Scelta1"", ""/Scelta2""]"
+blow_off_collection,32,118,0.2712,"[""/Scelta3"", ""/Scelta4""]"
+compressed_air_position,28,118,0.2373,"[""/Scelta6"", ""/Scelta9""]"
+control_panel_language,77,118,0.6525,"[""CHINESE"", ""CROATIAN"", ""DUTCH"", ""ENGLISH"", ""E__N__G__L__I_S H"", ""FRENCH"", ""GERMAN"", ""ITALIAN"", ""RUSSIAN"", ""SPANISH"", ""SWEDISH""]"
+conveyors,28,118,0.2373,"[""None"", ""Unloading side""]"
+destination_country,47,118,0.3983,"[""Bangladesh"", ""Brazil"", ""Costa Rica"", ""Croatia"", ""Czech Rep."", ""Ecuador"", ""France"", ""Germany"", ""INDIA"", ""ISRAEL"", ""India"", ""Ireland"", ""Italy"", ""Lebanon"", ""MEXICO"", ""Netherlands"", ""SPAIN"", ""Tunisie"", ""UK"", ""Yemen""]"
+eco2,2,118,0.0169,"[""Yes""]"
+electrical_connection_position,28,118,0.2373,"[""/Scelta3"", ""/Scelta4""]"
+electrical_supply_position,28,118,0.2373,"[""/Scelta5"", ""/Scelta8""]"
+form_10_hmi,0,118,0.0,[]
+form_316_l,0,118,0.0,[]
+form_4d_sensor,0,118,0.0,[]
+form_4d_setup,0,118,0.0,[]
+form_7_remoted,0,118,0.0,[]
+form_915,0,118,0.0,[]
+form_950,0,118,0.0,[]
+form_above_2000_meters_asl,4,118,0.0339,"[""2.240"", ""2500"", ""2800"", ""Approximately 25 meters""]"
+form_acoustic,0,118,0.0,[]
+form_autom_air_detector,0,118,0.0,[]
+form_autostart,0,118,0.0,[]
+form_back_paneling,0,118,0.0,[]
+form_base_tray,0,118,0.0,[]
+form_blow_off_valves,0,118,0.0,[]
+form_check_box1,0,118,0.0,[]
+form_check_box21,0,118,0.0,[]
+form_check_box22,0,118,0.0,[]
+form_check_box23,0,118,0.0,[]
+form_check_box24,0,118,0.0,[]
+form_check_box25,0,118,0.0,[]
+form_check_box26,0,118,0.0,[]
+form_check_box28,0,118,0.0,[]
+form_check_box29,0,118,0.0,[]
+form_check_box30,0,118,0.0,[]
+form_check_box31,9,118,0.0763,"[""Yes""]"
+form_check_box32,4,118,0.0339,"[""Yes""]"
+form_check_box33,4,118,0.0339,"[""Yes""]"
+form_check_box35,3,118,0.0254,"[""Yes""]"
+form_check_box36,5,118,0.0424,"[""Yes""]"
+form_check_box37,0,118,0.0,[]
+form_check_box38,2,118,0.0169,"[""Yes""]"
+form_check_box39,17,118,0.1441,"[""Yes""]"
+form_check_box40,3,118,0.0254,"[""No"", ""Yes""]"
+form_check_box41,0,118,0.0,[]
+form_check_box42,0,118,0.0,[]
+form_check_box43,1,118,0.0085,"[""Yes""]"
+form_check_box44,0,118,0.0,[]
+form_check_box45,15,118,0.1271,"[""Yes""]"
+form_check_box450,6,118,0.0508,"[""No"", ""Yes""]"
+form_check_box46,30,118,0.2542,"[""No"", ""Yes""]"
+form_check_box47,10,118,0.0847,"[""No"", ""Yes""]"
+form_check_box48,1,118,0.0085,"[""No""]"
+form_check_box489,0,118,0.0,[]
+form_check_box490,1,118,0.0085,"[""Yes""]"
+form_check_box55,0,118,0.0,[]
+form_check_box65,0,118,0.0,[]
+form_check_box66,0,118,0.0,[]
+form_checkbox_51,2,118,0.0169,"[""2"", ""x""]"
+form_degassing,0,118,0.0,[]
+form_floor_anchoring,0,118,0.0,[]
+form_frame_for_stacking,0,118,0.0,[]
+form_free_contacts,0,118,0.0,[]
+form_gasket_compressed_air,0,118,0.0,[]
+form_gauges_set,0,118,0.0,[]
+form_indiopendent_recorder,0,118,0.0,[]
+form_p_ressure_reducer_2,0,118,0.0,[]
+form_performance,0,118,0.0,[]
+form_pipework,0,118,0.0,[]
+form_pressure_reducer_1,0,118,0.0,[]
+form_price_list_year,47,118,0.3983,"[""2021"", ""2022"", ""2023""]"
+form_quantity_start_up_kit,0,118,0.0,[]
+form_r_l_top_paneling,0,118,0.0,[]
+form_thermocouple,0,118,0.0,[]
+form_ups,0,118,0.0,[]
+generator_purge,47,118,0.3983,"[""No"", ""Yes""]"
+installation_country,47,118,0.3983,"[""Bangladesh"", ""Brazil"", ""Costa Rica"", ""Croatia"", ""Czech Rep."", ""Ecuador"", ""France"", ""Georgia"", ""Germany"", ""INDIA"", ""ISRAEL"", ""India"", ""Italy"", ""Lebanon"", ""MEXICO"", ""Netherlands"", ""Pakistan"", ""SPAIN"", ""Tunisie"", ""UK"", ""Yemen""]"
+iq_oq_fat,4,118,0.0339,"[""Yes""]"
+jacket_316l,3,118,0.0254,"[""No"", ""Yes""]"
+ncg_sensor,1,118,0.0085,"[""Yes""]"
+order_date,47,118,0.3983,"[""01/01/2021"", ""01/01/2022"", ""01/09/2022"", ""02/04/2024"", ""02/05/2022"", ""04/03/2024"", ""05/10/2021"", ""06/06/2022"", ""06/10/2023"", ""06/12/2022"", ""07/03/2024"", ""07/06/2023"", ""07/07/2023"", ""07/08/2023"", ""08/03/2023"", ""08/05/2023"", ""09/023/2022"", ""10/03/2022"", ""10/09/2024"", ""11.10.2022"", ""12/07/2023"", ""12/08/2024"", ""12/10/2022"", ""13/05/2022"", ""14.09.2023"", ""14/08/2022"", ""15/07/2022"", ""16/09/2022"", ""17/10/2022"", ""17/12/2020"", ""18.01.2024"", ""20/01/2022"", ""20/03/2024"", ""21/03/2023"", ""22/03/2022"", ""22/03/2024"", ""25/02/2022"", ""25/05/2021"", ""25/05/2023"", ""26.05.2023"", ""26/04/2023"", ""26/06/2023"", ""26/10/2021"", ""29/05/2023""]"
+packaging,75,118,0.6356,"[""Wooden cage (Standard)"", ""Wooden cage + Barrier bag""]"
+polishing,2,118,0.0169,"[""No"", ""Yes""]"
+pressure_reducer,0,118,0.0,[]
+prion_cycle,47,118,0.3983,"[""No"", ""Yes""]"
+quantity,47,118,0.3983,"[""1"", ""2"", ""3""]"
+remote_steam_generator,28,118,0.2373,"[""None""]"
+remote_vacuum_pump,28,118,0.2373,"[""None""]"
+softened_water,28,118,0.2373,"[""/Scelta2"", ""/Scelta4""]"
+steam_feeding,43,118,0.3644,"[""E"", ""I"", ""M"", ""V""]"
+steam_supply_position,28,118,0.2373,"[""/Scelta5"", ""/Scelta6""]"
+technical_area,28,118,0.2373,"[""D"", ""S""]"
+transport_method,47,118,0.3983,"[""Sea"", ""Truck (Standard)""]"
+unit_model,71,118,0.6017,"[""VS 1/1 - Single Door Version"", ""VS 10/1"", ""VS 10/2"", ""VS 12/1"", ""VS 12/2"", ""VS 2/1 - Single Door Version"", ""VS 2/2 - Double Door Version"", ""VS 3/1"", ""VS 3/2"", ""VS 4/1"", ""VS 4/2"", ""VS 6/1"", ""VS 6/2"", ""VS 8/1"", ""VS 8/2""]"
+user_manual_language,76,118,0.6441,"[""CHINESE"", ""CROATIAN"", ""DUTCH"", ""ENGLISH"", ""FRENCH"", ""GERMAN"", ""ITALIAN"", ""RUSSIAN"", ""SPANISH"", ""SWEDISH""]"
+vacuum_pump_frame,0,118,0.0,[]
+validation,1,118,0.0085,"[""Yes""]"
+vessel_316ti,0,118,0.0,[]
+visual_level,1,118,0.0085,"[""No""]"

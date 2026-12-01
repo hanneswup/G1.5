@@ -1,0 +1,5 @@
+﻿issue,source,value,authoritative,action
+STEAM_ALIASES,Legenda,EV / EI,Decodifica M / C,Use M / C in AS400 codes; EV/EI are display labels.
+MISSING_DOOR_CODE,Legenda,second door row has no P,Decodifica P = 2 doors,Use Decodifica.
+MISSING_UTILITY,Legenda,D incomplete; S absent,"Decodifica D=right, S=left",Use Decodifica.
+VARIABLE_CODE_WIDTH,master/history,"VS030… versus VS04…, VS06…, VS08…",literal source code,Parse numeric capacity segment; never pad or rewrite source machine codes for matching.

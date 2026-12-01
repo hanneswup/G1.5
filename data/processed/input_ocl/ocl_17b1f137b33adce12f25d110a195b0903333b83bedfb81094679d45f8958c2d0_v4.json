@@ -1,0 +1,1683 @@
+{
+  "id": "d580b796e31d412e8309f8e1705f0cc8",
+  "filename": "OCL 248-26_26000700.pdf",
+  "sha256": "17b1f137b33adce12f25d110a195b0903333b83bedfb81094679d45f8958c2d0",
+  "pages": 6,
+  "ocl_format": "old",
+  "model": "",
+  "fields": [
+    {
+      "field": "Text1",
+      "value": "Alan Delgado",
+      "raw_value": "Alan Delgado",
+      "form_name": "Text1",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text1",
+      "label": "Text1",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Text3",
+      "value": "Stock 2026",
+      "raw_value": "Stock 2026",
+      "form_name": "Text3",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text3",
+      "label": "Text3",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Text4",
+      "value": "Mexico city",
+      "raw_value": "Mexico city",
+      "form_name": "Text4",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text4",
+      "label": "Text4",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Text5",
+      "value": "01-2026",
+      "raw_value": "01-2026",
+      "form_name": "Text5",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text5",
+      "label": "Text5",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Datum6_af_date",
+      "value": "27/01/2026",
+      "raw_value": "27/01/2026",
+      "form_name": "Datum6_af_date",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Datum6_af_date",
+      "label": "Datum6 Af Date",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Dropdown7",
+      "value": "Sea",
+      "raw_value": "Sea",
+      "form_name": "Dropdown7",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Dropdown7",
+      "label": "Dropdown7",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Text2",
+      "value": "Steelco Mex",
+      "raw_value": "Steelco Mex",
+      "form_name": "Text2",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text2",
+      "label": "Text2",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Check Box7.0.0",
+      "value": "/Off",
+      "raw_value": "/Off",
+      "form_name": "Check Box7.0.0",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Check Box7.0.0",
+      "label": "Check Box7.0.0",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Check Box7.1.0",
+      "value": "/Ja",
+      "raw_value": "/Ja",
+      "form_name": "Check Box7.1.0",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Check Box7.1.0",
+      "label": "Check Box7.1.0",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Text8.1",
+      "value": "52900",
+      "raw_value": "52900",
+      "form_name": "Text8.1",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text8.1",
+      "label": "Text8.1",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Text10",
+      "value": "5",
+      "raw_value": "5",
+      "form_name": "Text10",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text10",
+      "label": "Text10",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Text13",
+      "value": "Mexico",
+      "raw_value": "Mexico",
+      "form_name": "Text13",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text13",
+      "label": "Text13",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Dropdown15",
+      "value": "Spanish",
+      "raw_value": "Spanish",
+      "form_name": "Dropdown15",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Dropdown15",
+      "label": "Dropdown15",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Dropdown14",
+      "value": "Wooden crate (Standard)",
+      "raw_value": "Wooden crate (Standard)",
+      "form_name": "Dropdown14",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Dropdown14",
+      "label": "Dropdown14",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Text12",
+      "value": "Mexico",
+      "raw_value": "Mexico",
+      "form_name": "Text12",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text12",
+      "label": "Text12",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Dropdown16",
+      "value": "Spanish",
+      "raw_value": "Spanish",
+      "form_name": "Dropdown16",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Dropdown16",
+      "label": "Dropdown16",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 1,
+      "evidence": ""
+    },
+    {
+      "field": "Steam feeding",
+      "value": "/Keuze2",
+      "raw_value": "/Keuze2",
+      "form_name": "Steam feeding",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Steam feeding",
+      "label": "Steam Feeding",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": 2,
+      "evidence": ""
+    },
+    {
+      "field": "technical AREA",
+      "value": "/Keuze6",
+      "raw_value": "/Keuze6",
+      "form_name": "technical AREA",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "technical AREA",
+      "label": "Technical Area",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": 2,
+      "evidence": ""
+    },
+    {
+      "field": "prion",
+      "value": "/Keuze1",
+      "raw_value": "/Keuze1",
+      "form_name": "prion",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "prion",
+      "label": "Prion",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": 2,
+      "evidence": ""
+    },
+    {
+      "field": "Altitude",
+      "value": "/Keuze2",
+      "raw_value": "/Keuze2",
+      "form_name": "Altitude",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Altitude",
+      "label": "Altitude",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": 2,
+      "evidence": ""
+    },
+    {
+      "field": "network",
+      "value": "/Keuze2",
+      "raw_value": "/Keuze2",
+      "form_name": "network",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "network",
+      "label": "Network",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": 2,
+      "evidence": ""
+    },
+    {
+      "field": "softened water",
+      "value": "/Keuze3",
+      "raw_value": "/Keuze3",
+      "form_name": "softened water",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "softened water",
+      "label": "Softened Water",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": 2,
+      "evidence": ""
+    },
+    {
+      "field": "steam supply",
+      "value": "/Keuze3",
+      "raw_value": "/Keuze3",
+      "form_name": "steam supply",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "steam supply",
+      "label": "Steam Supply",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": 2,
+      "evidence": ""
+    },
+    {
+      "field": "Text19.0",
+      "value": "4506.00",
+      "raw_value": "4506.00",
+      "form_name": "Text19.0",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text19.0",
+      "label": "Text19.0",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Text19.4.1.1.0",
+      "value": "502",
+      "raw_value": "502",
+      "form_name": "Text19.4.1.1.0",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text19.4.1.1.0",
+      "label": "Text19.4.1.1.0",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Text19.4.1.5.9",
+      "value": "495",
+      "raw_value": "495",
+      "form_name": "Text19.4.1.5.9",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text19.4.1.5.9",
+      "label": "Text19.4.1.5.9",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Check Box18.5.1.1.0",
+      "value": "/Ja",
+      "raw_value": "/Ja",
+      "form_name": "Check Box18.5.1.1.0",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Check Box18.5.1.1.0",
+      "label": "Check Box18.5.1.1.0",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Check Box18.5.1.5.9",
+      "value": "/Ja",
+      "raw_value": "/Ja",
+      "form_name": "Check Box18.5.1.5.9",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Check Box18.5.1.5.9",
+      "label": "Check Box18.5.1.5.9",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Heating config",
+      "value": "/Keuze1",
+      "raw_value": "/Keuze1",
+      "form_name": "Heating config",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Heating config",
+      "label": "Heating Config",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": 4,
+      "evidence": ""
+    },
+    {
+      "field": "Check Box20.0.5.1",
+      "value": "/Ja",
+      "raw_value": "/Ja",
+      "form_name": "Check Box20.0.5.1",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Check Box20.0.5.1",
+      "label": "Check Box20.0.5.1",
+      "category": "Raw / administrative",
+      "selection_state": "Unknown",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Text20.0.5.1",
+      "value": "1004",
+      "raw_value": "1004",
+      "form_name": "Text20.0.5.1",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text20.0.5.1",
+      "label": "Text20.0.5.1",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Text40.0.0",
+      "value": "1692.00",
+      "raw_value": "1692.00",
+      "form_name": "Text40.0.0",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text40.0.0",
+      "label": "Text40.0.0",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Text40.0.1.1.2",
+      "value": "1439.00",
+      "raw_value": "1439.00",
+      "form_name": "Text40.0.1.1.2",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text40.0.1.1.2",
+      "label": "Text40.0.1.1.2",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Text41.0.0",
+      "value": "2",
+      "raw_value": "2",
+      "form_name": "Text41.0.0",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text41.0.0",
+      "label": "Text41.0.0",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Text41.0.1.1.2",
+      "value": "1",
+      "raw_value": "1",
+      "form_name": "Text41.0.1.1.2",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Text41.0.1.1.2",
+      "label": "Text41.0.1.1.2",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": null,
+      "evidence": ""
+    },
+    {
+      "field": "Price list year",
+      "value": "2025",
+      "raw_value": "2025",
+      "form_name": "Price list year",
+      "source_method": "pypdf_form_raw",
+      "semantic_key": "Price list year",
+      "label": "Price List Year",
+      "category": "Raw / administrative",
+      "selection_state": "Value provided",
+      "page": 6,
+      "evidence": ""
+    }
+  ],
+  "warnings": [
+    "This template is not approved for automatic G1.5 interpretation. Form values are shown as raw values only."
+  ],
+  "first_page_text": "Order check list VS 3  \nSTEELCO S.p.A \nVia Balegante 27 - 31039 RIESE PIO X (TV) \nTel. 0039 0423 7561 - Fax 0039 0423 755528 - www.steelcogroup.com - e-mail: info@steelcogroup.com  \nCapitale sociale Euro 3.000.000,00 iv - C.F./P.IVA e Numero Registro Imprese di Treviso: 04311220265 - REA TV 339832 \nRev.04 \n Document filled in by: Customer name: Project Reference & Location: \n Delivery address: Transport method: Order number:  Date: \nR\nequested Delivery date: \nVS 3 – models \nSteam sterilizing autoclaves \nStandard configuration: \nItem List Price € \nSingle door version \nVS 3/1  clean steam functioning (V) HVCA0002 \nDouble door version \nVS 3/2  clean steam functioning (V) HVCA0003 \nQuantity: \n• electrical connection 400V 3∿+N\n50Hz\n(for alternative electrical\nc\nonnections prices on request)\n• fully assembled (total width\n1000mm)\n• ECO 1 water saving configuration\n• 7” touch screen HMI (on loading\nside only)\n• printer on loading side\n• blow off lines of the safety valves\ncollected (to specify if below or\nabove)\n• chamber gaskets inflated by\nsteam\n• loading side paneling (loading\nand back side paneling on double\ndoor models)\nD\nestination country: \nP\nackaging: \nC\nontrol panel Language: \nIns\ntallation country* \n*\nsubject to verification of commercial agreements and product \nregistrations. Version for installation in Russian Federation are equipped \nwith ø 100 mm pressure gauges. \nUser manual language: \n",
+  "status": "review_required",
+  "extraction_version": 4,
+  "template_reference": {
+    "filename": "VS 3 - Order Check List.04 new.pdf",
+    "sha256": "5106068f78072c387db5a7c4213d2b6ec23e4b9c1ece67874fd424f531441cf5",
+    "support": "Rev.04 vector/text review"
+  },
+  "raw_form_fields": {
+    "Button1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text1": {
+      "/V": "Alan Delgado",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text3": {
+      "/V": "Stock 2026",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text4": {
+      "/V": "Mexico city",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text5": {
+      "/V": "01-2026",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Datum6_af_date": {
+      "/V": "27/01/2026",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Dropdown7": {
+      "/V": "Sea",
+      "/DV": "Truck (Standard)",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Truck (Standard)",
+        "Air",
+        "Sea"
+      ],
+      "/Opt": [
+        "Truck (Standard)",
+        "Air",
+        "Sea"
+      ]
+    },
+    "Datum9_af_date": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text2": {
+      "/V": "Steelco Mex",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box7": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box7.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box7.0.0": {
+      "/V": "/Off",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box7.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box7.1.0": {
+      "/V": "/Ja",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Text8": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text8.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text8.1": {
+      "/V": "52900",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text10": {
+      "/V": "5",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text13": {
+      "/V": "Mexico",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Dropdown15": {
+      "/V": "Spanish",
+      "/DV": "English",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Chinese",
+        "Croatian",
+        "Danish",
+        "Dutch",
+        "English",
+        "Finnish",
+        "French",
+        "German",
+        "Italian",
+        "Polish",
+        "Russian",
+        "Slovenian",
+        "Spanish",
+        "Swedish"
+      ],
+      "/Opt": [
+        "Chinese",
+        "Croatian",
+        "Danish",
+        "Dutch",
+        "English",
+        "Finnish",
+        "French",
+        "German",
+        "Italian",
+        "Polish",
+        "Russian",
+        "Slovenian",
+        "Spanish",
+        "Swedish"
+      ]
+    },
+    "Dropdown14": {
+      "/V": "Wooden crate (Standard)",
+      "/DV": "Wooden crate (Standard)",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Wooden crate (Standard)",
+        "Wooden crate + Barrier bag"
+      ],
+      "/Opt": [
+        "Wooden crate (Standard)",
+        "Wooden crate + Barrier bag"
+      ]
+    },
+    "Text12": {
+      "/V": "Mexico",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Dropdown16": {
+      "/V": "Spanish",
+      "/DV": "English",
+      "/FT": "/Ch",
+      "/_States_": [
+        "Chinese",
+        "Croatian",
+        "Danish",
+        "Dutch",
+        "English",
+        "Finnish",
+        "French",
+        "German",
+        "Italian",
+        "Polish",
+        "Russian",
+        "Slovenian",
+        "Spanish",
+        "Swedish"
+      ],
+      "/Opt": [
+        "Chinese",
+        "Croatian",
+        "Danish",
+        "Dutch",
+        "English",
+        "Finnish",
+        "French",
+        "German",
+        "Italian",
+        "Polish",
+        "Russian",
+        "Slovenian",
+        "Spanish",
+        "Swedish"
+      ]
+    },
+    "Steam feeding": {
+      "/V": "/Keuze2",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze1",
+        "/Keuze2",
+        "/Keuze3",
+        "/Keuze4",
+        "/Keuze5"
+      ],
+      "/Opt": ""
+    },
+    "technical AREA": {
+      "/V": "/Keuze6",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze6",
+        "/keaze 7"
+      ],
+      "/Opt": ""
+    },
+    "software": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze1",
+        "/Keuze2"
+      ],
+      "/Opt": ""
+    },
+    "prion": {
+      "/V": "/Keuze1",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze3",
+        "/Keuze1"
+      ],
+      "/Opt": ""
+    },
+    "Altitude": {
+      "/V": "/Keuze2",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze1",
+        "/Keuze2"
+      ],
+      "/Opt": ""
+    },
+    "network": {
+      "/V": "/Keuze2",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze2",
+        "/Keuze1"
+      ],
+      "/Opt": ""
+    },
+    "softened water": {
+      "/V": "/Keuze3",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze3",
+        "/Keuze1"
+      ],
+      "/Opt": ""
+    },
+    "steam supply": {
+      "/V": "/Keuze3",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze3",
+        "/Keuze1"
+      ],
+      "/Opt": ""
+    },
+    "Text9": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.0": {
+      "/V": "4506.00",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.1.0": {
+      "/V": "502",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.7": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.9": {
+      "/V": "495",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.10": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.11": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text19.4.1.5.8": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5.1.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5.1.1.0": {
+      "/V": "/Ja",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.7": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.9": {
+      "/V": "/Ja",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.10": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.11": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box18.5.1.5.8": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Heating config": {
+      "/V": "/Keuze1",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Keuze1",
+        "/Keuze2",
+        "/Keuze3",
+        "/Keuze5"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.0.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.5.1": {
+      "/V": "/Ja",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Check Box20.0.5.6": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.5.6.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.5.6.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.5.6.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Check Box20.0.5.6.0.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/Ja",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Text20": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.0.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.1": {
+      "/V": "1004",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.4": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.5": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.6": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.6.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.6.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.6.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text20.0.5.6.0.0.0.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.0": {
+      "/V": "1692.00",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.1.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.1.1.2": {
+      "/V": "1439.00",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text40.0.1.1.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.0": {
+      "/V": "2",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.1.1.1": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.1.1.2": {
+      "/V": "1",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Text41.0.1.1.3": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Discount": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Discount_2": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Tx",
+      "/_States_": "",
+      "/Opt": ""
+    },
+    "Print as PDF": {
+      "/V": "",
+      "/DV": "",
+      "/FT": "/Btn",
+      "/_States_": [
+        "/BBox",
+        "/Filter",
+        "/FormType",
+        "/Matrix",
+        "/Resources",
+        "/Subtype",
+        "/Type",
+        "/Off"
+      ],
+      "/Opt": ""
+    },
+    "Price list year": {
+      "/V": "2025",
+      "/DV": "2025",
+      "/FT": "/Ch",
+      "/_States_": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "/Opt": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ]
+    }
+  },
+  "source_standard_configuration": "",
+  "commercial_assessment": {
+    "model": "",
+    "suggestions": [],
+    "gaps": [],
+    "door_configuration": "Unknown",
+    "capacity_stu": "",
+    "source_standard_configuration": "",
+    "catalogue_standard_configuration": [],
+    "source_conflicts": [
+      {
+        "commercial_code": "HVDA0109",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 8/1 / VS 8/2",
+        "pricelist_scope": "VS 6",
+        "workbook_row": "23",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "8"
+      },
+      {
+        "commercial_code": "HVDA0113",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 10/1 / VS 10/2",
+        "pricelist_scope": "VS 8",
+        "workbook_row": "26",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "14"
+      },
+      {
+        "commercial_code": "HVDA0114",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 10/1 / VS 10/2",
+        "pricelist_scope": "VS 8",
+        "workbook_row": "27",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "14"
+      }
+    ],
+    "version_warning": "The reference catalogue is valid 16 February–31 December 2026. Matches are reference suggestions, not a verified historical configuration.",
+    "bom_gaps": [],
+    "bom_status": "NOT READY - technical mapping and quantities not approved"
+  }
+}

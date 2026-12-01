@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/21000869_21-000306_21002638.pdf",
+  "sha256": "1cd948828cb7b83859f6829c51303cfe0f45d4b7aa33ca51cf8b4bf056796e90",
+  "pages": 3,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "# 21000869_21-000306_21002638\n\nQuelle: 21000869_21-000306_21002638.pdf\n\n> Automatische Texterkennung; Lesereihenfolge und Tabellen können vom PDF abweichen.\n\n## Seite 1\n\nteeico\nORDER CHECK LIST\nREV.01\nSteam sterilizers Vs line\n22/12/2016\nCustomer detail - Cliente\nCustomer name\nPurchase Order Nr.\nNAMWIWAT\nDate\nCliente\nNr. Ordine\nData\nPanyananthaphikkhu Chonprathan Medical Center (Well Grade)\nProject Reference\nRequire Shipment Date\nRiferimento progetto\nData di consegna\nSterilizer Model - Modello sterilizzatore\nModet\nNumber of doors\nVs _12 (2 machines)\nModello\nor\nNumero di porte\nPower Supply - Tipologia di alimentazione\nSteam feeding system\nSistema di alimentazione\nEN\nE/l\nif custom configuration,please specify\nspecificarelasoluzionepersonalizzata\nElectrical connection\n400V50Hz3~+PE\n400V60Hz3~+PE\nCollegamento elettrico\nif other configuration, please specify\nspecificare la soluzione personalizzata\nService Area\nLeft/Sx\nRight/Dx (both)\nVano tecnico\nor\nOperator panel language setting\nEnglish\nUser manual language\nEnglish\nLingua pannello di controllo\nLingua manuale operatore\nUtility Connections - Allacciamenti\nFromthetop\nFromthebottom\nDall'alto\nDal basso\nElectrical connection\nAllacciamento elettrico\nor\nWater connections\nSoftened Tapwaterforthevacuumpump\n*conn.\nAllacciamenti idrici\nAcqua addolcita perla pompa del vuoto\n*@ Conn.\nor\nRO or DI water for the steam generator\n*conn.\nPeril generatore di vapore\n*& Conn.\nor\nSteam connection (forall models exceptforE versions)\n*conn.\nAllacciamento vapore (per tutti i modelli ad esclusione delle versioni E)\n*の Conn.\nor\nCompressed air connection\nAllacciamentoaria compressa\nor\nDrain connection\n*conn.2\nAllacciamento scarico\n*の Conn.\n\n",
+  "format_method": "markdown_fallback",
+  "error": "",
+  "ocl_format": "old"
+}

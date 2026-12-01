@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1330" viewBox="0 0 1600 1330"><rect width="100%" height="100%" fill="#202323"/>
+<text x="60" y="74" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#ECEEEE">G1.5 VALIDATOR | Implementation status</text>
+<text x="60" y="116" font-family="Arial,sans-serif" font-size="25" font-weight="400" fill="#BFC9C9">Order checklist + historical material evidence → configured order BOM</text>
+<text x="60" y="151" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#9FAEAE">21 October 2026 · Current prototype scope: VS08PED</text>
+<rect x="70" y="215" width="440" height="160" rx="22" fill="#3A3E3E" stroke="#4F9E86" stroke-width="3"/>
+<text x="94" y="252" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#4F9E86">DONE</text>
+<text x="94" y="292" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ECEEEE">Extract order checklist</text>
+<text x="94" y="323" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">Model and selected options</text>
+<text x="94" y="354" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">Review extracted values</text>
+<rect x="570" y="195" width="440" height="180" rx="22" fill="#3A3E3E" stroke="#4F9E86" stroke-width="3"/>
+<text x="594" y="232" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#4F9E86">DONE</text>
+<text x="594" y="272" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ECEEEE">Preserve Super-BOM hierarchy</text>
+<text x="594" y="303" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">Parent / child occurrences</text>
+<text x="594" y="334" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">Phantom classification provisional</text>
+<rect x="1070" y="215" width="460" height="160" rx="22" fill="#3A3E3E" stroke="#4F9E86" stroke-width="3"/>
+<text x="1094" y="252" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#4F9E86">DONE</text>
+<text x="1094" y="292" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ECEEEE">Load historical order materials</text>
+<text x="1094" y="323" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">Historical production orders</text>
+<text x="1094" y="354" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">Material-code evidence</text>
+<polyline points="290,375 290,425" fill="none" stroke="#8C9898" stroke-width="3"/>
+<polygon points="290,425 283,413 297,413" fill="#8C9898"/>
+<rect x="70" y="425" width="440" height="175" rx="22" fill="#3A3E3E" stroke="#D0AB55" stroke-width="3"/>
+<text x="94" y="462" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#D0AB55">PARTIAL</text>
+<text x="94" y="502" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ECEEEE">Suggest commercial codes</text>
+<text x="94" y="533" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">Source conflicts and validity</text>
+<text x="94" y="564" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">require review</text>
+<polyline points="790,375 790,425" fill="none" stroke="#8C9898" stroke-width="3"/>
+<polygon points="790,425 783,413 797,413" fill="#8C9898"/>
+<polyline points="1300,375 1300,400 820,400 820,425" fill="none" stroke="#8C9898" stroke-width="3"/>
+<polygon points="820,425 813,413 827,413" fill="#8C9898"/>
+<rect x="570" y="425" width="440" height="175" rx="22" fill="#3A3E3E" stroke="#4F9E86" stroke-width="3"/>
+<text x="594" y="462" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#4F9E86">DONE</text>
+<text x="594" y="502" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ECEEEE">Compare historical material codes</text>
+<text x="594" y="533" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">Ambiguous and unmatched</text>
+<text x="594" y="564" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">codes remain open</text>
+<polyline points="290,600 290,640 530,640 530,695" fill="none" stroke="#8C9898" stroke-width="3"/>
+<polygon points="530,695 523,683 537,683" fill="#8C9898"/>
+<polyline points="790,600 790,640 530,640" fill="none" stroke="#8C9898" stroke-width="3"/>
+<polygon points="530,640 542,633 542,647" fill="#8C9898"/>
+<rect x="270" y="695" width="520" height="150" rx="22" fill="#3A3E3E" stroke="#969D9D" stroke-width="3"/>
+<text x="294" y="732" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#969D9D">OPEN</text>
+<text x="294" y="772" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ECEEEE">Validate technical mapping rules</text>
+<text x="294" y="803" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">with Engineering</text>
+<text x="294" y="834" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">Option → material → occurrence</text>
+<polyline points="530,845 530,895" fill="none" stroke="#8C9898" stroke-width="3"/>
+<polygon points="530,895 523,883 537,883" fill="#8C9898"/>
+<rect x="270" y="895" width="520" height="150" rx="22" fill="#3A3E3E" stroke="#969D9D" stroke-width="3"/>
+<text x="294" y="932" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#969D9D">OPEN</text>
+<text x="294" y="972" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ECEEEE">Approve selection, replacement</text>
+<text x="294" y="1003" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">and quantity rules</text>
+<text x="294" y="1034" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">Including dependencies and exclusions</text>
+<polyline points="530,1045 530,1095" fill="none" stroke="#8C9898" stroke-width="3"/>
+<polygon points="530,1095 523,1083 537,1083" fill="#8C9898"/>
+<rect x="270" y="1095" width="520" height="140" rx="22" fill="#3A3E3E" stroke="#969D9D" stroke-width="3"/>
+<text x="294" y="1132" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#969D9D">OPEN</text>
+<text x="294" y="1172" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ECEEEE">Generate configured order BOM</text>
+<text x="294" y="1203" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#ECEEEE">Apply rules and verify result</text>
+<polyline points="800,770 930,770" fill="none" stroke="#EC6A60" stroke-width="3"/>
+<polygon points="930,770 918,763 918,777" fill="#EC6A60"/>
+<text x="957" y="741" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#ECEEEE">Technical review needed</text>
+<text x="957" y="781" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#BEC9C9">Confirm target parent and position;</text>
+<text x="957" y="814" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#BEC9C9">resolve repeated material codes.</text>
+<polyline points="800,970 930,970" fill="none" stroke="#EC6A60" stroke-width="3"/>
+<polygon points="930,970 918,963 918,977" fill="#EC6A60"/>
+<text x="957" y="941" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#ECEEEE">Confirmed baseline + rules</text>
+<text x="957" y="981" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#BEC9C9">Review 96 flagged source positions;</text>
+<text x="957" y="1014" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#BEC9C9">define changes and local quantities.</text>
+<polyline points="800,1165 930,1165" fill="none" stroke="#EC6A60" stroke-width="3"/>
+<polygon points="930,1165 918,1158 918,1172" fill="#EC6A60"/>
+<text x="957" y="1136" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#ECEEEE">Validate against approved cases</text>
+<text x="957" y="1176" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#BEC9C9">Compare with expected order BOMs;</text>
+<text x="957" y="1209" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#BEC9C9">Engineering signs off the defined scope.</text>
+<text x="60" y="1300" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#D8C18B">Current output: supplied base BOM draft. Automatic technical option changes remain open.</text>
+</svg>

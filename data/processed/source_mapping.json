@@ -1,0 +1,9 @@
+{
+  "specification": "01_Prompt/PROMPT CONFIGURATOR Rev. 01 EN.docx",
+  "machine_mapping": "G1.5 machine model.xlsx",
+  "history": "00_INPUT Documents/Historical Components OdP of G1.5.xlsx",
+  "master": "00_INPUT Documents/Master multi-level BOM extraction Liv8 G1.5.xlsx",
+  "groups": "00_INPUT Documents/Cusano BOM grp_variant.xlsx",
+  "g2_reference": "00_INPUT Documents/Variant Configurator G2.xlsm",
+  "example_bom": "00_INPUT Documents/BOM Master AND BOM multi-level OdP EXAMPLE.xlsx"
+}

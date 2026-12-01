@@ -1,0 +1,13 @@
+{
+  "missing_source_references": [
+    {
+      "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/24001334_24-000861_24002734.pdf",
+      "sha256": "24a2cf97bdcfabcd2ef5c2adf0a54de307b997f72d2662c3d47e9da9d7074ce2"
+    },
+    {
+      "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/24001348_24-000890_24002774.pdf",
+      "sha256": "87d7584f494384367c06b5242acc3b94674e04769899ec67905374b14a6a9cfe"
+    }
+  ],
+  "note": "These two source files were already absent; neither is included among the files removed or moved during cleanup. Historical inventory is preserved; no replacement source was invented."
+}

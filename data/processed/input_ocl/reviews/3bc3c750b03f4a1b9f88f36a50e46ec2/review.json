@@ -1,0 +1,60 @@
+{
+  "id": "3bc3c750b03f4a1b9f88f36a50e46ec2",
+  "filename": "OCL 640-26_26001813.pdf",
+  "sha256": "bb7d306acc78cae16b557983946e3340a14af3da94f4011b132a416a4c7e0766",
+  "pages": 11,
+  "ocl_format": "unknown",
+  "model": "",
+  "fields": [],
+  "warnings": [
+    "This template is not approved for automatic G1.5 interpretation. Form values are shown as raw values only.",
+    "No form values or reliable field values were detected. Scans require manual review; OCR is not available yet."
+  ],
+  "first_page_text": "",
+  "status": "review_required",
+  "extraction_version": 4,
+  "template_reference": null,
+  "raw_form_fields": {},
+  "source_standard_configuration": "",
+  "commercial_assessment": {
+    "model": "",
+    "suggestions": [],
+    "gaps": [],
+    "door_configuration": "Unknown",
+    "capacity_stu": "",
+    "source_standard_configuration": "",
+    "catalogue_standard_configuration": [],
+    "source_conflicts": [
+      {
+        "commercial_code": "HVDA0109",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 8/1 / VS 8/2",
+        "pricelist_scope": "VS 6",
+        "workbook_row": "23",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "8"
+      },
+      {
+        "commercial_code": "HVDA0113",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 10/1 / VS 10/2",
+        "pricelist_scope": "VS 8",
+        "workbook_row": "26",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "14"
+      },
+      {
+        "commercial_code": "HVDA0114",
+        "issue": "Model applicability differs between sources",
+        "workbook_scope": "VS 10/1 / VS 10/2",
+        "pricelist_scope": "VS 8",
+        "workbook_row": "27",
+        "workbook_sheet": "Sales options Vertical G1.5",
+        "pdf_pages": "14"
+      }
+    ],
+    "version_warning": "The reference catalogue is valid 16 February–31 December 2026. Matches are reference suggestions, not a verified historical configuration.",
+    "bom_gaps": [],
+    "bom_status": "NOT READY - technical mapping and quantities not approved"
+  }
+}

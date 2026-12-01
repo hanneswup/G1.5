@@ -1,0 +1,191 @@
+# Phase 3 – Master-BOM-Profil
+
+89,093 Vorkommen, 101 Maschinenblöcke. 101 Level-0-Zeilen; Input-Liste: 101 Maschinen.
+Input ohne Output: []; Output ohne Input: [].
+Strukturfehler: 0. Prüfdatei: data/processed/master_tree_issues.csv.
+
+occurrence_id = exakter Maschinencode / Wurzelordinal / Pfad lokaler Kinderpositionen. seq erhält die originale globale Reihenfolge; source_position erhält die AS400-Sequenz als Text. Doppelte Codes werden nicht zusammengeführt.
+
+Tp wird provisorisch als Materialtyp der aktuellen Zeile gelesen; is_phantom = Tp == 0. parent_type ist der Typ des strukturellen Elternvorkommens, nicht der Typ des Kindes. Weitere Linking-Typen sind mangels Definition unbekannt.
+
+Gruppen/Varianten werden ausschließlich über Cusano-Eltern-/Kindbeziehungen angereichert. Gleiche Sequenz bevorzugt; eindeutige Beziehung ohne Sequenz wird separat markiert. Mehrdeutige Kandidaten bleiben erhalten, ohne die BOM zu vervielfachen. Variablen fehlen in den Quellen.
+
+Negative Mengen: 1373, davon negative F-Materialzeilen: 0; unter einem F-Vorfahren: 744. Die nächstgelegenen F-Codes und ihre Vorkommens-IDs stehen in master_negative_quantities.csv. Keine Löschung oder globale Verrechnung in Run 1.
+
+| machine_code | code | qty | declared_parent_code | f_ancestor_code |
+| --- | --- | --- | --- | --- |
+| VS030NCD | H0180100B | -1 | F95829000 | F95829000 |
+| VS030NCD | H9005200B | -1 | H0105200B |  |
+| VS030NCD | H9005400A | -2 | I86129 |  |
+| VS030NCD | H9005400A | -2 | I86137 |  |
+| VS030NCD | I02482 | -12 | I86137 |  |
+| VS030NCD | I04059 | -1 | I86137 |  |
+| VS030NCD | I07011 | -2 | I86137 |  |
+| VS030NCD | I22540 | -1 | I86137 |  |
+| VS030NCD | I25458 | -1 | I86137 |  |
+| VS030NCD | H4028500C | -1 | I86151 |  |
+| VS030NCD | H2074500C | -1 | I86369 |  |
+| VS030NCS | H0180100B | -1 | F95829000 | F95829000 |
+| VS030NCS | H9005200B | -1 | H0105250A |  |
+| VS030NCS | H9005400A | -2 | I86129 |  |
+| VS030NCS | H9005400A | -2 | I86137 |  |
+| VS030NCS | I02482 | -12 | I86137 |  |
+| VS030NCS | I04059 | -1 | I86137 |  |
+| VS030NCS | I07011 | -2 | I86137 |  |
+| VS030NCS | I22540 | -1 | I86137 |  |
+| VS030NCS | I25458 | -1 | I86137 |  |
+| VS030NCS | H4028500C | -1 | I86151 |  |
+| VS030NCS | H2074500C | -1 | I86369 |  |
+| VS030NED | H0180100B | -1 | F95829000 | F95829000 |
+| VS030NED | H9005200B | -1 | H0105000C |  |
+| VS030NED | H9005400A | -2 | I86129 |  |
+| VS030NED | H9005400A | -2 | I86137 |  |
+| VS030NED | I02482 | -12 | I86137 |  |
+| VS030NED | I04059 | -1 | I86137 |  |
+| VS030NED | I07011 | -2 | I86137 |  |
+| VS030NED | I22540 | -1 | I86137 |  |
+
+Codes unter mehreren Elternvorkommen: 15944 Maschinen-/Code-Kombinationen.
+
+| machine_code | code | occurrences | distinct_parents |
+| --- | --- | --- | --- |
+| VS12NID | I09679 | 21 | 21 |
+| VS12NCD | I09679 | 21 | 21 |
+| VS12NIS | I09679 | 21 | 21 |
+| VS10NID | I09679 | 21 | 21 |
+| VS04PCS | I09679 | 21 | 21 |
+| VS08NID | I09679 | 21 | 21 |
+| VS08NIS | I09679 | 21 | 21 |
+| VS06PID | I09679 | 21 | 21 |
+| VS06PIS | I09679 | 21 | 21 |
+| VS08PCD | I09679 | 21 | 21 |
+| VS10PCS | I09679 | 21 | 21 |
+| VS06NCS | I09679 | 21 | 21 |
+| VS08PCS | I09679 | 21 | 21 |
+| VS06PCD | I09679 | 21 | 21 |
+| VS10PIS | I09679 | 21 | 21 |
+| VS10PID | I09679 | 21 | 21 |
+| VS12PID | I09679 | 21 | 21 |
+| VS08PIS | I09679 | 21 | 21 |
+| VS12PIS | I09679 | 21 | 21 |
+| VS12PCD | I09679 | 21 | 21 |
+| VS06PCS | I09679 | 21 | 21 |
+| VS12PCS | I09679 | 21 | 21 |
+| VS10PCD | I09679 | 21 | 21 |
+| VS08PID | I09679 | 21 | 21 |
+| VS06NIS | I09679 | 21 | 21 |
+
+## Gruppenabdeckung
+
+1608 Vorkommen mit nichtleerem Gruppen-/Variantenwert; Treffer auf Beziehungen mit leeren Kennzeichen sind keine Variantenauswahl.
+
+| status | occurrences |
+| --- | --- |
+| unmatched | 86300 |
+| exact_parent_child_position | 2793 |
+
+## Maschinen
+
+| machine_code | rows | max_depth | phantoms | phantom_share |
+| --- | --- | --- | --- | --- |
+| VS030NCD | 762 | 7 | 40 | 0.05249343832020997 |
+| VS030NCS | 746 | 7 | 39 | 0.05227882037533512 |
+| VS030NED | 797 | 7 | 45 | 0.056461731493099125 |
+| VS030NES | 803 | 7 | 45 | 0.05603985056039851 |
+| VS030NVD | 653 | 7 | 36 | 0.055130168453292494 |
+| VS030NVS | 638 | 7 | 35 | 0.054858934169279 |
+| VS030PCD | 795 | 7 | 40 | 0.050314465408805034 |
+| VS030PED | 955 | 7 | 48 | 0.050261780104712044 |
+| VS030PES | 923 | 7 | 47 | 0.050920910075839654 |
+| VS030PIS | 708 | 7 | 41 | 0.05790960451977401 |
+| VS030PMD | 789 | 7 | 43 | 0.05449936628643853 |
+| VS030PMS | 792 | 7 | 43 | 0.054292929292929296 |
+| VS030PVD | 685 | 6 | 37 | 0.05401459854014599 |
+| VS030PVS | 670 | 6 | 36 | 0.05373134328358209 |
+| VS04NCD | 816 | 7 | 54 | 0.0661764705882353 |
+| VS04NED | 1014 | 7 | 56 | 0.055226824457593686 |
+| VS04NES | 975 | 7 | 54 | 0.055384615384615386 |
+| VS04NID | 845 | 7 | 50 | 0.05917159763313609 |
+| VS04NIS | 842 | 7 | 50 | 0.05938242280285035 |
+| VS04NMD | 1007 | 7 | 57 | 0.05660377358490566 |
+| VS04NMS | 918 | 7 | 49 | 0.05337690631808279 |
+| VS04PCD | 1052 | 7 | 62 | 0.058935361216730035 |
+| VS04PCS | 1049 | 7 | 62 | 0.05910390848427073 |
+| VS04PED | 1055 | 7 | 58 | 0.054976303317535544 |
+| VS04PES | 998 | 7 | 58 | 0.05811623246492986 |
+| VS04PIS | 788 | 7 | 48 | 0.06091370558375635 |
+| VS04PMD | 1033 | 7 | 60 | 0.05808325266214908 |
+| VS04PMS | 989 | 7 | 62 | 0.06268958543983821 |
+| VS04PVD | 777 | 6 | 49 | 0.06306306306306306 |
+| VS04PVS | 736 | 6 | 48 | 0.06521739130434782 |
+| VS06NCS | 804 | 7 | 51 | 0.06343283582089553 |
+| VS06NED | 918 | 7 | 52 | 0.05664488017429194 |
+| VS06NES | 918 | 7 | 52 | 0.05664488017429194 |
+| VS06NIS | 787 | 7 | 51 | 0.06480304955527319 |
+| VS06NMS | 784 | 7 | 50 | 0.06377551020408163 |
+| VS06PCD | 911 | 7 | 59 | 0.06476399560922064 |
+| VS06PCS | 874 | 7 | 57 | 0.06521739130434782 |
+| VS06PED | 985 | 7 | 58 | 0.05888324873096447 |
+| VS06PES | 922 | 7 | 60 | 0.0650759219088937 |
+| VS06PID | 960 | 7 | 57 | 0.059375 |
+| VS06PIS | 959 | 7 | 57 | 0.05943691345151199 |
+| VS06PMD | 1043 | 7 | 62 | 0.059443911792905084 |
+| VS06PMS | 984 | 7 | 60 | 0.06097560975609756 |
+| VS06PVD | 777 | 6 | 46 | 0.059202059202059204 |
+| VS06PVS | 775 | 6 | 46 | 0.05935483870967742 |
+| VS080NED | 767 | 7 | 46 | 0.05997392438070404 |
+| VS080PED | 865 | 7 | 55 | 0.06358381502890173 |
+| VS08NED | 1056 | 7 | 60 | 0.056818181818181816 |
+| VS08NES | 1013 | 7 | 58 | 0.05725567620927937 |
+| VS08NID | 847 | 7 | 57 | 0.06729634002361275 |
+| VS08NIS | 801 | 7 | 54 | 0.06741573033707865 |
+| VS08NMD | 879 | 7 | 53 | 0.06029579067121729 |
+| VS08NMS | 917 | 7 | 56 | 0.061068702290076333 |
+| VS08NVD | 713 | 7 | 44 | 0.061711079943899017 |
+| VS08NVS | 712 | 7 | 44 | 0.06179775280898876 |
+| VS08PCD | 1070 | 7 | 61 | 0.05700934579439252 |
+| VS08PCS | 1106 | 7 | 65 | 0.05877034358047016 |
+| VS08PED | 1219 | 7 | 66 | 0.054142739950779326 |
+| VS08PES | 1118 | 7 | 65 | 0.05813953488372093 |
+| VS08PID | 911 | 7 | 59 | 0.06476399560922064 |
+| VS08PIS | 919 | 7 | 60 | 0.06528835690968444 |
+| VS08PMD | 1114 | 7 | 63 | 0.05655296229802514 |
+| VS08PMS | 1081 | 7 | 63 | 0.058279370952821465 |
+| VS08PVD | 907 | 6 | 51 | 0.05622932745314223 |
+| VS08PVS | 905 | 6 | 51 | 0.056353591160221 |
+| VS10NCD | 871 | 7 | 57 | 0.06544202066590127 |
+| VS10NED | 786 | 7 | 51 | 0.0648854961832061 |
+| VS10NES | 785 | 7 | 51 | 0.06496815286624204 |
+| VS10NID | 936 | 7 | 62 | 0.06623931623931624 |
+| VS10NMS | 786 | 7 | 52 | 0.06615776081424936 |
+| VS10NVD | 747 | 7 | 47 | 0.06291834002677377 |
+| VS10NVS | 746 | 7 | 47 | 0.06300268096514745 |
+| VS10PCD | 906 | 7 | 55 | 0.06070640176600441 |
+| VS10PCS | 896 | 7 | 55 | 0.06138392857142857 |
+| VS10PED | 1020 | 7 | 55 | 0.05392156862745098 |
+| VS10PES | 896 | 7 | 54 | 0.060267857142857144 |
+| VS10PID | 842 | 7 | 53 | 0.06294536817102138 |
+| VS10PIS | 836 | 7 | 52 | 0.06220095693779904 |
+| VS10PMD | 954 | 7 | 56 | 0.05870020964360587 |
+| VS10PMS | 871 | 7 | 54 | 0.06199770378874857 |
+| VS10PVD | 683 | 6 | 42 | 0.06149341142020498 |
+| VS10PVS | 676 | 6 | 41 | 0.060650887573964495 |
+| VS12NCD | 828 | 7 | 51 | 0.06159420289855073 |
+| VS12NED | 785 | 7 | 49 | 0.062420382165605096 |
+| VS12NES | 784 | 7 | 49 | 0.0625 |
+| VS12NID | 852 | 7 | 54 | 0.06338028169014084 |
+| VS12NIS | 812 | 7 | 51 | 0.06280788177339902 |
+| VS12NMD | 840 | 7 | 51 | 0.060714285714285714 |
+| VS12NMS | 823 | 7 | 50 | 0.060753341433778855 |
+| VS12NVD | 778 | 7 | 44 | 0.056555269922879174 |
+| VS12NVS | 741 | 7 | 44 | 0.059379217273954114 |
+| VS12PCD | 944 | 7 | 56 | 0.059322033898305086 |
+| VS12PCS | 965 | 7 | 57 | 0.05906735751295337 |
+| VS12PED | 1059 | 7 | 56 | 0.05288007554296506 |
+| VS12PES | 1056 | 7 | 56 | 0.05303030303030303 |
+| VS12PID | 963 | 7 | 58 | 0.060228452751817235 |
+| VS12PIS | 1049 | 7 | 60 | 0.057197330791229746 |
+| VS12PMD | 1005 | 7 | 58 | 0.05771144278606965 |
+| VS12PMS | 954 | 7 | 57 | 0.059748427672955975 |
+| VS12PVD | 844 | 6 | 45 | 0.0533175355450237 |
+| VS12PVS | 843 | 6 | 45 | 0.05338078291814947 |

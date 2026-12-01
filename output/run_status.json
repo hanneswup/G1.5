@@ -1,0 +1,19 @@
+{
+  "completed_through_phase": 4,
+  "sources_verified": 544,
+  "source_changes": 0,
+  "phases_5_to_8_executed": false,
+  "metrics": {
+    "usable_orders": 50,
+    "usable_machines": 27,
+    "BOTH": 13364,
+    "MASTER_ONLY": 16265,
+    "HISTORY_ONLY": 3052,
+    "master_only_share": 0.5489554153025752,
+    "mean_jaccard_pct": 41.135200000000005,
+    "revision_candidates": 1213,
+    "varying_components": 407,
+    "within_machine_varying_components": 353,
+    "baseline": "unfiltered unless explicit selections provided"
+  }
+}

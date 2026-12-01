@@ -1,0 +1,49 @@
+{
+  "status": "READY_FOR_TEST",
+  "commercial_codes": [
+    "DEMO-CC-PACK",
+    "DEMO-CC-STEAM"
+  ],
+  "ocl": [
+    {
+      "field": "demo_packaging",
+      "value": "Synthetic crate",
+      "status": "DERIVED",
+      "commercial_codes": "DEMO-CC-PACK"
+    },
+    {
+      "field": "demo_steam",
+      "value": "Synthetic electric",
+      "status": "DERIVED",
+      "commercial_codes": "DEMO-CC-STEAM"
+    }
+  ],
+  "rule_log": [
+    {
+      "rule_id": "DEMO-R1",
+      "machine_code": "DEMO-MODEL",
+      "commercial_code": "DEMO-CC-STEAM",
+      "status": "MATCHED",
+      "required_codes": "00001;00002",
+      "evidence": "Synthetic functional test only"
+    },
+    {
+      "rule_id": "DEMO-R2",
+      "machine_code": "DEMO-MODEL",
+      "commercial_code": "DEMO-CC-PACK",
+      "status": "MATCHED",
+      "required_codes": "00003",
+      "evidence": "Synthetic functional test only"
+    }
+  ],
+  "issues": [],
+  "coverage": {
+    "selected_codes": 3,
+    "master_matches": 3,
+    "unmatched_codes": 0,
+    "approved_model_rules": 2,
+    "matched_rules": 2,
+    "quantities": "DISREGARDED",
+    "input_kind": "ORDER_BOM"
+  }
+}

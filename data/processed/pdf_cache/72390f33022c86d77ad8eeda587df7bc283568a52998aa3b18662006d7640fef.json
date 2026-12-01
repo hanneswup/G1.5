@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/23001310_23-000488_23004098.pdf",
+  "sha256": "72390f33022c86d77ad8eeda587df7bc283568a52998aa3b18662006d7640fef",
+  "pages": 4,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "Andrew Thomas\n1 Pembroke Ave, Waterbeach, Cambridge, CB25 9QP\niM Med Ltd IMP080_Royal Free\nPO-2029 24/08/2023Truck (Standard)\nUK\n1\nUK\nWooden cage (Standard)\nVS 10/2 G2\nENGLISH\nENGLISH",
+  "format_method": "pypdf",
+  "error": "",
+  "ocl_format": "unknown"
+}

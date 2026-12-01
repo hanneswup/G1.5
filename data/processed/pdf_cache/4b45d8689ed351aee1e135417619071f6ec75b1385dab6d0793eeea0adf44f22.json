@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/25001538_25-001466_25003745.pdf",
+  "sha256": "4b45d8689ed351aee1e135417619071f6ec75b1385dab6d0793eeea0adf44f22",
+  "pages": 9,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "Truck (Standard)\n2\nGermany\nGerman\nWooden crate (Standard)\nGermany\nGerman\nSeymen Gümüscap\nWittlich Bernkastel\nWittlich / 1010573\n18017520\n02/10/2025\nKoblenzer Str. 91\n54516 Wittlich",
+  "format_method": "pypdf",
+  "error": "",
+  "ocl_format": "unknown"
+}

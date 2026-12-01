@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/24000505_24-000155_24001178.pdf",
+  "sha256": "dec69a6619456d25ec4b2220c3ab67d838415e3f88f58d2654ef50769f0be60e",
+  "pages": 6,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "",
+  "format_method": "pypdf",
+  "error": "IndexError: list index out of range",
+  "ocl_format": "unknown"
+}

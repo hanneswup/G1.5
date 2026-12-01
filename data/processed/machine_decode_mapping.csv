@@ -1,0 +1,17 @@
+﻿field,code,meaning
+model,VS,Model G1.5
+capacity,3,3 STU
+capacity,4,4 STU
+capacity,6,6 STU
+capacity,8,8 STU
+capacity,10,10 STU
+capacity,12,12 STU
+doors,N,1 door
+doors,P,2 doors
+steam,E,internal generator with Electric heating
+steam,V,"direct centralized steam (""Vapour"") without internal generator"
+steam,I,internal generator with Indirect steam heating
+steam,M,"(EV) internal generator eith Electric heating + direct steam (""Vapour"") "
+steam,C,(EI) internal generator with Electric heating + Indirect steam
+utility,D,Dx (right side)
+utility,S,Sx (left side)

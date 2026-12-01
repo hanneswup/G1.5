@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/21000546_21-000203_21001682.pdf",
+  "sha256": "5c99d09d7cc02621dc67aeead3e1e772de186bbbb9242eee6928d76790cc7d2e",
+  "pages": 3,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "# 21000546_21-000203_21001682\n\nQuelle: 21000546_21-000203_21001682.pdf\n\n> Automatische Texterkennung; Lesereihenfolge und Tabellen können vom PDF abweichen.\n\n## Seite 1\n\nteelco\nORDERCHECKLIST\nREV.01\nSteamsterilizersVsline\n22/12/2016\nAPO LLO\nHosPITAU:\nCustomer detail -Cliente\nAPOLLO\nCustomer name\nPurchase Order Nr.\nDate\nNr. Ordine\nCliente\nData\nProject Reference\nAPUO - AL H AIL\nRequire Shipment Date\nRiferimentoprogetto\nData di consegna\nSterilizer Model - Modello sterilizzatore\nModel\nNumberofdoors\nvs\nor\nModello\nNumero di porte\nPower Supply - Tipologia di alimentazione\nSteamfeeding system\nSistemadialimentazione\nEN\nE/I\nif customconfiguration,pleasespecify\nspecificarelasoluzionepersonalizzata\nElectrical connection\n400V50Hz3~+PE\n400V60Hz3~+PE\nCollegamento elettrico\nifotherconfiguration,pleasespecify\nspecificare la soluzione personalizzata\nService Area\nLeft/Sx\nRight/Dx\nVano tecnico\nor\nENGLISH\nOperatorpanel language setting\nUsermanual language\nLingua pannellodi controllo\nLinguamanualeoperatore\nUtility Connections - Allacciamenti\nFrom the top\nFromthebottom\nDall'alto\nDalbasso\nElectrical connection\nAllacciamentoelettrico\nor\nSoftenedTapwaterforthevacuumpump\nWaterconnections\n*conn.0\nAcquaaddolcitaperlapompadelvuoto\nAllacciamentiidrici\n*o Conn.\nor\nROorDIwaterforthe steamgenerator\n*conn.\nPeril generatore di vapore\n* Conn.\nor\nSteamconnection(forallmodelsexceptforEversions)\n*conn.\nAllacciamentovapore(pertuttiimodelli adesclusionedelleversioniE)\n*o Conn.\nor\nCompressedairconnection\nAllacciamentoariacompressa\nor\n*conn.0\nDrain connection\nAllacciamentoscarico\n*の Conn.\n\n",
+  "format_method": "markdown_fallback",
+  "error": "",
+  "ocl_format": "old"
+}

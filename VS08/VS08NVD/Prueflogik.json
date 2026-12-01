@@ -1,0 +1,4874 @@
+{
+  "model": "VS08NVD",
+  "doors": 1,
+  "steam": "V",
+  "steam_description": "Direct steam without an internal generator",
+  "side": "Right",
+  "alias_unconfirmed": false,
+  "source": "VS08/VS08.xlsx, sheet Legende, rows 14-22",
+  "checks": [
+    "Number of doors must be 1.",
+    "Steam supply must match: Direct steam without an internal generator.",
+    "Utility room must be on the right side.",
+    "Use the exact model only; check quantities and parent positions separately.",
+    "Check options, connection routing, voltage and revision against the order."
+  ],
+  "master_positions": 713,
+  "root_present": true,
+  "history_orders": 3,
+  "history_rows": 921,
+  "history_nonpositive": 5,
+  "orders": [],
+  "findings": [
+    "5 historical rows have quantities <= 0; do not use them as installation rules.",
+    "Optional-position conditions and an independent expected BOM still require confirmation."
+  ],
+  "material_candidates": [
+    {
+      "code": "020171124",
+      "description": "VITE TC+ M3X12 ZN               UNI",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "020973124",
+      "description": "INSERTO FILETTATO  M5X12,1  ACC.ZN",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "15"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "050016560",
+      "description": "TEES FEMMINA 1\" AISI 316",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "050026700",
+      "description": "TAPPO MASCHIO 1/4\"    AISI 316",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2",
+        "3"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "052014200",
+      "description": "REG.FLUS.10 LT/MIN.1/2\"CAL. 534.10",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "D2R000012B",
+      "description": "ASS.CORPO VS08N DX/SX C/PORTE L",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0032300B",
+      "description": "GRUPPO CHIUSURA BOCCHELLO LIBERO SA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2",
+        "3"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0091800C",
+      "description": "ZOCCOLO CENTRALE SA080",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0136000A",
+      "description": "COLLETTORE DI SCARICO SA STANDARD",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0142100B",
+      "description": "ASS.VASCHETTA SCARICO VALVOLE SICUR",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2006900B",
+      "description": "SUPP.MOTORID.MOVIM.PORTA A.304",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2008200D",
+      "description": "SPESSORE PIASTRA DI FIS. PORTA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2009800A",
+      "description": "SUPPORTO VERTICALE OMEGA SERIE SA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2012800C",
+      "description": "ANGOLARE BASAMENTO SA080",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2012900B",
+      "description": "OMEGA PANNELLI LATERALI SA080",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2014500A",
+      "description": "MOLLA TEGOLO SD.I.15 MM A.304",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2014700A",
+      "description": "STAFFA ATTIVA MICRO MOVIMENTAZ.",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2014800A",
+      "description": "DISTANZIALE PER MOVIM. PORTA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2014900A",
+      "description": "FORCELLA PER MOVIM. A CINGHIE",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2015200D",
+      "description": "STAFFA SUP. MICRO MOV. CINGHIE",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2015300A",
+      "description": "STAFFA L MOVIMENT.A CINGHIE",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2015500A",
+      "description": "PROLUNGA PER GUIDE PORTA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2016000C",
+      "description": "ALB. RINVIO MOVIM.CINGHIE PORT[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2016100A",
+      "description": "PULEGGIA 28-5M-25 ALBERO D=15",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2027300A",
+      "description": "PIASTRA FISS.QUADRO ELETTRICO SA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2027500B",
+      "description": "MONT. SOSTEGNO QUADRO ELETTR. VS08",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2041700A",
+      "description": "FERMO MECC. PORTNR.1DX NR.1SX",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2054700A",
+      "description": "GUIDA INFERIORE POMPA SA080",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2056700C",
+      "description": "STAFFA SUPPORTO ZOCCOLO INFERIORE",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2068100B",
+      "description": "PIASTRA POST.STAFFA SUP.MICRO MOVIM",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2075100A",
+      "description": "STAF.ANCOR.BASAM.E TETTO VS 6-12L",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2",
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2075200A",
+      "description": "RINFORZO ZOCCOLO LATERALE",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2075300A",
+      "description": "TRAVERSO SUPERIORE 6 - 12L US",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2075400C",
+      "description": "LAMIERA COPRIFIS.TEGOLO 4L-12L US",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2075700B",
+      "description": "CARTER PORTA VS-SAE 4L-12L US",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2075800C",
+      "description": "COPRICOIBENTAZ. PORTA 4L-12L US",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2075900A",
+      "description": "TAPPO COPRICOIBENTAZIONE PORTA SA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2076000A",
+      "description": "ALBERO MOVIM.CINGHIE PORTA SA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2076100A",
+      "description": "PIASTRA LUNGA SING.MOVIMENT. 4.12US",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2076200A",
+      "description": "RINFORZO CENTRALE BASAMENTO VS08 L",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2078300A",
+      "description": "PIASTRA INF. FISSAGGIO QUADRO ELETT",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H3008700A",
+      "description": "KIT COIBENTAZ.MELAMMINA  8 US L=670",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4003500B",
+      "description": "ZOCCOLO ANTERIORE SERIE SA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4005100D",
+      "description": "ZOCCOLO LATERALE SA080",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4005900D",
+      "description": "CORNICE VERT. PORTA 4L-12L US",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4008700A",
+      "description": "TAPPO CHIUSURA CORNICE VERT. PORTA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4025300B",
+      "description": "STAFFA FIS.MANOMETRI MOD. STEELCO",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4037100A",
+      "description": "PAN.FRONT.PORTA TAMBU.VS4-12L",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4037600A",
+      "description": "VETRO PORTA AUT. 4L-12L US RAL 5003",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5014700A",
+      "description": "TAPPO 1 1/2\"TC PORTA SONDA RIF.SA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5015500A",
+      "description": "OGIVD.15 CON.SONDTEMP.SCAR.OR.SA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2",
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5017600A",
+      "description": "DISSIPATORE TRASDUTTORE PRESS.[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5027500A",
+      "description": "RACCORDO UTENZE VAPORE     AISI 316",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5027600A",
+      "description": "RACCORDO UTENZE ACQUA  A.316   [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5028500A",
+      "description": "DISSIPATORE TRASDUTTORE PRESS.[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9004800A",
+      "description": "CABLAGGIO TRASMETT. DI PRES.VS PT11",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9005400A",
+      "description": "CABL.TERM.VASCHET/O RAF.SCARICO VS",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9006300A",
+      "description": "AS.QUADRO ELETTR.VS040-120NE  3X380",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9011200A",
+      "description": "CABLAGGIO TEGOLO 4-12 US 2 MICRO KB",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00042",
+      "description": "DADO INOX A2 M5  UNI 5588",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "12"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00051",
+      "description": "RONDELLA PIANA M8 INOX A2 UNI 6592",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00052",
+      "description": "VITE TE M8X30 INOX A2      UNI 5739",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00145",
+      "description": "VITE TE FLANG./ZIGR. M6X20 8.8 ZN",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00190",
+      "description": "VITE TE M5X25 INOX A2      UNI 5739",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "8"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00193",
+      "description": "VITE TE M6X20 INOX A2      UNI 5739",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "6"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00295",
+      "description": "RONDELLA PIANA M6 INOX A2 UNI 6592",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "18"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00414",
+      "description": "RONDELLA DENT.EST. M8 INOX A2",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00439",
+      "description": "RACCORDO T FEMM. MASCHIO 1/4 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00505",
+      "description": "RIDUZIONE 3/4\" GM-1\" TC A.316L [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00585",
+      "description": "TAPPO 1\"-1 1/2\"CLAMP AISI 316L [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "-1",
+        "1",
+        "2",
+        "3"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I01917",
+      "description": "VAL.SIC.D10/C 1/2\"TAR.2,7 b.PED",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I01948",
+      "description": "INSERTO ER M8 ESAGONALE AC.ZINC.T.F",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I01951",
+      "description": "LINGUETTA 5X5X30 DIN 6885     [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "5"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I01966",
+      "description": "VITE TBEI M6X16 ZN 10.9",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "20",
+        "22",
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I01969",
+      "description": "VITE TBEI M4X8 INOX A2",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I01972",
+      "description": "VITE TBEI M5X16 ZN 10.9",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "3",
+        "9"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I01974",
+      "description": "VITE TBEI M5X10 ZN 10.9",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I01983",
+      "description": "RACCORDO GOMITO MASCHIO 8 1/4\"[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2",
+        "3"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I01984",
+      "description": "RACCORDO T LATER.MASCHIO 8 1/4\"[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02000",
+      "description": "VALV.AT.PNEU.BURK. 2000 1/2\"G [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "7",
+        "8"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02001",
+      "description": "VALVOLA ATT.PNEU.BURKERT 2000 3/4\"G",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02085",
+      "description": "VALV.SFER.MAN.A.316L 1/2\"F/F [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02105",
+      "description": "PIEDE SNODATO M16X150 D.85   [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02113",
+      "description": "NIPPLO DOPPIO 1\" AISI 316     [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "3"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02125",
+      "description": "ANTIVIBRANTE M/M 30X20 M8      [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02127",
+      "description": "TAPPO FEMMINA 1/2\" AISI 316 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02141",
+      "description": "RIDUZIONE M/F 1/2\"> 1/4\"A.316 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2",
+        "4",
+        "7"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02142",
+      "description": "NIPPLO DOPPIO 1/4\" AISI 316 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "3",
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02143",
+      "description": "VALV.RIT. MOD. SMALL A.304 1/4\"[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2",
+        "3"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02144",
+      "description": "VALVOLA RITEGNO CLAPET 1\" AISI 316",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02150",
+      "description": "RIDUZIONE 1\"GM-1\"TC AISI 316L  [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "3"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02156",
+      "description": "FLES.ESTENSIB 260-520 MM 1\"M/F[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02175",
+      "description": "TEES FEMMINA  1/2\" AISI 316    [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "3",
+        "4",
+        "5"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02182",
+      "description": "NIPPLO DOPPIO 1/2\" AISI 316 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "15",
+        "17"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02183",
+      "description": "VALV.RITEGNO CLAPET 1/2\"A.316 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02184",
+      "description": "GOMITO F/F 1/2\" 90° AISI 316 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "4",
+        "5"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02185",
+      "description": "TAPPO FEMMINA 1/4\" ESAGONALE A. 316",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02187",
+      "description": "FILTRO INOX  A. 316 1/2\" Y    [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02200",
+      "description": "DADO INOX A2 M16 UNI 5588",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02249",
+      "description": "GOMITO M/F 1/2\" 90° AISI 316 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02475",
+      "description": "GOMITO M/F 1/4\" 90° AISI 316 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02668",
+      "description": "INSERTO ESAGON.TESTA FILO M4 ER ZN",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02863",
+      "description": "TERMOS.Z30-90°C COD.ZA90C55612Z[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02864",
+      "description": "MANOPOLserigraf.GRADUAT30-90°C[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02867",
+      "description": "GHIERA NERA TERMOSTATI SERIE Z[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02979",
+      "description": "CHIAVET.XCSZ12 SCHNEID.XCSPA492[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04021",
+      "description": "PIASTRA 5M 25            [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04058",
+      "description": "POMPVUO SIHI LEMS 55AZX1L0A1 2A[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "0",
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04062",
+      "description": "RIDUT. TRAM XC30R.1/100PAM56B14",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04099",
+      "description": "FILTRO STERILE AF1 1/2\"       [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04113",
+      "description": "RACCORDO DRITTO 1/8M CON OGIV4 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04128",
+      "description": "PROLUNGMAN.BL.PORTLOVATO GAX7150 KB",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04153",
+      "description": "BATTERIA 12 ELETTROV. 3/2 NC 24VDC",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04176",
+      "description": "FLESS.ESTENSIBILE 500-1000MM 1\"M/F",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2",
+        "3"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04400",
+      "description": "RIVETTO TUTTO INOX TTP 3,2X8 FAG",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "8"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04532",
+      "description": "ETICH. S30X10 PVC ADES.G/N\"G71\"[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04539",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"KV74\"",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04540",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"KV71\"",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04541",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"KV25\"",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04544",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"KV80\"",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04577",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"XCV25\"",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04578",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"XCV01\"",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04580",
+      "description": "VALV.A SFERA MINIGLOBE 1/4\"GF [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04581",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"CV25\"",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04588",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"CV71\"",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04592",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"CV01\"",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04841",
+      "description": "GUAR.TON.VS4_12 D.15,3X7 L.2695[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I07011",
+      "description": "UNITA'DI CONTROLLO 1,25-5 LUCA05BL",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I07242",
+      "description": "RIVETTO TUTTO INOX TTP 4X8 FAG",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "34",
+        "38",
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I07277",
+      "description": "DADO ESAGONALE UNI 5587 M8  ALTO A2",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I07297",
+      "description": "ROND.GREMBIAL.M5X15 INOX A2 DIN9021",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "6"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I07298",
+      "description": "RONDELLDENT.EST.M5 INOX A2 DIN 6798",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "11",
+        "19",
+        "8"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I07315",
+      "description": "RONDELLDENT.EST.M6 INOX A2 DIN 6798",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "18",
+        "22",
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I08000",
+      "description": "CUSTOD.FISSA ANGOLO ISOL.3/4 P+T KB",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09121",
+      "description": "VITE TE M5X30 INOX A2      UNI 5739",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09171",
+      "description": "TUBO PER ARIA D.2X4 TR 2X4     [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "13"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09173",
+      "description": "TUBO PER ARIA D. 6X8        [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "0.8",
+        "6"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09174",
+      "description": "RACCORDO DIRITTO MASCHIO 8 1/4\"[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09182",
+      "description": "RACC. T FEMM.MASCHIO 1/4 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09679",
+      "description": "MORSETTO CLAMP 1\"-1 1/2\"A.304 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "12",
+        "15",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09725",
+      "description": "MANICOTTO A.316L 1/4\"+CERT.[KB]L=18",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09754",
+      "description": "RUBINETTO A SPILLO 2820 1/4    [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09762",
+      "description": "MANOM.D.40 1/8\"0-12 b. AT.POST.[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I10240",
+      "description": "RAC.GOMITO GIR.MASCH 4 1/8\"[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "7",
+        "8"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I11266",
+      "description": "RONDELLA DENT.EST. M8 ZN DIN 6798",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I11282",
+      "description": "SILENZIATORE A RETE 1/8\"",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "7",
+        "9"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I11969",
+      "description": "RAC.GOMITO MASCHIO GIREV. 8 1/4[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "3",
+        "5"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I13458",
+      "description": "VITE TC- M5X30 INOX A2     UNI 6107",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I13615",
+      "description": "SEEGER E 15  UNI 7435       [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "8"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I13636",
+      "description": "ANELLO OR 156 SILICONE 52,4X3,53 KB",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "3"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I13702",
+      "description": "RACCORDO DIRITTO MASCHIO 6 1/4 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2",
+        "3"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I13958",
+      "description": "RIDUZIONE 1\"GF-1\"TC AISI 316L  [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I14574",
+      "description": "SCAR.FT14-4.5 b.GAS 1/2\"BSP(R-L)ENP",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I16162",
+      "description": "GUARNIZ.TC 1\"  EPDM IMBUST.PTFE[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "12",
+        "8"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I16163",
+      "description": "GUARNIZ.TC 1 1/2\"EPDM IMBU.PTFE",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2",
+        "3",
+        "6",
+        "9"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I16355",
+      "description": "INSERTO ESAG.TESTA A FILO M5X12,5 Z",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "10",
+        "12",
+        "22"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I16356",
+      "description": "INSERTO ESAG. SENZA TESTA M6 [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "32"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I16405",
+      "description": "PERNO A SALDARE INOX M5X16 AISI 304",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "18"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I16610",
+      "description": "FRUTTO SPINA ILME CKM04      [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I16624",
+      "description": "VALV.RIT.MOD.SMALL A.316L 1/2\"[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "3",
+        "4",
+        "5"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17499",
+      "description": "TRASDUTTORE PRESSIONE MIDAS S05[KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17695",
+      "description": "ZB5AS944K3324A TESTA PULS. FUNGO KB",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17696",
+      "description": "ZB5AZ009 BASE DI FISS. FUNGO   [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17697",
+      "description": "ZBE102 CONTATTI NC FUNGO EMERG.  KB",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17699",
+      "description": "BASE AGGANCIO FASTON COD. E1085  KB",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17700",
+      "description": "SUPPORTO CODICE 111761         [KB]",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17710",
+      "description": "TERMORESIST. SINGOLA PT 1000 INOX",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17711",
+      "description": "TERMORESIST. DOPPIA  PT 1000 INOX",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17736",
+      "description": "STAMPANTE PLUS4 TTL/RS232/MINI",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17742",
+      "description": "KIT ADES.IDENTIFICAT.MACCHINA 1-9",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I18957",
+      "description": "CAVOUSB2.0ANGOL.ICOC MUSB-AA-018ANG",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19061",
+      "description": "VALV. SFERA MAN.FF 1/2\" PN40",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19407",
+      "description": "NIPPLO M.CIL. 1/2\"-MASC.CONIC.1/2\"",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "3",
+        "6"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19409",
+      "description": "DADI OTT.NICHEL.DN15 (1/2\")+GUARNIZ",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "10",
+        "6",
+        "9"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19472",
+      "description": "RONDELLA ALLUMINIO 24X30",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2",
+        "3"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I90010",
+      "description": "KIT VITI-ROND.-DADI M4 MICRO PORTSA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I90011",
+      "description": "KIT VITI-ROND.-DADI M5 MICRO PORTSA",
+      "observed_orders": 3,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN ALL REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "041005213",
+      "description": "PERNO DISTANZIALE TEGOLO U6-U3",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2",
+        "4"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "050026400",
+      "description": "TAPPO MASCHIO 1\"    AISI 316",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "050027600",
+      "description": "TAPPO FEMMINA 1\" AISI 304 MASSELLO",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "050081730",
+      "description": "NIP OT.CALEF.F.804 1/2\"M D.10 F[KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "053524710",
+      "description": "TERMINALE EFV806ICDN 5,7\"COLORE STN",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0027800B",
+      "description": "TUBO INGRESSO INTERCAP.SA A.316L",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0028400D",
+      "description": "TUBO CONNESSIONE INTERCAP. VS6-12 L",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0033700A",
+      "description": "COLLETTORE ASPIRAZ. VUOTO SA A.304",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0134600A",
+      "description": "FILTRO SCAR. AUTOCL.VS CON LIN.[KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0144100B",
+      "description": "TUBO SCARICO CONDENSA VS-L",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0145300B",
+      "description": "TUBO ROMPI VUOTO CAMERA VS",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0167200F",
+      "description": "TORRE RAFFREDDAMENTO SCARICHI",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0173300A",
+      "description": "COLLETTORE DI SCARICO",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2007000D",
+      "description": "GUIDA PORTA DELRIN         [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2014300A",
+      "description": "STANTUFFO PER MOLLA TEGOLO     [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2014400A",
+      "description": "CILINDRO PER MOLLA TEGOLO SA [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2024500C",
+      "description": "STAFFA ROTAZIONE PORTA SA      [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2024600A",
+      "description": "BLOCCH. ROTAZIONE PORTSOTTONE[KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2024800A",
+      "description": "STAFFA SUPPORTO FILTRO ARIA SA [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2027100B",
+      "description": "PIASTRA SUPP.POMPE SA060..120 [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2028000C",
+      "description": "TRAVERSO RINFORZO BASAMENTO SA 080",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2049800A",
+      "description": "STAFFA TRASFORM. MICRO PORT[KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2053900B",
+      "description": "ANGOLARE PORTA FRONTALE VS RAL5003",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2058700A",
+      "description": "TEGOLO VAPORE VS",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2075500B",
+      "description": "LAMIERA SUPERIORE TEGOLO 4L-12L US",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2075600C",
+      "description": "LAMIERA Z TEGOLO 4L-12L US",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2076500A",
+      "description": "PANNELLO TETTO 4L..12US",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2076600B",
+      "description": "STAFFA SUPPORTO COLLETTORE PRESSOST",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2076800A",
+      "description": "STAFFA SUPPORTO UTENZE DX 6L..12L U",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2082000A",
+      "description": "STAFFA SUPPORTO 2 TERMOSTATI",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2082800A",
+      "description": "STAF.SUPP.SCARICO COND.CAMERA LUNGA",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2088700A",
+      "description": "SPESSORE 10MM RINF.CENT.BASAM. VS80",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4003800A",
+      "description": "COLONNA ANTERIORE",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4003900A",
+      "description": "COLONNA POSTERIORE",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4008600D",
+      "description": "CORNICE VERT.PORT.CODE READ.4L-12L",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4026200A",
+      "description": "FISSAGGIO SCHERMO CARICO PORTA VS",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4034300B",
+      "description": "LAM.COMPENSAZ.PORTVS C/APERTURSTAMP",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4034400A",
+      "description": "LAM.FIS.PORTVS C/APERTURSTAMPANTE",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4037500B",
+      "description": "CORNICE ORIZZONTALE SUP. 4L-12L US",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4039900B",
+      "description": "BOCCOLA DI CENTRAG CARTER 4..12 US",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4044800A",
+      "description": "STAFFA FISSAGGIO PASSAPARETE   [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5018200A",
+      "description": "CONNESSIONE VAPORE CLIENTE",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5033500B",
+      "description": "TUBO INGR.ALTO ACQ.POTABILE 6-12L",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5034200D",
+      "description": "TUBO INGR.VAP.CAMERA VS6-12 L",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5047900A",
+      "description": "TUBO SCARICO CONDENSA CAMERA 4-12 L",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H8006200A",
+      "description": "ASSIEME CASSA VS080 MISURE INTERNE",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9003600A",
+      "description": "CABLAGGIO MACCHINSTANDARD VS040-120",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9003700A",
+      "description": "CABL.MOTORE PORTN+POMPVUOTO VS [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9004000B",
+      "description": "CABLAG COMANDI PORTLATO CARICO VS",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9005000A",
+      "description": "CABLAGGIO PRESSOST.LINEVAP. VS(PS53",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00322",
+      "description": "RIDUZIONE 1/2\"GM-1\"TC A.316L [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4",
+        "5"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02111",
+      "description": "REG.FLUSSO 5 LT/MIN. 1/2\"      [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02139",
+      "description": "GOMITO M/F 3/4\" 90° AISI 316 [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02159",
+      "description": "FLESS.1/2\"M-1/2\"F L=600 DN13 [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02162",
+      "description": "FLESS.1/2\"M-1/2\"F L=850 DN13 [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02176",
+      "description": "TUBET. PTFE PARETE SOTTILE 4X6 [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "6"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02861",
+      "description": "TERMOST.Z0-40°C COD.ZA40C55612N[KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04020",
+      "description": "CINGHIDENT.POLIU.RINF.HTD 5M 25[KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4.18"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04061",
+      "description": "MOT GR.56 4 POLI KW0,09 NOR CE[KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04115",
+      "description": "SCARIC.DI COND.TERM.1/4\"GF A316L",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04116",
+      "description": "FILTRO REGOLATORE 1/4\"",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04125",
+      "description": "INTER.SEZ.TRIPOLARE LOV. 100GA100 A",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04154",
+      "description": "CABLAG. DIN SPLITTER 12USCITE 24VDC",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04524",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"CV31\"",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04529",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"FO31\"",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04545",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"KV31\"",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04557",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"PI51\"",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04566",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"PS53\"",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04568",
+      "description": "ETICH. SA 30X10 PVC ADES.G/N\"PSV31\"",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09178",
+      "description": "RACCORDO \"Y\" SUPER RAPIDO D.4 4 1/8",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09759",
+      "description": "RACCORDO GOMITO M.F. 1/4\"",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I11452",
+      "description": "SILENZIATORE A RETE 1/4",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I15603",
+      "description": "VITE STEI M5X12 INOX A2(GRANO)",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17325",
+      "description": "CUSCINETTO 61802 2RS        [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "6"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17698",
+      "description": "TASTO SIMBOLO ON/OF COD. 010158",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17741",
+      "description": "CORNIC.LEBEL EW2 LOAD SID.BLU010566",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17783",
+      "description": "SCHEDMEMORICOMPACTFLASH 2GB 133X",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17925",
+      "description": "MANOM.MSG10/2/D 0/6 b. DN63 STEELCO",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17926",
+      "description": "MANOMETRO MSG10/2/D -1/5 BAR DN 63",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17968",
+      "description": "SCAMBIATORE A PIASTRE ONDA S12H-14",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17969",
+      "description": "RAC.DRITTO CONICO M 6X1/4 PNEUMAX",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17970",
+      "description": "RAC.GOMITO CONICO M 6X1/4 PNEUMAX",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I18038",
+      "description": "PRESS.PS70 TAR 1 B.SALITA 1/4\" [KB]",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I18039",
+      "description": "PRESS.PS60-83 TAR 3,8 B.SAL.1/4\" KB",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19408",
+      "description": "TUBO CSST DN15 PIEGHEVOLE AISI 304",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1.3",
+        "1.7"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19479",
+      "description": "DADI OTT.NICHEL.DN20 (3/4\")+GUARNIZ",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1",
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19514",
+      "description": "NIPPLO RIDOTTO 1\">1/2\" M/M AISI 316",
+      "observed_orders": 2,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "050025900",
+      "description": "TAPPO MASCHIO 1/2\" AISI 316    [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "050032800",
+      "description": "RAC.DRITTO M INOX OL5001 6X1/4[KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "050036200",
+      "description": "TEES FEMMINA 1/4\"  AISI 316",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "050052300",
+      "description": "PORTAGOMMA 1\"X30 M AISI 304 [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "050092800",
+      "description": "RIDUZIONE M/F 1\" > 1/2\" AISI 316",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "051603100",
+      "description": "SERRATURA A CHIAVE CORBIN L=30 [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "051603200",
+      "description": "LEVETTA DRITTA PER SERRATURA COBIN",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "053524600",
+      "description": "UNITA' ADDIZIONALE PER V806 DU 10",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "053524610",
+      "description": "UNITA' ADDIZIONALE PER V806 DUN 10",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "F96033320",
+      "description": "CHAMBER RAIL FOR LOADING RACK VS8/1",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0033700B",
+      "description": "COLLETTORE ASPIRAZ. VUOTO SA A.304",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0089100A",
+      "description": "ASSIEME COLLETTORE PRESSOSTATI SA",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0091900D",
+      "description": "ZOCCOLO LATERALE SA080",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0091900E",
+      "description": "ZOCCOLO LATERALE SA080",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0091900F",
+      "description": "ZOCCOLO LATERALE VS8 - 12H IN TUBO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0123400E",
+      "description": "ASSIEME STRUTTURA INTERNA VS080",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0134600B",
+      "description": "FILTRO SCAR. AUTOCL.VS CON LIN.",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0142400A",
+      "description": "ASSIEME SEMIBASAMENTO 4L-12L US",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0142400B",
+      "description": "ASSIEME SEMIBASAMENTO 4L-12L US",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0142400C",
+      "description": "ASSIEME SEMIBASAMENTO 4L-12L US",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0144100A",
+      "description": "TUBO SCARICO CONDENSA VS-L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0145300A",
+      "description": "TUBO ROMPI VUOTO CAMERA VS",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0167200L",
+      "description": "TORRE RAFFREDDAMENTO SCARICHI",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0174200A",
+      "description": "TUBO VERTICALE INTERCAP. VS 6-12 L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0174200C",
+      "description": "TUBO VERTICALE INTERCAP. VS 6-12 L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0180400B",
+      "description": "ASS.SALDATO STRUTT.INT. VS 8L,12H",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0188800A",
+      "description": "ASS.COLLETTORE RAFFREDD.PRESSOSTATI",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0211600A",
+      "description": "DISTANZIALE GRUP. SCAMB. DI CALORE",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H0235000E",
+      "description": "ASS. SALDATO COLLETTORE PRESSOSTATI",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2007000F",
+      "description": "GUIDA PORTA DELRIN             [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2014300B",
+      "description": "STANTUFFO PER MOLLA TEGOLO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2014400B",
+      "description": "CILINDRO PER MOLLA TEGOLO SA",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2024500E",
+      "description": "STAFFA ROTAZIONE PORTA SA      [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2024600B",
+      "description": "BLOCCH. ROTAZIONE PORTA OTTONE [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2026600A",
+      "description": "STAFFA SUPPORTO TERMOSTATI SA",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2026700A",
+      "description": "GUARNIZ.TUBI FLESS. 1/2\"TEFLON[KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2027100D",
+      "description": "PIASTRA SUPP.POMPE SA060..120",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2028000D",
+      "description": "TRAVERSO RINFORZO BASAMENTO SA 080",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2049800B",
+      "description": "STAFFA TRASFORM. MICRO PORT",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2053900C",
+      "description": "ANGOLARE PORTA FRONT.VS RAL5003  KB",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2054600A",
+      "description": "GUIDA INFERIORE GENERATORE SA080",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2054600B",
+      "description": "GUIDA INFERIORE GENERATORE SA080",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2054600C",
+      "description": "GUIDA INFERIORE GENERATORE SA080",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2057700A",
+      "description": "DISTANZIALE STRUT.INTERNA PICCOLO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2057800A",
+      "description": "DISTANZIALE STRUT.INTERNA GRANDE",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2057800B",
+      "description": "DISTANZIALE STRUT.INTERNA GRANDE",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2058700B",
+      "description": "TEGOLO VAPORE VS",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2068000A",
+      "description": "PIOLINO D8 FILETTO M6 AISI 304 L=25",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2075500E",
+      "description": "LAMIERA SUPERIORE TEGOLO 4L-12L US",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2075600D",
+      "description": "LAMIERA Z TEGOLO 4L-12L US",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2076500B",
+      "description": "PANNELLO TETTO 4L..12US",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2076800C",
+      "description": "STAFFA SUPPORTO UTENZE DX 6L..12L U",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2082800B",
+      "description": "STAF.SUPP.SCARICO COND.CAMERA LUNGA",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2083400B",
+      "description": "STAFFA CORTA SCAMBIAT.DI CALORE 4L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2083400D",
+      "description": "STAFFA CORTA SCAMBIAT.DI CALORE 4L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2088600A",
+      "description": "DISTANZIALE BASSO STRUTT.INTERNA VS",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2118000A",
+      "description": "FISSAGGIO SCHERMO V9071IWRLD 7\"",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2129300B",
+      "description": "STAFFA SUPPORTO FILTRO ARIA SA [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2164669A",
+      "description": "DISTANZ.STRUTTURA INTERNA M8 A.316",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2164671A",
+      "description": "DISTANZ.STRUTTURA INTERNA M8 A.316",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2165373A",
+      "description": "STAFFA FISSAGGIO MANOMETRI VS",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H2165964A",
+      "description": "SUPP. TORRE RAFFREDDAMENTO - SA",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4003800B",
+      "description": "COLONNA ANTERIORE",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4003900B",
+      "description": "COLONNA POSTERIORE",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4008600E",
+      "description": "CORNICE VERT.PORT.CODE READ.4L-12L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4034200A",
+      "description": "VETRO T./SCREEN FRONT. MOD.STEELCO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4034200B",
+      "description": "VETRO T./SCREEN FRONT. MOD.STEELCO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4036600D",
+      "description": "VETRO T.SCREEN FRONTALE SCHERMO CAP",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4037200C",
+      "description": "COPERTURA COMANDI VS-L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4037200D",
+      "description": "COPERTURA COMANDI VS-L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4037200F",
+      "description": "COPERTURA COMANDI VS-L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4037300A",
+      "description": "PANNELLO POSTERIORE PORTA VS-L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4037300B",
+      "description": "PANNELLO POSTERIORE PORTA VS-L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4037300E",
+      "description": "PANNELLO POSTERIORE PORTA VS-L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4037500C",
+      "description": "CORNICE ORIZZONTALE SUP. 4L-12L US",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4039900C",
+      "description": "BOCCOLA DI CENTRAG CARTER 4..12 US",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4078600A",
+      "description": "LAM.COMPENS.PORTA VS CARICO/SCARICO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H4078700B",
+      "description": "LAM.FISSAG.PORTA VS CARICO/SCARICO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5002800A",
+      "description": "ADAT.TEST TEMP.RA CLAMPATO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5002900A",
+      "description": "ADAT. TEST VUOTO CLAMPATO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5010300B",
+      "description": "F.O. PER LINEE VAPORE SA 040 F.1,7",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "5"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5018200C",
+      "description": "CONNESSIONE VAPORE CLIENTE",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5027800A",
+      "description": "TUBO SCARICO COND.INTERCAP.VS60-120",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5032500A",
+      "description": "TUBO VAPORE PULITO CAM.6-12L DX",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5033500A",
+      "description": "TUBO INGR.ALTO ACQ.POTABILE 6-12L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5034200C",
+      "description": "TUBO INGR.VAP.CAMERA VS60-120",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5034300A",
+      "description": "TUBO INGR.VAPORE INTERCAP.DX/SX",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5034400A",
+      "description": "TUBO SCAR.COND.INGR.CAM. 6-12US",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H5055100B",
+      "description": "RIDUZIONE 1/2\"GM UNI ISO 7/1-1\" TC",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "7"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H8006200B",
+      "description": "ASSIEME CASSA VS080 MISURE INTERNE",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9003600G",
+      "description": "CABL. MACCHINA STANDARD VS040-120",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9003700C",
+      "description": "CABL.MOTORE PORTN+POMPVUOTO VS",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9003800A",
+      "description": "CABLAG. MOTORE PORTP SERIE VS(M05)",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9004000D",
+      "description": "CABLAG COMANDI PORTLATO CARICO VS",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9005000B",
+      "description": "CABLAGGIO PRESSOST.LINEVAP. VS(PS53",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "H9005100A",
+      "description": "CABL.SECONDO TRASMETTIT.PRES.PT16VS",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I00509",
+      "description": "RIDUZIONE 1/2\" GF - 1\" TC AISI 316L",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02086",
+      "description": "GOMITO M/F  1\"   90° AISI 316 [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02110",
+      "description": "RIDUZIONE M/F  AISI 316 1/4\" - 1/8\"",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02157",
+      "description": "FLESSIBILE 1/4\"M-1/2\"F L=400 DN8[ ]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02161",
+      "description": "GUARNIZIONE TEFLON 1/2\" 18X11X2",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02181",
+      "description": "RIDUZIONE M/F 1/2\"> 1/8\"AISI 316[ ]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02186",
+      "description": "PRESSOST. ELECTROTEC TIPO PMC 5[KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02474",
+      "description": "VALVOLA RITEGNO 1/4\"P.C.A. VNR [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I02862",
+      "description": "MANOPOLserigraf.GRADUAT0-40°C [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04013",
+      "description": "PRES.XP601 INOX1/4\"TAR.3,3 SALI[KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04016",
+      "description": "PRES.XP601 INOX 1/4\"TAR.3,8 SAL[KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04017",
+      "description": "PRES.GP601 IX 1/4\"TAR.0,1 SALIT[KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04019",
+      "description": "PRESS.XP601 IX 1/4\" TAR.3,5 SALITA",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04107",
+      "description": "CONTATTORE TELEMEC.  LUCA12BL 3-12A",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04134",
+      "description": "INTER.SEZ.TRIPOLARE LOV. 25GA025 A",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04149",
+      "description": "RACC.GOMITO GIREVOLE MASCHIO 8 1/8\"",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I04190",
+      "description": "PRES.XP601 INOX 1/4\"TAR.0,6 SAL[KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I07771",
+      "description": "RACCORDO DIRITTO MASCHIO 1/4",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I08778",
+      "description": "RACCORDO DIRITTO PASSALAMIERA",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I09183",
+      "description": "RACCORDO TAPPO MASCHIO 1/2",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I10083",
+      "description": "MORS.PORTAF.6MMQ BE WSI 6 WEI101100",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I13417",
+      "description": "SCARIC.TERMOSTAT.MST21 E G 1/4 [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I13703",
+      "description": "RACCORDO GOMITO MASCHIO 6 1/4 [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I15067",
+      "description": "VALVOLA NON RITORNO 1/4 030103 2 FF",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17462",
+      "description": "REGGITUBO ESAGONALE CERNIER1\"[KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17753",
+      "description": "ISOLANTE ARMAFLEX TUBI HT-13X018",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "10"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17761",
+      "description": "RACCORDO STRINGERE 12 1/2\"F 450115",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I17939",
+      "description": "TUBO MELAMMINA D.25 SP.7 MM L=2500",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "0.5"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I18028",
+      "description": "CAPPUCCIO PRESSOST.MS-PS ELETTROTEC",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I18035",
+      "description": "PRESS.PS41-80 TAR 0,2 B.SALITA 1/4\"",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I18036",
+      "description": "PRESS.PS04 TAR 0,6 B.SALITA 1/4\"",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I18041",
+      "description": "PRESS.PS51 TAR 3,5 B.SALITA 1/8\"",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19180",
+      "description": "SCAMBIATORE A PIASTRE CB30-34H",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19181",
+      "description": "MOT GR.56 4 P. KW0,09 3F 220V 60HZ",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19389",
+      "description": "VITE STEI M5X20 INOX A2 GRANO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19478",
+      "description": "TUBO CSST DN20 PIEGHEVOLE AISI 304",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19591",
+      "description": "MK5P DISPO.ROUTER 5PORT.RJ45",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19607",
+      "description": "POMPA VUOTO 2BV2 070 061-0NH01-8S",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19616",
+      "description": "CAVO PATCH CAT 6 U6-6U-005 GRIGIO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19886",
+      "description": "TERMINALE HAKKO V9071IWD-U127 7\"",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I19887",
+      "description": "PRESA DOPPIA UK SCAME 137.6002",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I20664",
+      "description": "CINGHIDENT.POLIU.RINF.HTD 5M 25[KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "4.18"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I21708",
+      "description": "FLESSIB.ESTENSIB. 1/2\" F/F 200-410",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I21709",
+      "description": "FLESSIB.ESTENSIB. 1/2\" F/F 260-520",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I21710",
+      "description": "FLESSIB.ESTENSIB. 1/2\"F/F 500-1000",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I21980",
+      "description": "FILTRO REGOL.1/4\" 0-10 B.F-FRP02 KB",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I21998",
+      "description": "TUBO CSST DN25 PIEGHEVOLE AISI 304",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "3.5"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I21999",
+      "description": "DADI OTT.NICHEL.DN25 (1\")+GUARNIZ",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I22049",
+      "description": "FLES.ESTENSIB 750-1500 MM 1/2\" F/F",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I22160",
+      "description": "MANOM.CAMERA MSG10/2/D -1/5 b. DN63",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I22161",
+      "description": "MANOM.INTERC. MSG10/2/D 0/6 b. DN63",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I22162",
+      "description": "MANOM.GENER.  MSG10/2/D 0/6 b. DN63",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I22214",
+      "description": "SCAMBIAT. A PIASTRE GBS220HX14 [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I22540",
+      "description": "MOT GR.56 4 POLI KW0,09 NOR CE",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "-1",
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I23101",
+      "description": "CUSCINETTO 61802 2RS SKF       [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "6"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I23582",
+      "description": "RACC. A COMPRESSIONE 1/2\"GM D.6 MM",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I23583",
+      "description": "RACC. A COMPRESSIONE 1/2\"GM D.4 MM",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I23682",
+      "description": "COLLETTORE INOX OTTONE NICHELATO",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I23900",
+      "description": "CABLAG.DIN SPLITTER 12 USCITE 24VDC",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I23912",
+      "description": "SERRATURA A CHIAVE O.M.R. [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I24512",
+      "description": "SCHEDA DI MEMORIA 8GB MICRO SDHC",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I25194",
+      "description": "POMPVUOT SPECK PUMPEN VZ-50-55.0026",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I25319",
+      "description": "FLESS. EPDM 1/2\"F-1/2\"F (UM) L=850",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I25350",
+      "description": "FLESS. EPDM 1/2\"F-1/2\"F (UM) L=600",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "2"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I25352",
+      "description": "FLESS. EPDM 1/2\"F-3/4\"F (UM) L=1700",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I25458",
+      "description": "ALIMENTATORE PHOENIX TRIO-PS-2G/3AC",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "-1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I25867",
+      "description": "TASTO SIMBOLO D.16 BLACK       [KB]",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I25895",
+      "description": "ALIMENTATORE PHOENIX TRIO-PS-2G/1AC",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I25968",
+      "description": "ALIMENTATORE PHOENIX TRIO-PS-2G/1AC",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I26734",
+      "description": "PRESS. ASHCROFT TAR 0,1 DISC AP-N4",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I26735",
+      "description": "PRESS. ASHCROFT TAR 0,6 SAL AP-N4",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I26863",
+      "description": "PRESS. ASHCROFT TAR 3,3 SAL AP-N4",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    },
+    {
+      "code": "I26865",
+      "description": "PRESS. ASHCROFT TAR 2,5 DISC AP-N4",
+      "observed_orders": 1,
+      "total_orders": 3,
+      "observed_quantities": [
+        "1"
+      ],
+      "classification": "OBSERVED IN SOME REFERENCE ORDERS",
+      "status": "CANDIDATE - installation condition and quantity basis unconfirmed"
+    }
+  ],
+  "next_step": "Select a reference order and check base scope, options, quantities and hierarchy."
+}

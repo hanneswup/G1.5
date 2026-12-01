@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/22000267_22-000112_22000932.pdf",
+  "sha256": "ce28c699ca638545a7b89bd2b4a700808daad2553525b24bf93e7ca2029395b3",
+  "pages": 3,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "# 22000267_22-000112_22000932\n\nQuelle: 22000267_22-000112_22000932.pdf\n\n> Automatische Texterkennung; Lesereihenfolge und Tabellen können vom PDF abweichen.\n\n## Seite 1\n\nORDERCHECKLIST\nREV.01\nSteam sterilizers VS line\n22/12/2016\nB.G.SAS di Bemardino Gomlero & C.\nCustomer detail - Cliente\nVias.Francesco,10.B\n35010PIONCADIVIGONZA(PD)\nTel.0496465079\nCustomer name\nPurchaseOrderNr.\nPiva03868770284\nDate\n01.0l.22\nCliente\nNr.Ordine\nData\nProject Reference\nRequireShipmentDate\nBC\nRiferimento progetto\nData di consegna\nSterilizer Model -Modello sterilizzatore\nModel\nNumberofdoors\nμ2\nvs_6\nor\nModello\nNumero di porte\nPowerSupply-Tipologiadialimentazione\nSteamfeeding system\nSistemadialimentazione\nEN\nifcustomconfiguration,pleasespecify\nspecificarelasoluzionepersonalizzata\nElectricalconnection\n400V50Hz3~+PE\n400V60Hz3~+PE\nCollegamento elettrico\nifotherconfiguration,pleasespecify\nspecificare la soluzionepersonalizzata\nService Area\nLeft/Sx\nRight/Dx\nVano tecnico\nor\nOperator panel languagesetting\nFRANCESE\nUsermanual language\nFRANCESE+ITAUAND\nLinguapannellodi controllo\nLingua manuale operatore\nDAL CUENTG.ACAVA\nNB.\nPIDVANA.\nPANE VN ALIACEIAMENTO\nUtility Connections -Allacciamenti\nFromthetop\nFromthebottom\nDall'alto\nDalbasso\nElectrical connection\nAllacciamentoelettrico\nor\nSoftenedTapwaterforthevacuumpump\n*conn.\nWaterconnections\n3/4\nAllacciamentiidrici\nAcquaaddolcitaperlapompadelvuoto\n*のConn.\nor\n*conn.\nROorDIwaterforthesteamgenerator\n3/4\nPeril generatoredivapore\n* Conn.\nor\nSteamconnection(forallmodelsexceptforEversions)\n*conn.\nAllacciamentovapore(pertuttiimodelliadesclusionedelleversioniE)\n* Conn.\nor\nCompressedairconnection\nAllacciamentoariacompressa\nor\n*conn.0\nDrain connection\nAllacciamentoscarico\n*o Conn.\n\n",
+  "format_method": "markdown_fallback",
+  "error": "",
+  "ocl_format": "old"
+}

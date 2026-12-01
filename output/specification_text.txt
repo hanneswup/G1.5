@@ -1,0 +1,199 @@
+OBJECTIVE
+Create an Excel configurator for the bills of materials (BOMs) of VS G1.5 machines, replicating the UX, operating logic, and structure of the VS G2 Excel configurator as closely as possible.
+
+The configurator must combine two requirements:
+1. automatically generate the configured bill of materials starting from the AS400 master BOM and the customer selections in the Order Check List;
+2. correctly reconstruct the final multilevel BOM as well, strictly following the hierarchy of the Master Multilevel BOM, without manual work.   
+
+The result must be a maintainable workbook, with structured worksheets, table-based rules, a log of the rules applied, and BOM outputs that can be updated with one click.
+
+CONTEXT AND DATA SOURCES
+The following inputs are available (already included in the file as worksheets):
+- Variant Configurator G2: reference for layout, style, UX, drop-down lists, and outputs.
+- Example Order Check List G2: reference for the OCL structure and interface (attached as a PDF; the last number in the file name is the Production Order number).
+- Historical Components OdP of G1.5: for each Production Order, it contains the components actually installed.
+- Master multi-level BOM extraction Liv8 G1.5: the master bills of materials for each G1.5 model.
+- Cusano BOM grp_variant: all groups and variants used by AS400 to create the machine configuration.
+- BOM G1.5 Machine (OdP 26000742): example of a multilevel BOM for a G1.5 machine from Production Order 26000742.
+- Esempio Order Check List G1.5 (attached as PDFs; the last number in the file name is the Production Order number).
+ 
+The AS400 master BOMs are the OFFICIAL BASELINE.
+
+The parent/child hierarchy must derive exclusively from the G1.5 AS400 Multilevel BOM.
+
+Group and Variant/Variables must be used to filter/select the correct branch of the baseline BOM.
+
+The historical data must be used to:
+- derive initial rules,
+- validate branches,
+- choose between alternative branches,
+- create the rules that drive the configurator.
+
+Do not hard-code components in macros or formulas: everything must be managed through data tables and a rules worksheet.
+
+FUNCTIONAL OBJECTIVE OF THE CONFIGURATOR
+The configurator must:
+1. start from the AS400 master BOM (Model + Group + Variant/Variables + multilevel structure),
+2. read the customer selections from the OCL,
+3. apply configuration rules for adding, removing, replacing, or changing quantities,
+4. produce:
+  - final first-level BOM
+  - final multilevel BOM
+  - configuration warnings / incompatibilities
+
+MULTILEVEL BOM CONSTRUCTION PRINCIPLES
+The final multilevel BOM must be built according to these mandatory rules:
+1. The final hierarchy must follow the Master Multilevel BOM exactly.
+2. Never invent new parent/child relationships.
+3. Strictly preserve the order of the master BOM.
+4. Always preserve the multilevel structure: each parent must appear above its children.
+5. A parent code must not be duplicated unnecessarily within the same branch.
+6. If the same code appears in multiple locations in the master BOM, treat each occurrence as distinct according to its parent and position in the master BOM.
+7. Code columns must be treated as TEXT, preserving any leading zeros.
+
+Basic inclusion rule:
+1. A code present in the historical data or activated by a rule must be included only if it also exists in the master BOM.
+2. A code present in the master BOM but not in the historical data must not be included automatically, except in the cases permitted below.
+3. Master BOMs have been modified over the years; consider the branches/components from the most recent Production Orders to be more reliable.
+4. Codes beginning with “H” have the revision index indicated by a letter at the end of the code.
+
+Phantom rules:
+1. If a node in the master BOM is a phantom (e.g., Parent Type = 0, or another linking node), it must not be excluded solely because it does not appear in the historical data.
+2. A phantom must be included when it is needed to correctly connect one or more valid materials within the hierarchy.
+3. Phantoms must be retained as hierarchical linking nodes.
+4. If a valid material is located beneath one or more phantoms, also include every phantom along the path needed to reach that material.
+
+Intermediate parent rules:
+1. A non-phantom parent that does not appear in the historical data must not be included automatically.
+
+Valid branch rules:
+
+1. Include only branches that are consistent with the master BOM.
+2. Exclude inconsistent or orphan branches and branches without a valid hierarchy.
+3. A child may appear only if its chain of parents in the master BOM can be reconstructed correctly.
+4. Never leave a child without its parent above it in the final BOM.
+5. If a branch is selected as valid, also check subsequent levels to prevent breaks caused by missing intermediate parents.
+
+Missing child rules:
+
+1. If a branch has been deemed valid and one of its parents is present in the output, check all direct children specified by the master BOM.
+2. If these children include valid codes missing from the output, reinsert them.
+3. If an intermediate parent is missing, add it as well.
+4. Apply this check to all branches.
+
+Alternative branch / group / variant rules:
+1. If two or more alternative branches, or combinations associated with Group / Variant / Variables, exist under the same parent, do not retain them all.
+2. Select only the branch most consistent with:
+  - selected Model
+  - selected Group
+  - selected Variant/Variables
+  - OCL fields
+  - available historical data
+3. Exclude the less consistent alternative branch.
+4. Once an alternative branch has been selected, no components from the excluded branch must appear.
+5. If the master BOM contains Group and Variant/Variables, use them as the initial structural filter before applying the rules.
+
+  
+
+Negative quantity rules:
+1. Negative quantities in the master BOM must not globally remove the code from all its occurrences.
+2. The exclusion must be applied at the absolute code level.
+3. If the same code appears under another parent with a positive or otherwise valid quantity, that other occurrence must be removed.
+4. Do not deduplicate blindly by code alone: always consider the parent, branch, group, and variant.
+5. Codes with negative quantities are usually optional codes (those beginning with “F”). If a negative quantity exists within these codes, remove it from the code occurrence carrying the negative quantity.
+
+Deduplication rules:
+1. Do not duplicate parent items unnecessarily.
+2. The same code may appear more than once only if it actually exists in the master BOM under different parents or as distinct occurrences.
+3. If two occurrences belong to two alternative branches, retain only one based on the selected branch.
+4. If duplication results from an error in constructing the final BOM rather than from the master BOM, correct it.
+
+Mandatory consistency checks:
+1. No child row may reference a Parent Code that is absent above it in the output.
+2. Every included code must be consistent with the selected branch.
+3. Check all branches, not only individual cases.
+4. If a branch ends too early compared with the master BOM, check whether any of the following are missing:
+  - valid children
+  - intermediate parents
+  - linking phantoms
+
+  
+
+WORKBOOK EXPECTATIONS
+Create or complete the following worksheets if they are missing:
+1) README 
+- user guide
+- version
+- operating workflow
+- meaning of the buttons
+- meaning of the log and rule confidence levels
+
+2) INPUT_CONFIG 
+User interface similar to VS G2, with:
+- Drop-down lists: fields from the attached Order Check Lists in PDF format plus the model (similar to the G2 configurator)
+
+3) BOM_RESULT 
+Configuration output with separate sections:
+Minimum required output for the flattened view:
+- Level
+- Numeric BOM level
+- Parent Code
+- Code
+- Description
+- Quantity
+- Present in historical data
+
+4) RULES_ENGINE 
+Configuration rules table with columns (determine the rules required to build the BOM from the configuration selected in INPUT_CONFIG).
+
+5) VALIDATIONS 
+Configuration constraints and incompatibilities.
+
+
+INITIAL DEDUCTION OF RULES FROM HISTORICAL DATA
+Analyze the Component History and the Order Check Lists in PDF format against the G1.5 AS400 Flattened BOMs to propose an initial draft of the RULES_ENGINE.
+
+Identify recurring differences correlated with the OCL fields, Group, Variant, and Variables:
+
+SUCCESS CRITERIA / EXPECTED FINAL BEHAVIOR
+The final result must meet all the following requirements:
+1. BOM consistent with the master BOM.
+2. Valid branches only.
+3. No duplicated alternative branches.
+4. Phantoms included when required.
+5. Intermediate parents reinserted when required.
+6. Negative quantities handled for each individual parent→child occurrence.
+7. No orphan children.
+8. Codes treated as text, with leading zeros preserved.
+9. Validation extended to all branches, not only manual examples.
+10. Group / Variant / Variables used as actual configuration drivers.
+11. OCL used as the conditions engine for the rules.
+12. Readable, maintainable output ready for operational use.
+13. Editable RULES_ENGINE.
+
+  
+
+DO NOT
+- Do not invent parent/child relationships.
+- Do not hard-code components in macros or formulas.
+- Do not overwrite source data.
+- Do not create fragile solutions based on fixed cell references.
+- Do not deduplicate blindly by code alone.
+- Do not globally remove a code solely because a negative row exists for one specific occurrence.
+- Do not retain incompatible alternative branches at the same time.
+
+EXPECTED RESPONSE FORMAT
+Provide the result in the following order:
+1. Proposed workbook structure
+2. Worksheet / table / column mapping
+3. Logic for constructing the base BOM and flattened BOM
+4. Logic for the initial deduction of rules
+5. README instructions for the end user
+6. Assumptions made
+7. Items to be verified manually / low-confidence rules
+
+If some details cannot be inferred with complete certainty, do not stop:
+- implement a robust structure,
+- state the assumptions explicitly,
+- flag the items that require validation,
+- avoid blocking the solution because it is not perfect.

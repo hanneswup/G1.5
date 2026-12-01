@@ -1,0 +1,304 @@
+{
+  "status": "REVIEW",
+  "commercial_codes": [],
+  "ocl": [
+    {
+      "field": "eco2",
+      "value": "",
+      "status": "UNRESOLVED",
+      "commercial_codes": ""
+    },
+    {
+      "field": "generator_purge",
+      "value": "",
+      "status": "UNRESOLVED",
+      "commercial_codes": ""
+    },
+    {
+      "field": "iq_oq_fat",
+      "value": "",
+      "status": "UNRESOLVED",
+      "commercial_codes": ""
+    },
+    {
+      "field": "packaging",
+      "value": "",
+      "status": "UNRESOLVED",
+      "commercial_codes": ""
+    },
+    {
+      "field": "prion_cycle",
+      "value": "",
+      "status": "UNRESOLVED",
+      "commercial_codes": ""
+    },
+    {
+      "field": "steam_feeding",
+      "value": "",
+      "status": "UNRESOLVED",
+      "commercial_codes": ""
+    },
+    {
+      "field": "technical_area",
+      "value": "",
+      "status": "UNRESOLVED",
+      "commercial_codes": ""
+    },
+    {
+      "field": "transport_method",
+      "value": "",
+      "status": "UNRESOLVED",
+      "commercial_codes": ""
+    },
+    {
+      "field": "unit_model",
+      "value": "",
+      "status": "UNRESOLVED",
+      "commercial_codes": ""
+    },
+    {
+      "field": "validation",
+      "value": "",
+      "status": "UNRESOLVED",
+      "commercial_codes": ""
+    }
+  ],
+  "rule_log": [
+    {
+      "rule_id": "C-4a6b61f436ac",
+      "machine_code": "VS06NED",
+      "commercial_code": "",
+      "status": "NOT_APPROVED",
+      "required_codes": "H0200300A",
+      "evidence": "Historical proposal only; support orders: 21004641;23002443"
+    },
+    {
+      "rule_id": "C-d4b424a52abb",
+      "machine_code": "VS06NED",
+      "commercial_code": "",
+      "status": "NOT_APPROVED",
+      "required_codes": "I19479",
+      "evidence": "Historical proposal only; support orders: 21004641;23002443"
+    },
+    {
+      "rule_id": "C-b17526a241d1",
+      "machine_code": "VS08PES",
+      "commercial_code": "",
+      "status": "MODEL_MISMATCH",
+      "required_codes": "H2024500E",
+      "evidence": "Historical proposal only; support orders: 22002410;23000379;23004123"
+    },
+    {
+      "rule_id": "C-de7d27652216",
+      "machine_code": "VS08PES",
+      "commercial_code": "",
+      "status": "MODEL_MISMATCH",
+      "required_codes": "H2057700A",
+      "evidence": "Historical proposal only; support orders: 22002410;23000379;23004123"
+    },
+    {
+      "rule_id": "C-41253ab96b95",
+      "machine_code": "VS08PES",
+      "commercial_code": "",
+      "status": "MODEL_MISMATCH",
+      "required_codes": "H2076500B",
+      "evidence": "Historical proposal only; support orders: 22002410;23000379;23004123"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "F96033312"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H0032300B"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H0091600D"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H0133300A"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H0300717A"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H1027300A"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H2007000F"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H2014700A"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H2027100E"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H2049800B"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H2075300A"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H2076800D"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H3008600A"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H4037200G"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H5047900A"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H9004000D"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "H9025143A"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "I00190"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "I01951"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "I04062"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "I09121"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "I13458"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "I15350"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "I23900"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "I90010"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_MASTER_MATCH",
+      "detail": "I90011"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "REQUIRED_OCL_FIELD_UNRESOLVED",
+      "detail": "eco2"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "REQUIRED_OCL_FIELD_UNRESOLVED",
+      "detail": "generator_purge"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "REQUIRED_OCL_FIELD_UNRESOLVED",
+      "detail": "iq_oq_fat"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "REQUIRED_OCL_FIELD_UNRESOLVED",
+      "detail": "packaging"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "REQUIRED_OCL_FIELD_UNRESOLVED",
+      "detail": "prion_cycle"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "REQUIRED_OCL_FIELD_UNRESOLVED",
+      "detail": "steam_feeding"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "REQUIRED_OCL_FIELD_UNRESOLVED",
+      "detail": "technical_area"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "REQUIRED_OCL_FIELD_UNRESOLVED",
+      "detail": "transport_method"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "REQUIRED_OCL_FIELD_UNRESOLVED",
+      "detail": "unit_model"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "REQUIRED_OCL_FIELD_UNRESOLVED",
+      "detail": "validation"
+    },
+    {
+      "severity": "REVIEW",
+      "type": "NO_APPROVED_MODEL_RULES",
+      "detail": "VS06NED"
+    }
+  ],
+  "coverage": {
+    "selected_codes": 315,
+    "master_matches": 289,
+    "unmatched_codes": 26,
+    "approved_model_rules": 0,
+    "matched_rules": 0,
+    "quantities": "DISREGARDED",
+    "input_kind": "ORDER_BOM"
+  }
+}

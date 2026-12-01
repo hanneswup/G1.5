@@ -1,0 +1,13 @@
+{
+  "example_order": "24002734",
+  "exact_model": "VS06NED",
+  "orders": 50,
+  "candidates": 5,
+  "candidate_leave_one_out": {
+    "UNRESOLVED": 187,
+    "MATCH": 2
+  },
+  "commercial_mapping_supplied": false,
+  "official_approval_inferred": false,
+  "excel_formula_execution_verified": false
+}

@@ -1,0 +1,11 @@
+{
+  "file": "source.pdf",
+  "sha256": "58d7def0e1f05a5cdc5d539c899071b6e63352307235aef6fd7fd04cc3594e41",
+  "pages": 10,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "",
+  "format_method": "pdfplumber",
+  "error": "",
+  "ocl_format": "unknown"
+}

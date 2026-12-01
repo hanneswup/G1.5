@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/23001171_23-000350_23002926.pdf",
+  "sha256": "942d1232b496c6331d5d69808ff5093e0dad499910a6a9d41d6d9eb33fe22f03",
+  "pages": 4,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "Nicolai Trettin\nJoachim-Friedrich-Str. 16, 10711 Berlin\nFirst OP, Dr. Penner\nBerlin\n1\n8014535\n24/07/2023\nTruck \n(Standard)\nGermany\n1\nGermany\nWooden \ncage \n(Standard)\nVS 2/1 - Single Door Version\nGERMAN\nGERMAN",
+  "format_method": "pypdf",
+  "error": "",
+  "ocl_format": "unknown"
+}

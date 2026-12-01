@@ -1,0 +1,11 @@
+{
+  "file": "00_INPUT Documents/OCL/OCL G1 G2 21_22_23_24_25_26 PO_PROD. SHEET_ODP/21000490_21-000182_21001376.pdf",
+  "sha256": "d3ad2fe3e636458229455603f69b154de286ca8fed4ce8be2c6875f1ce4bcf29",
+  "pages": 3,
+  "fields": {},
+  "widgets": [],
+  "first_page_text": "# 21000490_21-000182_21001376\n\nQuelle: 21000490_21-000182_21001376.pdf\n\n> Automatische Texterkennung; Lesereihenfolge und Tabellen können vom PDF abweichen.\n\n## Seite 1\n\nteelco\nORDERCHECKLIST\nREV.01\nSteam sterilizers Vs line\n22/12/2016\nCustomer detail - Cliente\nCustomer name\nPurchase Order Nr.\nDate\nCliente\nNr.Ordine\nData\nM4ok × 15 -20/s/2s\nProject Reference\n1MZG2C LIN'c, Require Shipment Date\nRiferimento progetto\nData di consegna\nSterilizer Model - Modello sterilizzatore\nModel\nNumberofdoors\nvs\nModello\nor\nNumero di porte\nPower Supply-Tipologiadi alimentazione\nSteam feeding system\nSistema di alimentazione\nEN\nifcustomconfiguration,pleasespecify\nspecificare la soluzione personalizzata\nElectrical connection\n400V50Hz3~+PE\n400V60Hz3~+PE\nCollegamentoelettrico\nifotherconfiguration,pleasespecify\nspecificarela soluzionepersonalizzata\nService Area\nLeft/Sx\nRight/Dx\nVanotecnico\nor\nUsermanual language\nG eet/GU GLISH\nOperator panel language setting\nLingua pannellodi controllo\nLinguamanualeoperatore\nUtility Connections - Allacciamenti\nFrom the top\nFromthebottom\nDal'alto\nDalbasso\nElectricalconnection\nAllacciamentoelettrico\nor\nSoftenedTapwaterforthevacuumpump\nWaterconnections\n*conn.0\nAllacciamentiidrici\nAcquaaddolcitaperlapompadelvuoto\n* Conn.\nor\nROorDIwaterforthesteamgenerator\n*conn.\nPeril generatoredi vapore\n* Conn.\nor\nSteamconnection (forallmodelsexceptforEversions)\n*conn.0\nAllacciamento vapore (pertuttiimodelli adesclusionedelleversioni E)\n* Conn.\nor\nCompressedairconnection\nAllacciamentoariacompressa\nor\nDrain connection\n*conn.0\nAllacciamentoscarico\n* Conn.\n\n",
+  "format_method": "markdown_fallback",
+  "error": "",
+  "ocl_format": "old"
+}

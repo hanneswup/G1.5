@@ -1,0 +1,6 @@
+﻿rule_id,machine_code,commercial_code,status,required_codes,evidence
+C-4a6b61f436ac,VS06NED,,NOT_APPROVED,H0200300A,Historical proposal only; support orders: 21004641;23002443
+C-d4b424a52abb,VS06NED,,NOT_APPROVED,I19479,Historical proposal only; support orders: 21004641;23002443
+C-b17526a241d1,VS08PES,,MODEL_MISMATCH,H2024500E,Historical proposal only; support orders: 22002410;23000379;23004123
+C-de7d27652216,VS08PES,,MODEL_MISMATCH,H2057700A,Historical proposal only; support orders: 22002410;23000379;23004123
+C-41253ab96b95,VS08PES,,MODEL_MISMATCH,H2076500B,Historical proposal only; support orders: 22002410;23000379;23004123

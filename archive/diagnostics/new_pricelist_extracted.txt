@@ -1,0 +1,4136 @@
+PAGE 1
+VS Series 
+Steam sterilizers for hospitals, CSSDs, 
+medical and outsourcing centers
+Price List rev nr. 25 - Validity 16/02/2026 - 31/12/2026 DC-LT-02-VSX VS steam sterilizers EN Rev.25
+
+PAGE 2
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 4 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+1 / 6 
+ 
+VS 4 Steam sterilizing autoclave 4 STU chamber 
+ 
+ Item Price 
+Single door versions   
+VS 4/1 clean steam functioning (V) HVDA0000 € 52.300,00       
+Double door versions 
+VS 4/2 clean steam functioning (V) HVDA0001 € 59.100,00 
+ 
+Standard: 
+• electrical connection 400V 3∿ 50Hz 
+(for alternative electrical connections prices on request) 
+• fully assembled (total width 1250mm) 
+• ECO 1 water saving configuration 
+• 7” touch screen HMI (on loading side only) 
+• printer on loading side 
+• blow off lines of the safety valves collected (to specify if below or above) 
+• chamber gaskets inflated by steam 
+• loading side paneling (loading and back side paneling on double door models) 
+• water pressure switches for incoming water lines 
+Not including: loading rack 
+  
+BUILT TO ORDER OPTIONS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+HEATING CONFIGURATION 
+ HVDA0101 Steam supply mode E (E=Electrical heated steam generator without water level indicator) 4.506,00 € 
+ HVDA0102 Steam supply mode I (I= Indirect steam heated steam generator without water level 
+indicator) 
+4.506,00 € 
+ HVDA0103 Steam supply mode E/V (E=Electrical heated steam generator without water level 
+indicator; V=Clean steam from main) 
+6.390,00 € 
+ HVDA0104 Steam supply mode E/I (E/I= Switchover steam / electrically heated steam generator 
+without water level indicator) 
+7.830,00 € 
+ HVDA0105 Visual water level check for steam generator by glass gauge 752,00 € 
+STRUCTURAL MACHINE CONFIGURATION 
+ HVDA1000 ECO 2 Water saving system  
+connection to closed loop chilled water system required 
+3.927,00 € 
+ HVDA1001 Chamber jacket made of AISI 316L 414,00 € 
+ HVDA1002 Chamber and doors polish finishing  2.034,00 € 
+ HVDA1003 Chamber, jacket and doors in AISI 316Ti  5.560,00 € 
+ HVDA1004 Chamber with 2 extractable shelves 
+not compatible with Transfer trolleys and  Conveyors 
+2.829,00 € 
+ HVDA1005 Set up for controlling a conveyor  loading or unloading 
+needs to be ordered every time the sterilizer is equipped or is foreseen to be equipped with a 
+conveyor(s). Specify in order check list if on loading or unloading side or both. Not compatible with 
+Extractable shelves  
+627,00 € 
+
+
+PAGE 3
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 4 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+2 / 6 
+ HVDA1006 Air differential seal  
+on unloading side only. When the air differential seal is needed on loading side, the chamber of the 
+sterilizer must be turned around 180 degrees. Then the unloading side becomes the maintenance 
+side and an additional touch screen must be ordered on the new unloading side 
+5.200,00 € 
+MACHINE CONNECTIONS 
+ HVDA1007 Pressure reducer for indirect steam for "I" and "E/I" functioning 
+to meet fluid specification parameters of the autoclave 
+1.065,00 € 
+ HVDA1008 Pressure reducer for clean steam for "V" and "E/V" functioning 
+to meet fluid specification parameters of the autoclave 
+1.966,00 € 
+PROCESS QUALITY 
+ HVDA1010 4D IR SENSOR  complete system for monitoring steam saturation & penetration of every 
+sterilization cycle 
+The automatic performance of the heating, leak test and B&D test requires the Autostart function 
+option. It does not need any other predisposition 
+On request 
+ HVDA1011 Set up for 4D IR SENSOR predisposition for future installation 502,00 € 
+ HVDA1013 Pipework for testing clean steam quality 
+In compliance with EN 285 
+908,00 € 
+ HVDA1014 Degassing system for process water 
+on top of the autoclave, exceeding standard height 
+1.879,00 € 
+ HVDA1015 Automatic air detector system 
+according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. The system allows also manual 
+operation 
+3.800,00 € 
+CONTROL OPTIONS 
+ HVDA1016 7" touch screen HMI on unloading side as slave screen, with extended functionality 
+Open/close door, cycles selection, run cycles, alarms management 
+904,00 € 
+ HVDA1017 Autostart function option for automatic timer function for heating up steam generator and 
+chamber 
+When the autoclave is warmed up, the function can automatically run a Bowie&Dick test cycle 
+(according to machine option configuration i.e. 4DIR Sensor) 
+1.084,00 € 
+ HVDA1018 Acoustic signal for "End cycle"/alarms 495,00 € 
+ HVDA1019 UPS - Uninterruptible power supply  796,00 € 
+ HVDA1020 Potential free contacts for alarms connected to machine status: in cycle, cycle completed, 
+in alarm 
+814,00 € 
+ HVDA1021 Barcode handscanner for operator and loading rack identification 
+Identification can be connected to a specific program 
+1.335,00 € 
+ HVDA1022 Technical area's gauges set and door closing warning buzzer 
+for C14 compliance - according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. 
+785,00 € 
+FURTHER OPTIONS 
+ HVDA1025 Right and left side paneling 785,00 € 
+ HVDA1026 Back paneling 
+for single door version only 
+461,00 € 
+ HVDA1027 Floor anchoring brackets 526,00 € 
+ HVDA1028 Disassembling for transport on site total width reduced to 1000mm 
+Components attached for safe external transport. Total width reduced to 1000 mm by separating the 
+doors and part of the frame/piping (estimated onsite further disassembling an hour and reassembling 
+time approx. ½ day, to be calculated by local service/installation team) 
+876,00 € 
+ HVDA1029 Disassembling for transport on site total width reduced to 915mm 
+Components attached for safe external transport. Total width reduced to 915 mm by separating the 
+doors, part of the frame/piping and door mechanism (estimated onsite further disassembling an hour 
+and reassembling time approx. 1 day, to be calculated by local service/installation team) 
+3.132,00 € 
+ HVDA1030 Tray for water dripping containment  made in stainless steel 896,00 € 
+ HVDA1190 Sound insulation paneling 88,00 € 
+
+PAGE 4
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 4 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+3 / 6 
+OTHER COMPONENTS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F95806800  Thermocouple fitting 
+ 
+379,00 € 
+CONSUMABLES 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F95814800  Consumables start-up kit SteelcoSure indicators: N° 40 SteelcoSure 
+Bowie&Dick tests + N° 2 door gaskets + N° 1 air break filter 
+ 
+615,00 € 
+ 
+TRANSFER TROLLEYS  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912813 
+ 
+ 
+T505 Transport trolley 4 STU 
+fixed height 
+ 
+1.941,00 € 
+ 99914934 
+ 
+ 
+T753 Transport trolley 4 STU 
+height adjustable 
+ 
+4.567,00 € 
+ 99914939 
+ 
+ 
+T758 Transport trolley 4 STU 
+height adjustable, automatic load-unload 
+It allows either the transfer of a loading rack directly into or out of the chamber 
+of a sterilizer or transfer it on or from a loading or unloading conveyor. 
+8.400,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to autoclave  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99914835 
+ 
+ 
+T680 Automatic loading system 4 STU 
+Type AL-LR 
+Only in combination with automatic unloader 
+10.030,00 € 
+ 99914861 
+ 
+ 
+T706 Automatic unloading system 4 STU 
+Type AU-LR 
+ 
+10.970,00 € 
+
+
+PAGE 5
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 4 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+4 / 6 
+ 99914853 
+ 
+ 
+T698 Bidirectional system 4 STU 
+Type ALU-LR. Automatic loading 
+Can be used on either loading or unloading side. When used on the loading 
+side it allows the return back of the load of an aborted sterilization cycle. The 
+sterilizer can only be equipped with one bidirectional conveyor of this type at a 
+time, a double bidirectional system can be arranged with Type ALU-LR-CS 
+conveyor un the loading side. When used on the unloading side, the sterilizer 
+must be equipped with the optional touch screen HMI on the unloading side. 
+When combined with a single door sterilizer, it allows the automatic loading 
+and unloading of the sterilizer 
+11.810,00 € 
+ 99914845 
+ 
+T690 Bidirectional system 4 STU 
+Type ALU-LR-CS. Automatic loading 
+Can be used on either loading or unloading side. When used on loading side, 
+it allows the return back of the load of an aborted sterilization cycle. This 
+model is specifically designed to be used in combination with an automatic 
+unloading system (Type AU-...) or bidirectional system (Type ALU-...) on 
+loading side. When used on the unloading side, the sterilizer must be 
+equipped with the optional touch screen HMI on the unloading side. Only 
+available for double door version. 
+10.810,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to pass through window  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0000 
+ 
+ 
+PT 1P G1 VS Window 
+automatic opening 
+ 
+6.750,00 € 
+ 99912977 
+ 
+ 
+T549 Automatic unloading system 4 STU 
+Type: AU-PTW. For pass-through window 
+ 
+10.770,00 € 
+ 99912991 
+ 
+ 
+T563 Manual table for window 4 STU 
+ 
+5.260,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to pass through hatch  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0001 
+ 
+ 
+PT 2P G1 VS 4 Double door hatch 
+automatic opening for loading rack return 4 STU 
+ 
+9.160,00 € 
+
+
+PAGE 6
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 4 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+5 / 6 
+ 99913098 
+ 
+ 
+T593 Automatic loading system 4 STU 
+Type: AL-PTH. For pass-through hatch 
+ 
+10.770,00 € 
+ 99913103 
+ 
+ 
+T598 Automatic unloading system 4 STU 
+Type: AU-PTH. For pass-through hatch 
+ 
+10.770,00 € 
+ 
+LOADING RACKS  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F96030720 
+ 
+ 
+Wire shelf for loading rack 
+Add 1 shelf only 
+319,00 € 
+ 99F96030521 
+ 
+ 
+Loading rack - wire shelf 4 STU 
+with 2 shelves 
+Height adjustable and removable upper level 
+1.393,00 € 
+ 
+TRANSFER TROLLEYS - for EASY LOAD SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912817 
+ 
+ 
+T509 Easy Load transfer trolley 4 STU 
+fix height, feeder to sterilizer 
+ 
+5.880,00 € 
+ 99912821 
+ 
+ 
+T513 Easy Load transfer trolley 4 STU 
+fix height, rollers to conveyor 
+ 
+4.690,00 € 
+ 99914942 
+ 
+ 
+T761 Easy Load transfer trolley 4 STU 
+adjustable height, feeder to sterilizer 
+ 
+9.530,00 € 
+
+
+PAGE 7
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 4 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+6 / 6 
+ 99914946 
+ 
+ 
+T765 Easy Load transfer trolley 4 STU 
+adjustable height, rollers to conveyor 
+ 
+8.020,00 € 
+ 
+AUTOMAZIONI- per EASY LOAD SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912842 
+ 
+ 
+T527 Easy Load loading conveyor 4 STU 
+automatic conveyor, feeder to sterilizer. Type: AL-EL 
+Only in combination with automatic unloader. 
+14.410,00 € 
+ 99912845 
+ 
+ 
+T530 Easy Load unloading conveyor 4 STU 
+automatic conveyor, feeder to sterilizer. Type AU-EL 
+ 
+15.480,00 € 
+ 
+
+
+PAGE 8
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 6 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+1 / 6 
+ 
+VS 6 Steam sterilizing autoclave 6 STU chamber 
+ 
+ Item Price 
+Single door versions   
+VS 6/1 clean steam functioning (V) HVDA0002 € 57.600,00       
+Double door versions 
+VS 6/2 clean steam functioning (V) HVDA0003 € 64.300,00 
+ 
+Standard: 
+• electrical connection 400V 3∿ 50Hz 
+                 (for alternative electrical connections prices on request) 
+• fully assembled (total width 1100mm) 
+• ECO 1 water saving configuration 
+• 7” touch screen HMI (on loading side only) 
+• printer on loading side 
+• blow off lines of the safety valves collected (to specify if below or above) 
+• chamber gaskets inflated by steam 
+• loading side paneling (loading and back side paneling on double door 
+models) 
+• water pressure switches for incoming water lines 
+Not including: loading rack 
+  
+BUILT TO ORDER OPTIONS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+HEATING CONFIGURATION 
+ HVDA0106 Steam supply mode E (E=Electrical heated steam generator without water level indicator) 5.640,00 € 
+ HVDA0107 Steam supply mode I (I= Indirect steam heated steam generator without water level 
+indicator) 
+5.640,00 € 
+ HVDA0108 Steam supply mode E/V (E=Electrical heated steam generator without water level 
+indicator; V=Clean steam from main) 
+6.910,00 € 
+ HVDA0109 Steam supply mode E/I (E/I= Switchover steam / electrically heated steam generator 
+without water level indicator) 
+8.370,00 € 
+ HVDA0110 Visual water level check for steam generator by glass gauge 752,00 € 
+STRUCTURAL MACHINE CONFIGURATION 
+ HVDA1040 ECO 2 Water saving system  
+connection to closed loop chilled water system required 
+3.927,00 € 
+ HVDA1041 Chamber jacket made of AISI 316L 627,00 € 
+ HVDA1042 Chamber and doors polish finishing  2.034,00 € 
+ HVDA1043 Chamber, jacket and doors in AISI 316Ti  6.100,00 € 
+ HVDA1044 Chamber with 2 extractable shelves 
+not compatible with Transfer trolleys and  Conveyors 
+3.531,00 € 
+ HVDA1045 Set up for controlling a conveyor  loading or unloading 
+needs to be ordered every time the sterilizer is equipped or is foreseen to be equipped with a 
+conveyor(s). Specify in order check list if on loading or unloading side or both. Not compatible with 
+Extractable shelves  
+627,00 € 
+
+
+PAGE 9
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 6 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+2 / 6 
+ HVDA1046 Air differential seal  
+on unloading side only. When the air differential seal is needed on loading side, the chamber of the 
+sterilizer must be turned around 180 degrees. Then the unloading side becomes the maintenance 
+side and an additional touch screen must be ordered on the new unloading side 
+5.200,00 € 
+MACHINE CONNECTIONS 
+ HVDA1047 Pressure reducer for indirect steam for "I" and "E/I" functioning 
+to meet fluid specification parameters of the autoclave 
+1.065,00 € 
+ HVDA1048 Pressure reducer for clean steam for "V" and "E/V" functioning 
+to meet fluid specification parameters of the autoclave 
+1.966,00 € 
+PROCESS QUALITY 
+ HVDA1050 4D IR SENSOR  complete system for monitoring steam saturation & penetration of every 
+sterilization cycle 
+The automatic performance of the heating, leak test and B&D test requires the Autostart function 
+option. It does not need any other predisposition 
+On request 
+ HVDA1051 Set up for 4D IR SENSOR predisposition for future installation 502,00 € 
+ HVDA1053 Pipework for testing clean steam quality 
+In compliance with EN 285 
+908,00 € 
+ HVDA1054 Degassing system for process water 
+on top of the autoclave, exceeding standard height 
+1.879,00 € 
+ HVDA1055 Automatic air detector system 
+according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. The system allows also manual 
+operation 
+3.800,00 € 
+CONTROL OPTIONS 
+ HVDA1056 7" touch screen HMI on unloading side as slave screen, with extended functionality 
+Open/close door, cycles selection, run cycles, alarms management 
+904,00 € 
+ HVDA1057 Autostart function option for automatic timer function for heating up steam generator and 
+chamber 
+When the autoclave is warmed up, the function can automatically run a Bowie&Dick test cycle 
+(according to machine option configuration i.e. 4DIR Sensor) 
+1.084,00 € 
+ HVDA1058 Acoustic signal for "End cycle"/alarms 495,00 € 
+ HVDA1059 UPS - Uninterruptible power supply  796,00 € 
+ HVDA1060 Potential free contacts for alarms connected to machine status: in cycle, cycle completed, 
+in alarm 
+814,00 € 
+ HVDA1061 Barcode handscanner for operator and loading rack identification 
+Identification can be connected to a specific program 
+1.335,00 € 
+ HVDA1062 Technical area's gauges set and door closing warning buzzer 
+for C14 compliance - according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. 
+785,00 € 
+FURTHER OPTIONS 
+ HVDA1065 Right and left side paneling 1.004,00 € 
+ HVDA1066 Back paneling 
+for single door version only 
+461,00 € 
+ HVDA1067 Floor anchoring brackets 526,00 € 
+ HVDA1068 Disassembling for transport on site total width reduced to 1000mm 
+Components attached for safe external transport. Total width reduced to 1000 mm by separating the 
+doors and part of the frame/piping (estimated onsite further disassembling an hour and reassembling 
+time approx. ½ day, to be calculated by local service/installation team) 
+1.379,00 € 
+ HVDA1069 Disassembling for transport on site total width reduced to 915mm 
+Components attached for safe external transport. Total width reduced to 915 mm by separating the 
+doors, part of the frame/piping and door mechanism (estimated onsite further disassembling an hour 
+and reassembling time approx. 1 day, to be calculated by local service/installation team) 
+3.132,00 € 
+ HVDA1070 Tray for water dripping containment  made in stainless steel 1.073,00 € 
+ HVDA1190 Sound insulation paneling 88,00 € 
+
+PAGE 10
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 6 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+3 / 6 
+OTHER COMPONENTS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F95806800  Thermocouple fitting 
+ 
+379,00 € 
+CONSUMABLES 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F95814800  Consumables start-up kit SteelcoSure indicators: N° 40 SteelcoSure 
+Bowie&Dick tests + N° 2 door gaskets + N° 1 air break filter 
+ 
+615,00 € 
+ATS - AUTOMATIC TRANSFER SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVDA5100  ATS for 3 autoclaves 
+On loading or unloading side  
+70.200,00 € 
+ HVDA5101  Extra for each more unit 
+ 
+4.333,00 € 
+TRANSFER TROLLEYS  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912814 
+ 
+ 
+T506 Transport trolley 6 STU 
+fixed height  
+ 
+1.941,00 € 
+ 99914935 
+ 
+ 
+T754 Transport trolley 6 STU 
+height adjustable 
+ 
+4.678,00 € 
+ 99914940 
+ 
+ 
+T759 Transport trolley 6 STU 
+height adjustable, automatic load-unload 
+It allows either the transfer of a loading rack directly into or out of the chamber 
+of a sterilizer or transfer it on or from a loading or unloading conveyor. 
+8.400,00 € 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+PAGE 11
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 6 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+4 / 6 
+AUTOMATIONS SYSTEMS - for connection to autoclave  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99914836 
+ 
+ 
+T681 Automatic loading system 6 STU 
+Type AL-LR 
+Only in combination with automatic unloader 
+10.030,00 € 
+ 99914862 
+ 
+ 
+T707 Automatic unloading system 6 STU 
+Type AU-LR 
+ 
+10.970,00 € 
+ 99914854 
+ 
+ 
+T699 Bidirectional system 6 STU 
+Type ALU-LR. Automatic loading 
+Can be used on either loading or unloading side. When used on the loading 
+side it allows the return back of the load of an aborted sterilization cycle. The 
+sterilizer can only be equipped with one bidirectional conveyor of this type at a 
+time, a double bidirectional system can be arranged with Type ALU-LR-CS 
+conveyor un the loading side. When used on the unloading side, the sterilizer 
+must be equipped with the optional touch screen HMI on the unloading side. 
+When combined with a single door sterilizer, it allows the automatic loading 
+and unloading of the sterilizer 
+11.810,00 € 
+ 99914846 
+ 
+ 
+T691 Bidirectional system 6 STU 
+Type ALU-LR-CS. Automatic loading 
+Can be used on the loading side only. This model is specifically designed to 
+be used in combination with an automatic unloading system (Type AU-...) or 
+bidirectional system (Type ALU-...). Only suitable for double door version. It 
+allows the return back of the load of an aborted sterilization cycle 
+10.850,00 € 
+AUTOMATIONS SYSTEMS - for connection to pass through window  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0000 
+ 
+ 
+PT 1P G1 VS Window 
+automatic opening 
+ 
+6.750,00 € 
+ 99912978 
+ 
+ 
+T550 Automatic unloading system 6 STU 
+Type: AU-PTW. For pass-through window 
+ 
+11.810,00 € 
+ 99912992 
+ 
+ 
+T564 Manual table for window 6 STU 
+ 
+5.390,00 € 
+
+
+PAGE 12
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 6 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+5 / 6 
+AUTOMATIONS SYSTEMS - for connection to pass through hatch  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0002 
+ 
+ 
+PT 2P G1 VS 6 Double door hatch 
+automatic opening for loading rack return 6 STU 
+ 
+9.520,00 € 
+ 99913099 
+ 
+ 
+T594 Automatic loading system 6 STU 
+Type: AL-PTH. For pass-through hatch 
+ 
+10.770,00 € 
+ 99913104 
+ 
+ 
+T599 Automatic unloading system 6 STU 
+Type: AU-PTH. For pass-through hatch 
+ 
+10.770,00 € 
+ 
+LOADING RACKS  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F96030730 
+ 
+ 
+Wire shelf for loading rack 
+Add 1 shelf only 
+489,00 € 
+ 99F96030531 
+ 
+ 
+Loading rack - wire shelf 6 STU 
+with 2 shelves 
+Height adjustable and removable upper level 
+1.671,00 € 
+ 99F96030831 
+ 
+ 
+Loading rack with rails for ISO baskets  
+height adjustable 
+ 
+2.284,00 € 
+ 
+ 
+ 
+ 
+ 
+
+
+PAGE 13
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 6 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+6 / 6 
+TRANSFER TROLLEYS - for EASY LOAD SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912818 
+ 
+ 
+T510 Easy Load transfer trolley 6 STU 
+fix height, feeder to sterilizer 
+ 
+6.140,00 € 
+ 99912822 
+ 
+ 
+T514 Easy Load transfer trolley 6 STU 
+fix height, rollers to conveyor 
+ 
+4.790,00 € 
+ 99914943 
+ 
+ 
+T762 Easy Load transfer trolley 6 STU 
+adjustable height, feeder to sterilizer 
+ 
+9.780,00 € 
+ 99914947 
+ 
+ 
+T766 Easy Load transfer trolley 6 STU 
+adjustable height, rollers to conveyor 
+ 
+8.270,00 € 
+ 
+AUTOMATIONS - for EASY LOAD SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912843 
+ 
+ 
+T528 Easy Load loading conveyor 6 STU 
+automatic conveyor, feeder to sterilizer. Type: AL-EL 
+Only in combination with automatic unloader. 
+14.780,00 € 
+ 99912846 
+ 
+ 
+T531 Easy Load unloading conveyor 6 STU 
+automatic conveyor, feeder to sterilizer. Type AU-EL 
+ 
+15.820,00 € 
+ 
+
+
+PAGE 14
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 8 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+1 / 7 
+ 
+VS 8 Steam sterilizing autoclave 8 STU chamber 
+ 
+ Item Price 
+Single door versions   
+VS 8/1 clean steam functioning (V) HVDA0004 € 63.500,00       
+Double door versions 
+VS 8/2 clean steam functioning (V) HVDA0005 € 70.400,00 
+ 
+Standard: 
+• electrical connection 400V 3∿ 50Hz 
+                 (for alternative electrical connections prices on request) 
+• fully assembled (total width 1100mm) 
+• ECO 1 water saving configuration 
+• 7” touch screen HMI (on loading side only) 
+• printer on loading side 
+• blow off lines of the safety valves collected (to specify if below or above) 
+• chamber gaskets inflated by steam 
+• loading side paneling (loading and back side paneling on double door models) 
+• water pressure switches for incoming water lines 
+Not including: loading rack 
+  
+BUILT TO ORDER OPTIONS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+HEATING CONFIGURATION 
+ HVDA0111 Steam supply mode E (E=Electrical heated steam generator without water level indicator) 5.640,00 € 
+ HVDA0112 Steam supply mode I (I= Indirect steam heated steam generator without water level 
+indicator) 
+5.640,00 € 
+ HVDA0113 Steam supply mode E/V (E=Electrical heated steam generator without water level 
+indicator; V=Clean steam from main) 
+6.910,00 € 
+ HVDA0114 Steam supply mode E/I (E/I= Switchover steam / electrically heated steam generator 
+without water level indicator) 
+8.370,00 € 
+ HVDA0115 Visual water level check for steam generator by glass gauge 752,00 € 
+STRUCTURAL MACHINE CONFIGURATION 
+ HVDA1080 ECO 2 Water saving system  
+connection to closed loop chilled water system required 
+4.436,00 € 
+ HVDA1081 Chamber jacket made of AISI 316L 826,00 € 
+ HVDA1082 Chamber and doors polish finishing  2.170,00 € 
+ HVDA1083 Chamber, jacket and doors in AISI 316Ti  6.640,00 € 
+ HVDA1084 Set up for controlling a conveyor  loading or unloading 
+needs to be ordered every time the sterilizer is equipped or is foreseen to be equipped with a 
+conveyor(s). Specify in order check list if on loading or unloading side or both. Not compatible with 
+Extractable shelves  
+627,00 € 
+ HVDA1085 Air differential seal  
+on unloading side only. When the air differential seal is needed on loading side, the chamber of the 
+sterilizer must be turned around 180 degrees. Then the unloading side becomes the maintenance 
+side and an additional touch screen must be ordered on the new unloading side 
+5.200,00 € 
+
+
+PAGE 15
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 8 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+2 / 7 
+MACHINE CONNECTIONS 
+ HVDA1086 Pressure reducer for indirect steam for "I" and "E/I" functioning 
+to meet fluid specification parameters of the autoclave 
+1.065,00 € 
+ HVDA1087 Pressure reducer for clean steam for "V" and "E/V" functioning 
+to meet fluid specification parameters of the autoclave 
+1.966,00 € 
+PROCESS QUALITY 
+ HVDA1089 4D IR SENSOR  complete system for monitoring steam saturation & penetration of every 
+sterilization cycle 
+The automatic performance of the heating, leak test and B&D test requires the Autostart function 
+option. It does not need any other predisposition 
+On request 
+ HVDA1090 Set up for 4D IR SENSOR predisposition for future installation 502,00 € 
+ HVDA1092 Pipework for testing clean steam quality 
+In compliance with EN 285 
+908,00 € 
+ HVDA1093 Degassing system for process water 
+on top of the autoclave, exceeding standard height 
+1.879,00 € 
+ HVDA1094 Automatic air detector system 
+according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. The system allows also manual 
+operation 
+3.800,00 € 
+CONTROL OPTIONS 
+ HVDA1095 7" touch screen HMI on unloading side as slave screen, with extended functionality 
+Open/close door, cycles selection, run cycles, alarms management 
+904,00 € 
+ HVDA1096 Autostart function option for automatic timer function for heating up steam generator and 
+chamber 
+When the autoclave is warmed up, the function can automatically run a Bowie&Dick test cycle 
+(according to machine option configuration i.e. 4DIR Sensor) 
+1.084,00 € 
+ HVDA1097 Acoustic signal for "End cycle"/alarms 495,00 € 
+ HVDA1098 UPS - Uninterruptible power supply  796,00 € 
+ HVDA1099 Potential free contacts for alarms connected to machine status: in cycle, cycle completed, 
+in alarm 
+814,00 € 
+ HVDA1100 Barcode handscanner for operator and loading rack identification 
+Identification can be connected to a specific program 
+1.335,00 € 
+ HVDA1101 Technical area's gauges set and door closing warning buzzer 
+for C14 compliance - according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. 
+785,00 € 
+FURTHER OPTIONS 
+ HVDA1104 Right and left side paneling 1.004,00 € 
+ HVDA1105 Back paneling 
+for single door version only 
+461,00 € 
+ HVDA1106 Floor anchoring brackets 526,00 € 
+ HVDA1107 Disassembling for transport on site total width reduced to 1000mm 
+Components attached for safe external transport. Total width reduced to 1000 mm by separating the 
+doors and part of the frame/piping (estimated onsite further disassembling an hour and reassembling 
+time approx. ½ day, to be calculated by local service/installation team) 
+1.379,00 € 
+ HVDA1108 Disassembling for transport on site total width reduced to 915mm 
+Components attached for safe external transport. Total width reduced to 915 mm by separating the 
+doors, part of the frame/piping and door mechanism (estimated onsite further disassembling an hour 
+and reassembling time approx. 1 day, to be calculated by local service/installation team) 
+3.132,00 € 
+ HVDA1109 Tray for water dripping containment  made in stainless steel 1.073,00 € 
+ HVDA1190 Sound insulation paneling 88,00 € 
+ 
+ 
+
+PAGE 16
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 8 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+3 / 7 
+OTHER COMPONENTS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F95806800  Thermocouple fitting 
+ 
+379,00 € 
+CONSUMABLES 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F95814800  Consumables start-up kit SteelcoSure indicators: N° 40 SteelcoSure 
+Bowie&Dick tests + N° 2 door gaskets + N° 1 air break filter 
+ 
+615,00 € 
+ 
+ATS - AUTOMATIC TRANSFER SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVDA5100  ATS for 3 autoclaves 
+On loading or unloading side  
+70.200,00 € 
+ HVDA5101  Extra for each more unit 4.333,00 € 
+ 
+TRANSFER TROLLEYS  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912815 
+ 
+ 
+T507 Transport trolley 8 STU 
+fixed height 
+ 
+2.255,00 € 
+ 99914936 
+ 
+ 
+T755 Transport trolley 8 STU 
+height adjustable 
+ 
+6.290,00 € 
+ 99914941 
+ 
+ 
+T760 Transport trolley 8 STU 
+height adjustable, automatic load-unload 
+It allows either the transfer of a loading rack directly into or out of the chamber 
+of a sterilizer or transfer it on or from a loading or unloading conveyor. 
+10.460,00 € 
+ 99912813 
+ 
+ 
+T505 Transport trolley 4 STU 
+fixed height 
+ 
+1.941,00 € 
+
+
+PAGE 17
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 8 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+4 / 7 
+ 99914934 
+ 
+ 
+T753 Transport trolley 4 STU 
+height adjustable 
+ 
+4.567,00 € 
+ 99914939 
+ 
+ 
+T758 Transport trolley 4 STU 
+height adjustable, automatic load-unload 
+It allows either the transfer of a loading rack directly into or out of the chamber 
+of a sterilizer or transfer it on or from a loading or unloading conveyor. 
+8.400,00 € 
+AUTOMATIONS SYSTEMS - for connection to autoclave  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99914837 
+ 
+ 
+T682 Automatic loading system 8 STU 
+Type AL-LR 
+Only in combination with automatic unloader 
+10.270,00 € 
+ 99914863 
+ 
+ 
+T708 Automatic unloading system 8 STU 
+Type AU-LR 
+ 
+11.140,00 € 
+ 99914855 
+ 
+ 
+T700 Bidirectional system 8 STU 
+Type ALU-LR. Automatic loading 
+Can be used on either loading or unloading side. When used on the loading 
+side it allows the return back of the load of an aborted sterilization cycle. The 
+sterilizer can only be equipped with one bidirectional conveyor of this type at a 
+time, a double bidirectional system can be arranged with Type ALU-LR-CS 
+conveyor un the loading side. When used on the unloading side, the sterilizer 
+must be equipped with the optional touch screen HMI on the unloading side. 
+When combined with a single door sterilizer, it allows the automatic loading 
+and unloading of the sterilizer 
+11.970,00 € 
+ 99914847 
+ 
+ 
+T692 Bidirectional system 8 STU 
+Type ALU-LR-CS. Automatic loading 
+Can be used on either loading or unloading side. When used on loading side, 
+it allows the return back of the load of an aborted sterilization cycle. This 
+model is specifically designed to be used in combination with an automatic 
+unloading system (Type AU-...) or bidirectional system (Type ALU-...) on 
+loading side. When used on the unloading side, the sterilizer must be 
+equipped with the optional touch screen HMI on the unloading side. Only 
+available for double door version. 
+10.980,00 € 
+ 
+ 
+ 
+ 
+ 
+
+
+PAGE 18
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 8 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+5 / 7 
+AUTOMATIONS SYSTEMS - for connection to pass through window  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0000 
+ 
+ 
+PT 1P G1 VS Window 
+automatic opening 
+ 
+6.750,00 € 
+ 99912979 
+ 
+ 
+T551 Automatic unloading system 8 STU 
+Type: AU-PTW. For pass-through window 
+ 
+11.040,00 € 
+ 99912993 
+ 
+ 
+T565 Manual table for window 8 STU 
+ 
+5.520,00 € 
+AUTOMATIONS SYSTEMS - for connection to pass through hatch  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0003 
+ 
+ 
+PT 2P G1 VS 8 Double door hatch 
+automatic opening for loading rack return 8 STU 
+ 
+9.920,00 € 
+ 99913100 
+ 
+ 
+T595 Automatic loading system 8 STU 
+Type: AL-PTH. For pass-through hatch 
+ 
+11.040,00 € 
+ 99913105 
+ 
+ 
+T600 Automatic unloading system 8 STU 
+Type: AU-PTH. For pass-through hatch 
+ 
+11.040,00 € 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+PAGE 19
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 8 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+6 / 7 
+LOADING RACKS  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F96030720 
+ 
+ 
+Wire shelf for loading rack 
+Add 1 shelf only 
+319,00 € 
+ 99F96030251 
+ 
+ 
+Loading rack - wire shelf 4 STU 
+with 2 shelves 
+Height adjustable and removable upper level.To be used in VS 8 with welded 
+coupling kit when combining VS 8 and VS 4 sterilizers in one project, and 
+when the loading racks must be used in both models. 
+1.841,00 € 
+ 99F96034000  Coupling part for chamber rails 
+For each sterilizer 
+120,00 € 
+ 99F96030741 
+ 
+ 
+Wire shelf for loading rack 
+Add 1 shelf only 
+526,00 € 
+ 99F96030542 
+ 
+ 
+Loading rack - wire shelf 8 STU 
+with 2 shelves 
+Height adjustable and removable upper level 
+2.005,00 € 
+ 99F96030842 
+ 
+ 
+Loading rack with rails for ISO baskets  
+height adjustable 
+ 
+2.785,00 € 
+ 
+TRANSFER TROLLEYS - for EASY LOAD SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912819 
+ 
+ 
+T511 Easy Load transfer trolley 8 STU 
+fix height, feeder to sterilizer 
+ 
+6.270,00 € 
+ 99912823 
+ 
+ 
+T515 Easy Load transfer trolley 8 STU 
+fix height, rollers to conveyor 
+ 
+5.012,00 € 
+
+
+PAGE 20
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 8 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+7 / 7 
+ 99914944 
+ 
+ 
+T763 Easy Load transfer trolley 8 STU 
+adjustable height, feeder to sterilizer 
+ 
+10.900,00 € 
+ 99914948 
+ 
+ 
+T767 Easy Load transfer trolley 8 STU 
+adjustable height, rollers to conveyor 
+ 
+9.380,00 € 
+ 
+AUTOMATIONS - for EASY LOAD SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912844 
+ 
+ 
+T529 Easy Load loading conveyor 8 STU 
+automatic conveyor, feeder to sterilizer. Type: AL-EL 
+Only in combination with automatic unloader. 
+15.150,00 € 
+ 99912847 
+ 
+ 
+T532 Easy Load unloading conveyor 8 STU 
+automatic conveyor, feeder to sterilizer. Type AU-EL 
+ 
+16.430,00 € 
+ 
+
+
+PAGE 21
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 10 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+1 / 6 
+ 
+VS 10 Steam sterilizing autoclave 10 STU chamber 
+ 
+ Item Price 
+Single door versions   
+VS 10/1 clean steam functioning (V) HVDA0006 € 67.200,00       
+Double door versions 
+VS 10/2 clean steam functioning (V) HVDA0007 € 74.100,00 
+ 
+Standard: 
+• electrical connection 400V 3∿ 50Hz 
+(for alternative electrical connections prices on request) 
+• fully assembled (total width 1100mm) 
+• ECO 1 water saving configuration 
+• 7” touch screen HMI (on loading side only) 
+• printer on loading side 
+• blow off lines of the safety valves collected (to specify if below or above) 
+• chamber gaskets inflated by steam 
+• loading side paneling (loading and back side paneling on double door models) 
+• water pressure switches for incoming water lines 
+Not including: loading rack 
+  
+BUILT TO ORDER OPTIONS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+HEATING CONFIGURATION 
+ HVDA0116 Steam supply mode E (E=Electrical heated steam generator without water level indicator) 6.700,00 € 
+ HVDA0117 Steam supply mode I (I= Indirect steam heated steam generator without water level 
+indicator) 
+6.700,00 € 
+ HVDA0118 Steam supply mode E/V (E=Electrical heated steam generator without water level 
+indicator; V=Clean steam from main) 
+8.990,00 € 
+ HVDA0119 Steam supply mode E/I (E/I= Switchover steam / electrically heated steam generator 
+without water level indicator) 
+11.520,00 € 
+ HVDA0120 Visual water level check for steam generator by glass gauge 752,00 € 
+STRUCTURAL MACHINE CONFIGURATION 
+ HVDA1120 ECO 2 Water saving system  
+connection to closed loop chilled water system required 
+4.436,00 € 
+ HVDA1121 Chamber jacket made of AISI 316L 1.153,00 € 
+ HVDA1122 Chamber and doors polish finishing  2.441,00 € 
+ HVDA1123 Chamber, jacket and doors in AISI 316Ti  7.050,00 € 
+ HVDA1124 Set up for controlling a conveyor  loading or unloading 
+needs to be ordered every time the sterilizer is equipped or is foreseen to be equipped with a 
+conveyor(s). Specify in order check list if on loading or unloading side or both. Not compatible with 
+Extractable shelves  
+627,00 € 
+ HVDA1125 Air differential seal  
+on unloading side only. When the air differential seal is needed on loading side, the chamber of the 
+sterilizer must be turned around 180 degrees. Then the unloading side becomes the maintenance 
+side and an additional touch screen must be ordered on the new unloading side 
+5.200,00 € 
+
+
+PAGE 22
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 10 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+2 / 6 
+MACHINE CONNECTIONS 
+ HVDA1126 Pressure reducer for indirect steam for "I" and "E/I" functioning 
+to meet fluid specification parameters of the autoclave 
+1.065,00 € 
+ HVDA1127 Pressure reducer for clean steam for "V" and "E/V" functioning 
+to meet fluid specification parameters of the autoclave 
+1.966,00 € 
+PROCESS QUALITY 
+ HVDA1129 4D IR SENSOR  complete system for monitoring steam saturation & penetration of every 
+sterilization cycle 
+The automatic performance of the heating, leak test and B&D test requires the Autostart function 
+option. It does not need any other predisposition 
+On request 
+ HVDA1130 Set up for 4D IR SENSOR predisposition for future installation 502,00 € 
+ HVDA1132 Pipework for testing clean steam quality 
+In compliance with EN 285 
+908,00 € 
+ HVDA1133 Degassing system for process water 
+on top of the autoclave, exceeding standard height 
+1.879,00 € 
+ HVDA1134 Automatic air detector system 
+according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. The system allows also manual 
+operation 
+3.800,00 € 
+CONTROL OPTIONS 
+ HVDA1135 7" touch screen HMI on unloading side as slave screen, with extended functionality 
+Open/close door, cycles selection, run cycles, alarms management 
+904,00 € 
+ HVDA1136 Autostart function option for automatic timer function for heating up steam generator and 
+chamber 
+When the autoclave is warmed up, the function can automatically run a Bowie&Dick test cycle 
+(according to machine option configuration i.e. 4DIR Sensor) 
+1.084,00 € 
+ HVDA1137 Acoustic signal for "End cycle"/alarms 495,00 € 
+ HVDA1138 UPS - Uninterruptible power supply  796,00 € 
+ HVDA1139 Potential free contacts for alarms connected to machine status: in cycle, cycle completed, 
+in alarm 
+814,00 € 
+ HVDA1140 Barcode handscanner for operator and loading rack identification 
+Identification can be connected to a specific program 
+1.335,00 € 
+ HVDA1141 Technical area's gauges set and door closing warning buzzer 
+for C14 compliance - according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. 
+785,00 € 
+FURTHER OPTIONS 
+ HVDA1144 Right and left side panelin 1.232,00 € 
+ HVDA1145 Back paneling 
+for single door version only 
+461,00 € 
+ HVDA1146 Floor anchoring brackets 788,00 € 
+ HVDA1147 Disassembling for transport on site total width reduced to 1000mm 
+Components attached for safe external transport. Total width reduced to 1000 mm by separating the 
+doors and part of the frame/piping (estimated onsite further disassembling an hour and reassembling 
+time approx. ½ day, to be calculated by local service/installation team) 
+1.379,00 € 
+ HVDA1148 Disassembling for transport on site total width reduced to 915mm 
+Components attached for safe external transport. Total width reduced to 915 mm by separating the 
+doors, part of the frame/piping and door mechanism (estimated onsite further disassembling an hour 
+and reassembling time approx. 1 day, to be calculated by local service/installation team) 
+3.132,00 € 
+ HVDA1149 Tray for water dripping containment  made in stainless steel 1.431,00 € 
+ HVDA1190 Sound insulation paneling 88,00 € 
+ 
+ 
+
+PAGE 23
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 10 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+3 / 6 
+OTHER COMPONENTS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F95806800  Thermocouple fitting 379,00 € 
+CONSUMABLES 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F95814800  Consumables start-up kit SteelcoSure indicators: N° 40 SteelcoSure 
+Bowie&Dick tests + N° 2 door gaskets + N° 1 air break filter 
+615,00 € 
+ 
+ATS - AUTOMATIC TRANSFER SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVDA5100  ATS for 3 autoclaves 
+On loading or unloading side  
+70.200,00 € 
+ HVDA5101  Extra for each more unit 4.333,00 € 
+ 
+TRANSFER TROLLEYS   
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912816 
+ 
+ 
+T508 transport trolley 10 STU 
+fixed height 
+ 
+2.507,00 € 
+ 99914937 
+ 
+ 
+T756 Transport trolley 10 STU 
+height adjustable 
+ 
+6.960,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to autoclave  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99914838 
+ 
+ 
+T683 Automatic loading system 10 STU 
+Type AL-LR 
+Only in combination with automatic unloader 
+10.900,00 € 
+ 99914864 
+ 
+ 
+T709 Automatic unloading system 10 STU 
+Type AU-LR 
+ 
+11.860,00 € 
+
+
+PAGE 24
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 10 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+4 / 6 
+ 99914856 
+ 
+ 
+T701 Bidirectional system 10 STU 
+Type ALU-LR. Automatic loading 
+Can be used on either loading or unloading side. When used on the loading 
+side it allows the return back of the load of an aborted sterilization cycle. The 
+sterilizer can only be equipped with one bidirectional conveyor of this type at a 
+time, a double bidirectional system can be arranged with Type ALU-LR-CS 
+conveyor un the loading side. When used on the unloading side, the sterilizer 
+must be equipped with the optional touch screen HMI on the unloading side. 
+When combined with a single door sterilizer, it allows the automatic loading 
+and unloading of the sterilizer 
+12.700,00 € 
+ 99914848 
+ 
+ 
+T693 Bidirectional system 10 STU 
+Type ALU-LR-CS. Automatic loading 
+Can be used on the loading side only. This model is specifically designed to 
+be used in combination with an automatic unloading system (Type AU-...) or 
+bidirectional system (Type ALU-...). Only suitable for double door version. It 
+allows the return back of the load of an aborted sterilization cycle 
+11.720,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to pass through window  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0000 
+ 
+ 
+PT 1P G1 VS Window 
+automatic opening 
+ 
+6.750,00 € 
+ 99912980 
+ 
+ 
+T552 Automatic unloading system 10 STU 
+for pass-through window 
+ 
+11.650,00 € 
+ 99912994 
+ 
+ 
+T566 Manual table for window 10 STU 
+ 
+5.820,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to pass through hatch  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0004 
+ 
+ 
+PT 2P G1 VS 10 Double door hatch 
+automatic opening for loading rack return 10 STU 
+ 
+10.370,00 € 
+
+
+PAGE 25
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 10 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+5 / 6 
+ 99913101 
+ 
+ 
+T596 Automatic loading system 10 STU 
+Type: AL-PTH. For pass-through hatch 
+ 
+11.650,00 € 
+ 99913106 
+ 
+ 
+T601 Automatic unloading system 10 STU 
+Type: AU-PTH. For pass-through hatch 
+ 
+11.650,00 € 
+ 
+LOADING RACKS  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F96030751 
+ 
+ 
+Wire shelf for loading rack 
+Add 1 shelf only 
+539,00 € 
+ 99F96030552 
+ 
+ 
+Loading rack - wire shelf 10 STU 
+with 2 shelves 
+Height adjustable and removable upper level 
+2.544,00 € 
+ 
+TRANSFER TROLLEYS - for EASY LOAD SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912820 
+ 
+ 
+T512 Easy Load transfer trolley 10 STU 
+fix height, feeder to sterilizer 
+ 
+6.700,00 € 
+ 99912824 
+ 
+ 
+T516 Easy Load transfer trolley 10 STU 
+fix height, rollers to conveyor 
+ 
+5.200,00 € 
+ 99914945 
+ 
+ 
+T764 Easy Load transfer trolley 10 STU 
+adjustable height, feeder to sterilizer 
+ 
+11.340,00 € 
+
+
+PAGE 26
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 10 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+6 / 6 
+ 99914949 
+ 
+ 
+T768 Easy Load transfer trolley 10 STU 
+adjustable height, rollers to conveyor 
+ 
+9.830,00 € 
+ 
+AUTOMATIONS - for EASY LOAD SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912755 
+ 
+ 
+T451 Easy Load loading conveyor 10 STU 
+automatic conveyor, feeder to sterilizer. Type: AL-EL 
+Only in combination with automatic unloader. 
+16.030,00 € 
+ 99912848 
+ 
+ 
+T533 Easy Load unloading conveyor 10 STU 
+automatic conveyor, feeder to sterilizer. Type AU-EL 
+ 
+17.210,00 € 
+ 
+
+
+PAGE 27
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+1 / 7 
+ 
+VS 12 Steam sterilizing autoclave 12 STU chamber 
+ 
+ Item Price 
+Single door versions   
+VS 12/1 clean steam functioning (V) HVDA0008 € 73.400,00     
+Double door versions 
+VS 12/2 clean steam functioning (V) HVDA0009 € 80.200,00 
+ 
+Standard: 
+• electrical connection 400V 3∿ 50Hz 
+(for alternative electrical connections prices on request) 
+• fully assembled (total width 1100mm) 
+• ECO 1 water saving configuration 
+• 7” touch screen HMI (on loading side only) 
+• printer on loading side 
+• blow off lines of the safety valves collected (to specify if below or above) 
+• chamber gaskets inflated by steam 
+• loading side paneling (loading and back side paneling on double door models) 
+• water pressure switches for incoming water lines 
+Not including: loading rack 
+  
+BUILT TO ORDER OPTIONS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+HEATING CONFIGURATION 
+ HVDA0121 Steam supply mode E (E=Electrical heated steam generator without water level indicator) 6.700,00 € 
+ HVDA0122 Steam supply mode I (I= Indirect steam heated steam generator without water level 
+indicator) 
+6.700,00 € 
+ HVDA0123 Steam supply mode E/V (E=Electrical heated steam generator without water level 
+indicator; V=Clean steam from main) 
+8.990,00 € 
+ HVDA0124 Steam supply mode E/I (E/I= Switchover steam / electrically heated steam generator 
+without water level indicator) 
+11.520,00 € 
+ HVDA0125 Visual water level check for steam generator by glass gauge 752,00 € 
+STRUCTURAL MACHINE CONFIGURATION 
+ HVDA1160 ECO 2 Water saving system  
+connection to closed loop chilled water system required 
+4.436,00 € 
+ HVDA1161 Chamber jacket made of AISI 316L 1.365,00 € 
+ HVDA1162 Chamber and doors polish finishing  2.441,00 € 
+ HVDA1163 Chamber, jacket and doors in AISI 316Ti  7.430,00 € 
+ HVDA1164 Set up for controlling a conveyor  loading or unloading 
+needs to be ordered every time the sterilizer is equipped or is foreseen to be equipped with a 
+conveyor(s). Specify in order check list if on loading or unloading side or both. Not compatible with 
+Extractable shelves  
+627,00 € 
+ HVDA1165 Air differential seal  
+on unloading side only. When the air differential seal is needed on loading side, the chamber of the 
+sterilizer must be turned around 180 degrees. Then the unloading side becomes the maintenance 
+side and an additional touch screen must be ordered on the new unloading side 
+5.200,00 € 
+
+
+PAGE 28
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+2 / 7 
+MACHINE CONNECTIONS 
+ HVDA1166 Pressure reducer for indirect steam for "I" and "E/I" functioning 
+to meet fluid specification parameters of the autoclave 
+1.065,00 € 
+ HVDA1167 Pressure reducer for clean steam for "V" and "E/V" functioning 
+to meet fluid specification parameters of the autoclave 
+1.966,00 € 
+PROCESS QUALITY 
+ HVDA1169 4D IR SENSOR  complete system for monitoring steam saturation & penetration of every 
+sterilization cycle 
+The automatic performance of the heating, leak test and B&D test requires the Autostart function 
+option. It does not need any other predisposition 
+On request 
+ HVDA1170 Set up for 4D IR SENSOR predisposition for future installation 502,00 € 
+ HVDA1172 Pipework for testing clean steam quality 
+In compliance with EN 285 
+908,00 € 
+ HVDA1173 Degassing system for process water 
+on top of the autoclave, exceeding standard height 
+1.879,00 € 
+ HVDA1174 Automatic air detector system 
+according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. The system allows also manual 
+operation 
+3.800,00 € 
+CONTROL OPTIONS 
+ HVDA1175 7" touch screen HMI on unloading side as slave screen, with extended functionality 
+Open/close door, cycles selection, run cycles, alarms management 
+904,00 € 
+ HVDA1176 Autostart function option for automatic timer function for heating up steam generator and 
+chamber 
+When the autoclave is warmed up, the function can automatically run a Bowie&Dick test cycle 
+(according to machine option configuration i.e. 4DIR Sensor) 
+1.084,00 € 
+ HVDA1177 Acoustic signal for "End cycle"/alarms 495,00 € 
+ HVDA1178 UPS - Uninterruptible power supply  796,00 € 
+ HVDA1179 Potential free contacts for alarms connected to machine status: in cycle, cycle completed, 
+in alarm 
+814,00 € 
+ HVDA1180 Barcode handscanner for operator and loading rack identification 
+Identification can be connected to a specific program 
+1.335,00 € 
+ HVDA1181 Technical area's gauges set and door closing warning buzzer 
+for C14 compliance - according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. 
+785,00 € 
+FURTHER OPTIONS 
+ HVDA1184 Right and left side paneling 1.577,00 € 
+ HVDA1185 Back paneling 
+for single door version only 
+461,00 € 
+ HVDA1186 Floor anchoring brackets 788,00 € 
+ HVDA1187 Disassembling for transport on site total width reduced to 1000mm 
+Components attached for safe external transport. Total width reduced to 1000 mm by separating the 
+doors and part of the frame/piping (estimated onsite further disassembling an hour and reassembling 
+time approx. ½ day, to be calculated by local service/installation team) 
+1.379,00 € 
+ HVDA1188 Disassembling for transport on site total width reduced to 915mm 
+Components attached for safe external transport. Total width reduced to 915 mm by separating the 
+doors, part of the frame/piping and door mechanism (estimated onsite further disassembling an hour 
+and reassembling time approx. 1 day, to be calculated by local service/installation team) 
+3.132,00 € 
+ HVDA1189 Tray for water dripping containment  made in stainless steel 1.431,00 € 
+ HVDA1190 Sound insulation paneling 88,00 € 
+ 
+ 
+
+PAGE 29
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+3 / 7 
+OTHER COMPONENTS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F95806800  Thermocouple fitting 379,00 € 
+CONSUMABLES 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F95814800  Consumables start-up kit SteelcoSure indicators: N° 40 SteelcoSure 
+Bowie&Dick tests + N° 2 door gaskets + N° 1 air break filter 
+615,00 € 
+ 
+ATS - AUTOMATIC TRANSFER SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVDA5100  ATS for 3 autoclaves 
+On loading or unloading side  
+70.200,00 € 
+ HVDA5101  Extra for each more unit 4.333,00 € 
+ 
+TRANSFER TROLLEYS  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912814 
+ 
+ 
+T506 Transport trolley 6 STU 
+fixed height  
+ 
+1.941,00 € 
+ 99914935 
+ 
+ 
+T754 Transport trolley 6 STU 
+height adjustable 
+ 
+4.678,00 € 
+ 99914940 
+ 
+ 
+T759 Transport trolley 6 STU 
+height adjustable, automatic load-unload 
+It allows either the transfer of a loading rack directly into or out of the chamber 
+of a sterilizer or transfer it on or from a loading or unloading conveyor. 
+8.400,00 € 
+AUTOMATIONS SYSTEMS - for connection to autoclave  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99914839 
+ 
+ 
+T684 Automatic loading system 12 STU 
+Type AL-LR 
+Only in combination with automatic unloader 
+11.780,00 € 
+
+
+PAGE 30
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+4 / 7 
+ 99914865 
+ 
+ 
+T710 Automatic unloading system 12 STU 
+Type AU-LR 
+ 
+12.650,00 € 
+ 99914857 
+ 
+ 
+T702 Bidirectional loading system 12 STU 
+Type ALU-LR. Automatic loading 
+Can be used on either loading or unloading side. When used on the loading 
+side it allows the return back of the load of an aborted sterilization cycle. The 
+sterilizer can only be equipped with one bidirectional conveyor of this type at a 
+time, a double bidirectional system can be arranged with Type ALU-LR-CS 
+conveyor un the loading side. When used on the unloading side, the sterilizer 
+must be equipped with the optional touch screen HMI on the unloading side. 
+When combined with a single door sterilizer, it allows the automatic loading 
+and unloading of the sterilizer 
+13.480,00 € 
+ 99914849 
+ 
+ 
+T694 Bidirectional system 12 STU 
+Type ALU-LR-CS. Automatic loading 
+Can be used on the loading side only. This model is specifically designed to 
+be used in combination with an automatic unloading system (Type AU-...) or 
+bidirectional system (Type ALU-...). Only suitable for double door version. It 
+allows the return back of the load of an aborted sterilization cycle 
+14.910,00 € 
+AUTOMATIONS SYSTEMS - for connection to pass through window  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0000 
+ 
+ 
+PT 1P G1 VS Window 
+automatic opening 
+ 
+6.750,00 € 
+ 99912978 
+ 
+ 
+T550 Automatic unloading system 6 STU 
+Type: AU-PTW. For pass-through window 
+ 
+11.810,00 € 
+ 99912992 
+ 
+ 
+T564 Manual table for window 6 STU 
+ 
+5.390,00 € 
+ 99914869 
+ 
+ 
+T714 Automatic unloading system 12 STU 
+Type: AU-PTW. For pass-through window 
+ 
+12.530,00 € 
+
+
+PAGE 31
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+5 / 7 
+ 99912975 
+ 
+ 
+T547 Manual table for window 12 STU 
+ 
+6.270,00 € 
+AUTOMATIONS SYSTEMS - for connection to pass through hatch  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0002 
+ 
+ 
+PT 2P G1 VS 6 Double door hatch 
+automatic opening for loading rack return 6 STU 
+ 
+9.520,00 € 
+ HVKA0005 
+ 
+ 
+PT 2P G1 VS 12 Double door hatch 
+automatic opening for loading rack return 12 STU 
+ 
+11.500,00 € 
+ 99913099 
+ 
+ 
+T594 Automatic loading system 6 STU 
+Type: AL-PTH. For pass-through hatch 
+ 
+10.770,00 € 
+ 99913104 
+ 
+ 
+T599 Automatic unloading system 6 STU 
+Type: AU-PTH. For pass-through hatch 
+ 
+10.770,00 € 
+ 99913102 
+ 
+ 
+T597 Automatic loading system 12 STU 
+Type: AL-PTH. For pass-through hatch 
+ 
+12.530,00 € 
+ 99913107 
+ 
+ 
+T602 Automatic unloading system 12 STU 
+Type: AU-PTH. For pass-through hatch 
+ 
+12.530,00 € 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+PAGE 32
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+6 / 7 
+LOADING RACKS  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F96030730 
+ 
+ 
+Wire shelf for loading rack 
+Add 1 shelf only 
+489,00 € 
+ 99F96030531 
+ 
+ 
+Loading rack - wire shelf 6 STU 
+with 2 shelves 
+Height adjustable and removable upper level 
+1.671,00 € 
+ 99F96030920  Coupling kit for loading racks 
+add 1 kit per each loading rack.  
+ 
+129,00 € 
+ 99F96034500  Coupling part for chamber rails 
+For each sterilizer 
+120,00 € 
+ 
+TRANSFER TROLLEYS - for EASY LOAD SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912822 
+ 
+ 
+T514 Easy Load transfer trolley 6 STU 
+fix height, rollers to conveyor 
+ 
+4.790,00 € 
+ 99914947 
+ 
+ 
+T766 Easy Load transfer trolley 6 STU 
+adjustable height, rollers to conveyor 
+ 
+8.270,00 € 
+ 
+AUTOMATIONS - for EASY LOAD SYSTEM  
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99913017 
+ 
+ 
+T581 Easy Load loading conveyor 12 STU 
+automatic conveyor, feeder to sterilizer. Type: AL-EL 
+Only in combination with automatic unloader. 
+16.790,00 € 
+
+
+PAGE 33
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+7 / 7 
+ 99913018 
+ 
+ 
+T582 Easy Load unloading conveyor 12 STU 
+automatic conveyor, feeder to sterilizer. Type: AU-EL 
+ 
+17.540,00 € 
+ 
+
+
+PAGE 34
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+1 / 6 
+ 
+VS 12 H Steam sterilizing autoclave 12 STU chamber 
+ 
+ Item Price 
+Single door versions   
+VS 12 H/1 clean steam functioning (V) HVEA0000 € 80.600,00       
+Double door versions 
+VS 12 H/2 clean steam functioning (V) HVEA0001 € 87.800,00 
+ 
+Standard: 
+• electrical connection 400V 3∿ 50Hz 
+For alternative electrical connections prices on request 
+• fully assembled (total width 1.860 mm) 
+• ECO 1 water saving configuration 
+• 7” touch screen HMI (on loading side only) 
+• printer on loading side 
+• blow off lines of the safety valves collected (to specify if below or 
+above) 
+• chamber gaskets inflated by steam 
+• loading side paneling (loading and back side paneling on double 
+door models) 
+• water pressure switches for incoming water lines 
+Not including: loading rack 
+  
+BUILT TO ORDER OPTIONS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+HEATING CONFIGURATION 
+HVEA0101 Steam supply mode E (E=Electrical heated steam generator without water level 
+indicator) 
+ 
+7.210,00 € 
+HVEA0102 Steam supply mode I (I= Indirect steam heated steam generator without water level 
+indicator) 
+ 
+7.210,00 € 
+HVEA0103 Steam supply mode E/V (E=Electrical heated steam generator without water level 
+indicator; V=Clean steam from main) 
+ 
+9.510,00 € 
+HVEA0104 Steam supply mode E/I (E/I= Switchover steam / electrically heated steam generator 
+without water level indicator) 
+ 
+12.030,00 € 
+HVEA0105 Visual water level check for steam generator by glass gauge 
+ 
+752,00 € 
+STRUCTURAL MACHINE CONFIGURATION 
+HVEA1000 ECO 2 Water saving system  
+connection to closed loop chilled water system required 
+ 
+4.807,00 € 
+HVEA1001 Chamber jacket made of AISI 316L 
+ 
+1.190,00 € 
+HVEA1002 Chamber and doors polish finishing  
+ 
+3.996,00 € 
+HVEA1003 Chamber, jacket and doors in AISI 316Ti  
+ 
+9.620,00 € 
+HVEA1004 Set up for controlling a conveyor  loading or unloading 
+needs to be ordered every time the sterilizer is equipped or is foreseen to be equipped with a 
+conveyor(s). Specify in order check list if on loading or unloading side or both 
+ 
+627,00 € 
+
+
+PAGE 35
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+2 / 6 
+HVEA1005 Air differential seal  
+on unloading side only. When the air differential seal is needed on loading side, the chamber of 
+the sterilizer must be turned around 180 degrees. Then the unloading side becomes the 
+maintenance side and an additional touch screen must be ordered on the new unloading side 
+ 
+6.260,00 € 
+MACHINE CONNECTIONS 
+HVEA1006 Pressure reducer for indirect steam for "I" and "E/I" functioning 
+to meet fluid specification parameters of the autoclave 
+ 
+1.065,00 € 
+HVEA1007 Pressure reducer for clean steam for "V" and "E/V" functioning 
+to meet fluid specification parameters of the autoclave 
+ 
+1.966,00 € 
+PROCESS QUALITY 
+HVEA1009 4D IR SENSOR  complete system for monitoring steam saturation & penetration of 
+every sterilization cycle 
+The automatic performance of the heating, leak test and B&D test requires the Autostart function 
+option. It does not need any other predisposition 
+ 
+On request 
+HVEA1010 Set up for 4D IR SENSOR predisposition for future installation 
+ 
+502,00 € 
+HVEA1012 Pipework for testing clean steam quality 
+In compliance with EN 285 
+ 
+908,00 € 
+HVEA1013 Degassing system for process water 
+on top of the autoclave, exceeding standard height 
+ 
+1.879,00 € 
+HVEA1014 Automatic air detector system 
+according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. The system allows also 
+manual operation 
+ 
+3.800,00 € 
+CONTROL OPTIONS 
+HVEA1015 7" touch screen HMI on unloading side as slave screen, with extended functionality 
+Open/close door, cycles selection, run cycles, alarms management 
+ 
+904,00 € 
+HVEA1016 Autostart function option for automatic timer function for heating up steam generator 
+and chamber 
+When the autoclave is warmed up, the function can automatically run a Bowie&Dick test cycle 
+(according to machine option configuration i.e. 4DIR Sensor) 
+ 
+1.084,00 € 
+HVEA1017 Acoustic signal for "End cycle"/alarms 
+ 
+495,00 € 
+HVEA1018 UPS - Uninterruptible power supply  
+ 
+796,00 € 
+HVEA1019 Potential free contacts for alarms connected to machine status: in cycle, cycle 
+completed, in alarm 
+ 
+814,00 € 
+HVEA1020 Barcode handscanner for operator and loading rack identification 
+ 
+1.335,00 € 
+HVEA1021 Technical area's gauges set and door closing warning buzzer 
+for C14 compliance - according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. 
+ 
+785,00 € 
+FURTHER OPTIONS 
+HVEA1024 Right and left side paneling and top lid 
+ 
+2.381,00 € 
+HVEA1025 Back paneling 
+for single door version only 
+ 
+1.084,00 € 
+HVEA1026 Floor anchoring brackets 
+ 
+788,00 € 
+HVEA1027 Disassembling for transport on site total width reduced to 940mm 
+Estimated onsite further disassembling an hour and reassembling time approx. 1 day, to be 
+calculated by local service/installation team 
+ 
+3.132,00 € 
+HVEA1028 Tray for water dripping containment  made in stainless steel 
+ 
+2.193,00 € 
+HVEA1109 Sound insulation paneling 
+ 
+88,00 € 
+ 
+ 
+ 
+
+PAGE 36
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+3 / 6 
+OTHER COMPONENTS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+99F95806800  Thermocouple fitting 379,00 € 
+CONSUMABLES 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+99F95814800 Consumables start-up kit SteelcoSure indicators: N° 40 SteelcoSure Bowie&Dick tests 
++ N° 2 door gaskets + N° 1 air break filter 
+ 
+615,00 € 
+ATS - AUTOMATIC TRANSFER SYSTEM 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVEA5100  ATS for 3 autoclaves 
+On loading or unloading side  
+ 
+77.500,00 € 
+ HVEA5101  Extra for each more unit  
+ 
+6.830,00 € 
+TRANSFER TROLLEYS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912737 
+ 
+T418 Transport trolley 6 STU 
+fixed height  
+ 
+1.941,00 € 
+ 99914950 
+ 
+T769 Transport trolley 6 STU 
+height adjustable 
+ 
+5.570,00 € 
+ 99912739 
+ 
+T420 Transport trolley 12 STU 
+fixed height 
+ 
+2.255,00 € 
+ 99914938 
+ 
+T757 Transport trolley 12 STU 
+height adjustable  
+ 
+7.240,00 € 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+PAGE 37
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+4 / 6 
+AUTOMATIONS SYSTEMS - for connection to autoclave 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99914843 
+ 
+T688 Automatic loading system 6+6 STU 
+Type AL-LR 
+Only in combination with automatic unloader. Allows the separate loading 
+of detachable loading racks. Encumbrance of a 6 STU conveyor. Loads 6 
+STU from the conveyor + 6 STU picked up from a connected transport 
+trolley. 
+ 
+10.900,00 € 
+ 99914840 
+ 
+T685 Automatic loading system 12 STU 
+Type AL-LR 
+Only in combination with automatic unloader 
+ 
+11.160,00 € 
+ 99914866 
+ 
+T711 Automatic unloading system 12 STU 
+Type AU-LR 
+ 
+12.530,00 € 
+ 99914858 
+ 
+T703 Bidirectional system 12 STU 
+Type ALU-LR. Automatic loading 
+Can be used on either loading or unloading side. When used on the 
+loading side it allows the return back of the load of an aborted sterilization 
+cycle. The sterilizer can only be equipped with one bidirectional conveyor 
+of this type at a time, a double bidirectional system can be arranged with 
+Type ALU-LR-CS conveyor un the loading side. When used on the 
+unloading side, the sterilizer must be equipped with the optional touch 
+screen HMI on the unloading side. When combined with a single door 
+sterilizer, it allows the automatic loading and unloading of the sterilizer 
+ 
+12.770,00 € 
+ 99914850 
+ 
+T695 Bidirectional system 12 STU 
+Type ALU-LR-CS. Automatic loading 
+Can be used on the loading side only. This model is specifically designed 
+to be used in combination with an automatic unloading system (Type AU-
+...) or bidirectional system (Type ALU-...). Only suitable for double door 
+version. It allows the return back of the load of an aborted sterilization 
+cycle 
+ 
+11.640,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to pass through window 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0026 
+ 
+PT 1P G1 VS H G2 Window 
+for loading rack return, automatic opening 
+ 
+7.400,00 € 
+ 99912981 
+ 
+T553 Automatic unloading system 6 STU 
+Type: AU-PTW. For pass-through window 
+ 
+11.530,00 € 
+
+
+PAGE 38
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+5 / 6 
+ 99913000 
+ 
+T572 Manual table for window 6 STU 
+ 
+5.770,00 € 
+ 99912983 
+ 
+T555 Automatic unloading system 12 STU 
+Type: AU-PTW. For pass-through window 
+ 
+11.900,00 € 
+ 99913002 
+ 
+T574 Manual table for window 12 STU 
+ 
+5.960,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to pass through hatch 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0029 
+ 
+PT 2P G1 VS 12H G2 Double door hatch 
+for loading rack return 12 STU, automatic opening 
+ 
+12.060,00 € 
+ 99913113 
+ 
+T608 Automatic loading system 6 STU 
+Type: AL-PTH. For pass-through hatch 
+ 
+11.530,00 € 
+ 99913123 
+ 
+T618 Automatic unloading system 6 STU 
+Type: AU-PTH. For pass-through hatch 
+ 
+11.530,00 € 
+ 99913115 
+ 
+T610 Automatic loading system 12 STU 
+Type: AL-PTH. For pass-through hatch 
+ 
+11.900,00 € 
+ 99913125 
+ 
+T620 Automatic unloading system 12 STU 
+Type: AU-PTH. For pass-through hatch 
+ 
+11.900,00 € 
+ 
+ 
+ 
+
+
+PAGE 39
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 12 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+6 / 6 
+LOADING RACKS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F96030720 
+ 
+Wire shelf for loading rack 
+Add 1 shelf only 
+ 
+319,00 € 
+ 99F96030571 
+ 
+Loading rack - wire shelf  6 STU 
+Height adjustable and removable upper level 
+ 
+1.950,00 € 
+ 99F96030741 
+ 
+Wire shelf for loading rack 
+Add 1 shelf only 
+ 
+526,00 € 
+ 99F96030591 
+ 
+Loading rack - wire shelf 12 STU 
+Height adjustable and removable upper level 
+ 
+3.145,00 € 
+ 
+
+
+PAGE 40
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 15 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+1 / 5 
+ 
+VS 15 H Steam sterilizing autoclave 15 STU chamber 
+ 
+ Item Price 
+Single door versions   
+VS 15 H/1 clean steam functioning (V) HVEA0002 € 86.100,00       
+Double door versions 
+VS 15 H/2 clean steam functioning (V) HVEA0003 € 93.500,00 
+ 
+Standard: 
+• electrical connection 400V 3∿ 50Hz 
+For alternative electrical connections prices on request 
+• fully assembled (total width 1.860 mm) 
+• ECO 1 water-saving configuration 
+• 7” touch screen HMI (on loading side only) 
+• printer on the loading side 
+• blow-offff lines of the safety valves collected (to specify if below or 
+above) 
+• chamber gaskets inflated by steam 
+• loading side paneling (loading and back side paneling on double door 
+models) 
+• water pressure switches for incoming water lines 
+Not including: loading rack 
+  
+BUILT TO ORDER OPTIONS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+HEATING CONFIGURATION 
+HVEA0106 Steam supply mode E (E=Electrical heated steam generator without water level 
+indicator) 
+ 
+7.210,00 € 
+HVEA0107 Steam supply mode I (I= Indirect steam heated steam generator without water level 
+indicator) 
+ 
+7.210,00 € 
+HVEA0108 Steam supply mode E/V (E=Electrical heated steam generator without water level 
+indicator; V=Clean steam from main) 
+ 
+9.510,00 € 
+HVEA0109 Steam supply mode E/I (E/I= Switchover steam / electrically heated steam generator 
+without water level indicator) 
+ 
+12.030,00 € 
+HVEA0110 Visual water level check for steam generator by glass gauge 
+ 
+752,00 € 
+STRUCTURAL MACHINE CONFIGURATION 
+HVEA1040 ECO 2 Water saving system  
+connection to closed loop chilled water system required 
+ 
+4.807,00 € 
+HVEA1041 Chamber jacket made of AISI 316L 
+ 
+1.505,00 € 
+HVEA1042 Chamber and doors polish finishing  
+ 
+4.877,00 € 
+HVEA1043 Chamber, jacket and doors in AISI 316Ti  
+ 
+11.120,00 € 
+HVEA1044 Set up for controlling a conveyor  loading or unloading 
+needs to be ordered every time the sterilizer is equipped or is foreseen to be equipped with a 
+conveyor(s). Specify in order check list if on loading or unloading side or both 
+ 
+627,00 € 
+
+
+PAGE 41
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 15 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+2 / 5 
+HVEA1045 Air differential seal  
+on unloading side only. When the air differential seal is needed on loading side, the chamber of 
+the sterilizer must be turned around 180 degrees. Then the unloading side becomes the 
+maintenance side and an additional touch screen must be ordered on the new unloading side 
+ 
+6.260,00 € 
+MACHINE CONNECTIONS 
+HVEA1046 Pressure reducer for indirect steam for "I" and "E/I" functioning 
+to meet fluid specification parameters of the autoclave 
+ 
+1.065,00 € 
+HVEA1047 Pressure reducer for clean steam for "V" and "E/V" functioning 
+to meet fluid specification parameters of the autoclave 
+ 
+1.966,00 € 
+PROCESS QUALITY 
+HVEA1049 4D IR SENSOR  complete system for monitoring steam saturation & penetration of 
+every sterilization cycle 
+The automatic performance of the heating, leak test and B&D test requires the Autostart function 
+option. It does not need any other predisposition 
+ 
+On request 
+HVEA1050 Set up for 4D IR SENSOR predisposition for future installation 
+ 
+502,00 € 
+HVEA1052 Pipework for testing clean steam quality 
+In compliance with EN 285 
+ 
+908,00 € 
+HVEA1053 Degassing system for process water 
+on top of the autoclave, exceeding standard height 
+ 
+1.879,00 € 
+HVEA1054 Automatic air detector system 
+according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. The system allows also 
+manual operation 
+ 
+3.800,00 € 
+CONTROL OPTIONS 
+HVEA1055 7" touch screen HMI on unloading side as slave screen, with extended functionality 
+Open/close door, cycles selection, run cycles, alarms management 
+ 
+904,00 € 
+HVEA1056 Autostart function option for automatic timer function for heating up steam generator 
+and chamber 
+When the autoclave is warmed up, the function can automatically run a Bowie&Dick test cycle 
+(according to machine option configuration i.e. 4DIR Sensor) 
+ 
+1.084,00 € 
+HVEA1057 Acoustic signal for "End cycle"/alarms 
+ 
+495,00 € 
+HVEA1058 UPS - Uninterruptible power supply  
+ 
+796,00 € 
+HVEA1059 Potential free contacts for alarms connected to machine status: in cycle, cycle 
+completed, in alarm 
+ 
+814,00 € 
+HVEA1060 Barcode handscanner for operator and loading rack identification 
+ 
+1.335,00 € 
+HVEA1061 Technical area's gauges set and door closing warning buzzer 
+for C14 compliance - according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. 
+ 
+785,00 € 
+FURTHER OPTIONS 
+HVEA1064 Right and left side paneling and top lid 
+ 
+2.757,00 € 
+HVEA1065 Back paneling 
+for single door version only 
+ 
+1.084,00 € 
+HVEA1066 Floor anchoring brackets 
+ 
+788,00 € 
+HVEA1067 Disassembling for transport on site total width reduced to 940mm 
+Estimated onsite further disassembling an hour and reassembling time approx. 1 day, to be 
+calculated by local service/installation team 
+ 
+3.132,00 € 
+HVEA1068 Tray for water dripping containment  made in stainless steel 
+ 
+2.662,00 € 
+HVEA1109 Sound insulation paneling 
+ 
+88,00 € 
+OTHER COMPONENTS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+99F95806800  Thermocouple fitting 379,00 € 
+
+PAGE 42
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 15 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+3 / 5 
+CONSUMABLES 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+99F95814800 Consumables start-up kit SteelcoSure indicators: N° 40 SteelcoSure Bowie&Dick tests 
++ N° 2 door gaskets + N° 1 air break filter 
+ 
+615,00 € 
+ATS - AUTOMATIC TRANSFER SYSTEM 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVEA5100  ATS for 3 autoclaves 
+On loading or unloading side  
+ 
+77.500,00 € 
+ HVEA5101  Extra for each more unit  
+ 
+6.830,00 € 
+ 
+TRANSFER TROLLEYS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912737 
+ 
+T418 Transport trolley 6 STU 
+fixed height  
+ 
+1.941,00 € 
+ 99914950 
+ 
+T769 Transport trolley 6 STU 
+height adjustable 
+ 
+5.570,00 € 
+ 99912738 
+ 
+T419 Transport trolley 9 STU 
+fixed height 
+ 
+1.941,00 € 
+ 99914951 
+ 
+T770 Transport trolley 9 STU 
+height adjustable 
+ 
+5.570,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to autoclave 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99914841 
+ 
+T686 Automatic loading system 15 STU 
+Type: AL-LR 
+Only in combination with automatic unloader 
+ 
+11.710,00 € 
+
+
+PAGE 43
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 15 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+4 / 5 
+ 99914867 
+ 
+T712 Automatic unloading system 15 STU 
+Type AU-LR 
+ 
+12.590,00 € 
+ 99914859 
+ 
+T704 Bidirectional system 15 STU 
+Type ALU-LR. Automatic loading 
+Can be used on either loading or unloading side. When used on the 
+loading side it allows the return back of the load of an aborted sterilization 
+cycle. The sterilizer can only be equipped with one bidirectional conveyor 
+of this type at a time, a double bidirectional system can be arranged with 
+Type ALU-LR-CS conveyor un the loading side. When used on the 
+unloading side, the sterilizer must be equipped with the optional touch 
+screen HMI on the unloading side. When combined with a single door 
+sterilizer, it allows the automatic loading and unloading of the sterilizer 
+ 
+13.340,00 € 
+ 99914851 
+ 
+T696 Bidirectional system 15 STU 
+Type ALU-LR-CS. Automatic loading 
+Can be used on the loading side only. This model is specifically designed 
+to be used in combination with an automatic unloading system (Type AU-
+...) or bidirectional system (Type ALU-...). Only suitable for double door 
+version. It allows the return back of the load of an aborted sterilization 
+cycle 
+ 
+12.450,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to pass through window 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0026 
+ 
+PT 1P G1 VS H G2 Window 
+for loading rack return, automatic opening 
+ 
+7.400,00 € 
+ 99912984 
+ 
+T556 Automatic unloading system 15 STU 
+Type: AU-PTW. For pass-through window 
+ 
+12.460,00 € 
+ 99913003 
+ 
+T575 Manual table for window 15 STU 
+ 
+6.190,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to pass through hatch 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0030 
+ 
+PT 2P G1 VS 15H G2 Double door hatch 
+for loading rack return 15 STU, automatic opening 
+ 
+12.520,00 € 
+
+
+PAGE 44
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 15 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+5 / 5 
+ 99913116 
+ 
+T611 Automatic loading system 15 STU 
+Type: AL-PTH. For pass-through hatch 
+ 
+12.460,00 € 
+ 99913126 
+ 
+T621 Automatic unloading system 15 STU 
+Type: AU-PTH. For pass-through hatch 
+ 
+12.460,00 € 
+ 
+LOADING RACKS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F96030720 
+ 
+Wire shelf for loading rack 
+Add 1 shelf only 
+ 
+319,00 € 
+ 99F96030571 
+ 
+Loading rack - wire shelf  6 STU 
+Height adjustable and removable upper level 
+ 
+1.950,00 € 
+ 99F96030730 
+ 
+Wire shelf for loading rack 
+Add 1 shelf only 
+ 
+489,00 € 
+ 99F96030581 
+ 
+Loading rack - wire shelf 9 STU 
+Height adjustable and removable upper level 
+ 
+2.507,00 € 
+ 
+
+
+PAGE 45
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 18 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+1 / 5 
+ 
+VS 18 H Steam sterilizing autoclave 18 STU chamber 
+ 
+ Item Price 
+Single door versions   
+VS 18 H/1 clean steam functioning (V) HVEA0004 € 94.100,00       
+Double door versions 
+VS 18 H/2 clean steam functioning (V) HVEA0005 € 101.400,00 
+ 
+Standard: 
+• electrical connection 400V 3∿ 50Hz 
+For alternative electrical connections prices on request 
+• fully assembled (total width 1.860 mm) 
+• ECO 1 water saving configuration 
+• 7” touch screen HMI (on loading side only) 
+• printer on loading side 
+• blow off lines of the safety valves collected (to specify if below or 
+above) 
+• chamber gaskets inflated by steam 
+• loading side paneling (loading and back side paneling on double door 
+models) 
+• water pressure switches for incoming water lines 
+Not including: loading rack 
+  
+BUILT TO ORDER OPTIONS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+HEATING CONFIGURATION 
+HVEA0111 Steam supply mode E (E=Electrical heated steam generator without water level 
+indicator) 
+ 
+7.720,00 € 
+HVEA0112 Steam supply mode I (I= Indirect steam heated steam generator without water level 
+indicator) 
+ 
+7.720,00 € 
+HVEA0113 Steam supply mode E/V (E=Electrical heated steam generator without water level 
+indicator; V=Clean steam from main) 
+ 
+10.010,00 € 
+HVEA0114 Steam supply mode E/I (E/I= Switchover steam / electrically heated steam generator 
+without water level indicator) 
+ 
+12.530,00 € 
+HVEA0115 Visual water level check for steam generator by glass gauge 
+ 
+752,00 € 
+STRUCTURAL MACHINE CONFIGURATION 
+HVEA1080 ECO 2 Water saving system  
+connection to closed loop chilled water system required 
+ 
+5.430,00 € 
+HVEA1081 Chamber jacket made of AISI 316L 
+ 
+1.818,00 € 
+HVEA1082 Chamber and doors polish finishing  
+ 
+5.750,00 € 
+HVEA1083 Chamber, jacket and doors in AISI 316Ti  
+ 
+12.620,00 € 
+HVEA1084 Set up for controlling a conveyor  loading or unloading 
+needs to be ordered every time the sterilizer is equipped or is foreseen to be equipped with a 
+conveyor(s). Specify in order check list if on loading or unloading side or both 
+ 
+627,00 € 
+
+
+PAGE 46
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 18 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+2 / 5 
+HVEA1085 Air differential seal  
+on unloading side only. When the air differential seal is needed on loading side, the chamber of 
+the sterilizer must be turned around 180 degrees. Then the unloading side becomes the 
+maintenance side and an additional touch screen must be ordered on the new unloading side 
+ 
+6.260,00 € 
+MACHINE CONNECTIONS 
+HVEA1086 Pressure reducer for indirect steam for "I" and "E/I" functioning 
+to meet fluid specification parameters of the autoclave 
+ 
+1.065,00 € 
+HVEA1087 Pressure reducer for clean steam for "V" and "E/V" functioning 
+to meet fluid specification parameters of the autoclave 
+ 
+1.966,00 € 
+PROCESS QUALITY 
+HVEA1089 4D IR SENSOR  complete system for monitoring steam saturation & penetration of 
+every sterilization cycle 
+The automatic performance of the heating, leak test and B&D test requires the Autostart function 
+option. It does not need any other predisposition 
+ 
+On request 
+HVEA1090 Set up for 4D IR SENSOR predisposition for future installation 
+ 
+502,00 € 
+HVEA1092 Pipework for testing clean steam quality 
+In compliance with EN 285 
+ 
+908,00 € 
+HVEA1093 Degassing system for process water 
+on top of the autoclave, exceeding standard height 
+ 
+1.879,00 € 
+HVEA1094 Automatic air detector system 
+according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. The system allows also 
+manual operation 
+ 
+3.800,00 € 
+CONTROL OPTIONS 
+HVEA1095 7" touch screen HMI on unloading side as slave screen, with extended functionality 
+Open/close door, cycles selection, run cycles, alarms management 
+ 
+904,00 € 
+HVEA1096 Autostart function option for automatic timer function for heating up steam generator 
+and chamber 
+When the autoclave is warmed up, the function can automatically run a Bowie&Dick test cycle 
+(according to machine option configuration i.e. 4DIR Sensor) 
+ 
+1.084,00 € 
+HVEA1097 Acoustic signal for "End cycle"/alarms 
+ 
+495,00 € 
+HVEA1098 UPS - Uninterruptible power supply  
+ 
+796,00 € 
+HVEA1099 Potential free contacts for alarms connected to machine status: in cycle, cycle 
+completed, in alarm 
+ 
+814,00 € 
+HVEA1100 Barcode handscanner for operator and loading rack identification 
+ 
+1.335,00 € 
+HVEA1101 Technical area's gauges set and door closing warning buzzer 
+for C14 compliance - according to HTM 01-01 for Australia, Canada, Ireland, Norway, UK. 
+ 
+785,00 € 
+FURTHER OPTIONS 
+HVEA1104 Right and left side paneling and top lid 
+ 
+3.132,00 € 
+HVEA1105 Back paneling 
+for single door version only 
+ 
+1.084,00 € 
+HVEA1106 Floor anchoring brackets 
+ 
+788,00 € 
+HVEA1107 Disassembling for transport on site total width reduced to 940mm 
+Estimated onsite further disassembling an hour and reassembling time approx. 1 day, to be 
+calculated by local service/installation team 
+ 
+3.132,00 € 
+HVEA1108 Tray for water dripping containment  made in stainless steel 
+ 
+3.126,00 € 
+HVEA1109 Sound insulation paneling 
+ 
+88,00 € 
+OTHER COMPONENTS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+99F95806800 Thermocouple fitting 
+ 
+379,00 € 
+
+PAGE 47
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 18 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+3 / 5 
+CONSUMABLES 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+99F95814800 Consumables start-up kit SteelcoSure indicators: N° 40 SteelcoSure Bowie&Dick tests 
++ N° 2 door gaskets + N° 1 air break filter 
+ 
+615,00 € 
+ATS - AUTOMATIC TRANSFER SYSTEM 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVEA5100  ATS for 3 autoclaves 
+On loading or unloading side  
+ 
+77.500,00 € 
+ HVEA5101  Extra for each more unit  
+ 
+6.830,00 € 
+ 
+TRANSFER TROLLEYS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99912738 
+ 
+T419 Transport trolley 9 STU 
+fixed height 
+ 
+1.941,00 € 
+ 99914951 
+ 
+T770 Transport trolley 9 STU 
+height adjustable 
+ 
+5.570,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to autoclave 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99914844 
+ 
+T689 Automatic loading system 9+9 STU 
+Type: AL-LR. Only in combination with automatic unloader. Allows 
+the separate loading of detachable loading racks. Encumbrance of 
+a 9 STU conveyor. Loads 9 STU from the conveyor + 9 STU 
+picked up from a connected transport trolley. 
+ 
+10.900,00 € 
+ 99914842 
+ 
+T687 Automatic loading system 18 STU 
+Type: AL-LR. Only in combination with automatic unloader 
+ 
+12.840,00 € 
+ 99914868 
+ 
+T713 Automatic unloading system 18 STU 
+Type AU-LR 
+ 
+13.760,00 € 
+
+
+PAGE 48
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 18 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+4 / 5 
+ 99914860 
+ 
+T705 Bidirectional system 18 STU 
+Type ALU-LR. Automatic loading 
+Can be used on either loading or unloading side. When used on the 
+loading side it allows the return back of the load of an aborted sterilization 
+cycle. The sterilizer can only be equipped with one bidirectional conveyor 
+of this type at a time, a double bidirectional system can be arranged with 
+Type ALU-LR-CS conveyor un the loading side. When used on the 
+unloading side, the sterilizer must be equipped with the optional touch 
+screen HMI on the unloading side. When combined with a single door 
+sterilizer, it allows the automatic loading and unloading of the sterilizer 
+ 
+14.820,00 € 
+ 99914852 
+ 
+T697 Bidirectional system 18 STU 
+Type ALU-LR-CS. Automatic loading 
+Can be used on the loading side only. This model is specifically designed 
+to be used in combination with an automatic unloading system (Type AU-
+...) or bidirectional system (Type ALU-...). Only suitable for double door 
+version. It allows the return back of the load of an aborted sterilization 
+cycle 
+ 
+13.480,00 € 
+ 
+AUTOMATIONS SYSTEMS - for connection to pass through window 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0026 
+ 
+PT 1P G1 VS H G2 Window 
+for loading rack return, automatic opening 
+ 
+7.400,00 € 
+ 99912982 
+ 
+T554 Automatic unloading system 9 STU 
+Type: AU-PTW. For pass-through window 
+ 
+11.530,00 € 
+ 99913001 
+ 
+T573 Manual table for window 9 STU 
+ 
+5.770,00 € 
+ 99912985 
+ 
+T557 Automatic unloading system 18 STU 
+Type: AU-PTW. For pass-through window 
+ 
+13.590,00 € 
+ 99913004 
+ 
+T576 Manual table for window 18 STU 
+ 
+6.900,00 € 
+ 
+ 
+ 
+
+
+PAGE 49
+                                                                                                                                                            
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+ 
+         VS 18 H Rev. 25 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+5 / 5 
+AUTOMATIONS SYSTEMS - for connection to pass through hatch 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ HVKA0031 
+ 
+PT 2P G1 VS 18H G2 Double door hatch 
+for loading rack return 18 STU, automatic opening 
+ 
+13.150,00 € 
+ 99913114 
+ 
+T609 Automatic loading system 9 STU 
+Type: AL-PTH. For pass-through hatch 
+ 
+11.530,00 € 
+ 99913124 
+ 
+T619 Automatic unloading system 9 STU 
+Type: AU-PTH. For pass-through hatch 
+ 
+11.530,00 € 
+ 99913117 
+ 
+T612 Automatic loading system 18 STU 
+Type: AL-PTH. For pass-through hatch 
+ 
+13.590,00 € 
+ 99913127 
+ 
+T622 Automatic unloading system 18 STU 
+Type: AU-PTH. For pass-through hatch 
+ 
+13.590,00 € 
+ 
+LOADING RACKS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+ 99F96030730 
+ 
+Wire shelf for loading rack 
+Add 1 shelf only 
+ 
+489,00 € 
+ 99F96030581 
+ 
+Loading rack - wire shelf 9 STU 
+Height adjustable and removable upper level 
+ 
+2.507,00 € 
+ 
+
+
+PAGE 50
+with a sterilizer using loading racks
+automatic
+unloading
+M Fixed height or height adjustable transfer trolleys
+S/A Adjustable height transfer trolleys for semi-automatic loading and unloading
+with single way conveyors
+with transfer trolleys only
+with bi-directional conveyors
+Configurations of the above examples are the only ones allowed with the standard trolleys and conveyors listed in this price list.
+Any configuration not listed here must be discussed with PLM for feasibility and costs.
+M
+S/A
+M
+S/A
+M
+S/A
+M
+S/A
+automatic
+unloading
+M
+S/A
+automatic
+unloading or
+M
+S/A
+automatic
+loading
+M
+S/A
+bidirectional
+auto loading
+ALU-....ALU-....
+ALU-....-CS AU-....
+AU-....
+AU-....
+AL-....
+M
+S/A
+M
+S/A bidirectional
+auto unloading
+M
+S/A
+M
+S/A
+bidirectional
+auto loading
+M
+S/A
+Custom configuration available on request for specific projects only
+Some combinations may need full control display on the unloading side
+!
+!
+!
+ALU-....
+bidirectional
+auto unloading
+M
+S/A
+!
+Combination of loading/unloading trolleys and conveyors  
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+
+PAGE 51
+static
+manual
+with pass through windows vertical sliding down door for VS models, vertical sliding up door for VS H models.
+with pass through hatches vertical sliding down door for VS models, vertical sliding up door for VS H models.
+M
+S/A
+M
+S/A
+M
+S/A
+M
+S/A
+M
+S/A
+M
+S/A
+M
+S/A
+static
+manual
+automatic
+unloading
+M
+S/A
+!
+M Fixed height or height adjustable transfer trolleys
+S/A Adjustable height transfer trolleys for semi-automatic loading and unloading
+Configurations of the above examples are the only ones allowed with the standard trolleys and conveyors listed in this price list.
+Any configuration not listed here must be discussed with PLM for feasibility and costs.
+Custom configuration available on request
+for specific projects only.!
+automatic
+loading
+M
+S/AautomaticunloadingMS/A
+automatic
+loading
+M
+S/A
+M
+S/A
+M
+S/AautomaticunloadingMS/A
+AU-PTW
+AU-PTH
+AU-PTH
+AL-PTH
+Combination of loading/unloading trolleys and conveyors  
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+
+PAGE 52
+1900 mm
+2400 mm
+2700 mm
+0,59 sqm (2700)
+0,42 sqm (2400)
+0,95 sqm
+0,35 sqm (2700)
+0,25 sqm (2400)0,77 sqm (2700)
+0,55 sqm (2400)
+500 mm 500 mm
+standard:  removable panel,
+optional:  door with lock and key 
+Configurations and dimensions of the above examples are referred to standard height panling at 2400 mm or 2700 mm.
+By ordering standard height panelling, any difference in ceiling height is out of scope of Steelco supply and is a customer/project responsibility.
+Additional paneling to cover the gap up to the ceiling can be added at completion step. The top paneling holding frame is already foreseen to allow the addition of up to
+30 cm height fascia allowing up to 2700 mm starting from 2400 mm or up to 3000 mm starting from 2700 mm.
+Please note that additional fascia panels have an impact in the aesthetic of the installation.
+Lack of definition of either standard or custom paneling
+height does not allow the process of order confirmation!!
+on VS sterilizers 
+Guide on “standard height” stainless steel paneling for not stand alone devices 
+    
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+
+
+PAGE 53
+0,68 sqm (2700)
+0,42 sqm (2400)
+0,80 sqm (2700)
+0,50 sqm (2400)0,88 sqm (2700)
+0,55 sqm (2400)
+0,08 sqm (2700)
+0,05 sqm (2400)0,40 sqm (2700)
+0,25 sqm (2400)
+0,32 sqm (2700)
+0,20 sqm (2400)
+1,00 sqm0,10 sqm0,50 sqm0,41 sqm
+1900 mm
+2400 mm
+2700 mm
+1000 mm
+ATS El. cabinet
+500 mm 100 mm405 mm
+0,68 sqm (2700)
+0,42 sqm (2400)0,56 sqm (2700)0,35 sqm (2400)
+0,77 sqm (2700)
+0,55 sqm (2400)0,35 sqm (2700)
+0,25 sqm (2400)
+0,35 sqm (2700)
+0,25 sqm (2400)
+0,07 sqm (2700)
+0,05 sqm (2400)
+500 mm 100 mm 500 mm 705 mm
+ATS El. cabinet 0.71 sqm 0,50 sqm 0,10 sqm 0,50 sqm 
+1900 mm
+2400 mm
+2700 mm
+Configurations and dimensions of the above examples are referred to standard height panling at 2400 mm or 2700 mm.
+By ordering standard height panelling, any difference in ceiling height is out of scope of Steelco supply and is a customer/project responsibility.
+Additional paneling to cover the gap up to the ceiling can be added at completion step. The top paneling holding frame is already foreseen to allow the addition of up to
+30 cm height fascia allowing up to 2700 mm starting from 2400 mm or up to 3000 mm starting from 2700 mm.
+Please note that additional fascia panels have an impact in the aesthetic of the installation.
+Lack of definition of either standard or custom paneling
+height does not allow the process of order confirmation!!
+on VS sterilizers + ATS
+on VS sterilizers + ATS
+Guide on “standard height” stainless steel paneling for not stand alone devices 
+    
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+
+
+PAGE 54
+                                                                               
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+NCG Sensor REV 06 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+1 / 1 
+ 
+ 
+NCG sensor 
+for VS and VS G2 autoclaves 
+ 
+For the monitoring of Non -Condensable Gases (NCGs). The sensor is 
+mounted on the validation port of the sterilizer. And is connected via the 
+supplied cables to the control box. 
+ 
+The unit includes: 
+Sensor head and control box with electronic components, cables to connect the 
+Sensor to the control box, cables to connect the control box to a PC, 220 V power 
+supply for the control box, temperature, and pressure probes. The software in either 
+Validation or Monitoring alternative option is made available after submitting the 
+“Software key request form”. 
+The unit does not include: 
+PC or laptop to be  connected to the control box  where to install the software 
+provided. 
+ 
+Alternative software options 
+Validation:   
+Used for short term measurements during maintenance, commissioning of the sterilizer or validation (PQ) activities.  
+ 
+1. The local computer (PC or laptop) communicates via a USB connection with the controller of the NCG sensor. The data 
+sent by the controller to the computer can be processed on the same computer. The detailed data and the accompanying 
+figures can be copied, archived, and printed if desired.  
+ 
+Monitoring:    
+Fixed installation on a sterilizer and the computer or laptop data is immediately processed. There are two variants possible:  
+ 
+1. The detailed data is stored in the cloud via an internet connection from the local computer (Dropbox, Onedrive, etc.). 
+This data can then be retrieved and viewed via one or more remote computers. Maintenance of the local computer can 
+be provided by SolidTo o. This means, among other things, that software updates and Windows updates are provided 
+via a remote desktop application (for example VNC). These updates are planned and performed in such a way that 
+production with the sterilizers is not disrupted. The elaborated data can be printed locally on a printer with a USB port.  
+ 
+2. The local computer is linked (for example as a “fat client”) to the local network. The elaborated data is stored on a network 
+drive. This data can then be retrieved and viewed via one or more computers or terminals connected to the network. 
+Maintenance of the local computer, including software updates and Windows updates, is provided by the system 
+administrator. The elaborated data can be printed on a network printer. 
+ 
+ 
+ 
+Code Description Price € 
+99913547 NCG-400 sensor 9.480,00 
+99F95808300 
+Connection adapter to Steelco sterilizer - this connector is 
+mandatory when connecting the NCG-400 sensor to any Steelco 
+VS G 1.5 sterilizer model 
+340,00 
+ Connection adapter to non-Steelco - a connection adapter could 
+be needed for connecting the NCG-400 sensor depending on 
+size/position of the chamber connection. Connection type and size 
+must be specified when ordering 
+Price on request 
+ 
+IMPORTANT: 
+Before activating the sensor a dedicated software key is required. This can only be requested by using the “Software key request 
+form” which is available on Desk. 
+
+
+PAGE 55
+                                                                               
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+STEAM GENERATORS REV.11 Page 1/2 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+1 / 2 
+ 
+ 
+Stand-alone steam generators 
+for VS and VS G2 autoclaves  
+ 
+ 
+ 
+Model Feeding Vessels Electrical Element Steam Outlet Flow Price € Price € 
+  N° kW kg/h Welded Flanged 
+1x4SG3 E 32 Electric 1 32 45 18.310,00 21.570,00 
+1x4SG3 E 48 Electric 1 48 68 18.380,00 21.640,00 
+1x4SG3 E 64 Electric 1 64 90 18.460,00 21.780,00 
+1x4SG3 E 80 Electric 1 80 112 19.180,00 22.650,00 
+1x4SG3 I Indirect 1 / 45 19.160,00 22.400,00 
+1x4SG3 I Indirect 1 / 68 19.220,00 22.490,00 
+1x4SG3 I Indirect 1 / 90 19.310,00 22.630,00 
+1x4SG3 I Indirect 1 / 112 19.370,00 22.850,00 
+1x4SG3 E/I 32 Electric/Indirect 1 32 45 19.880,00 23.140,00 
+1x4SG3 E/I 48 Electric/Indirect 1 48 68 19.950,00 23.200,00 
+1x4SG3 E/I 64 Electric/Indirect 1 64 90 20.020,00 23.360,00 
+1x4SG3 E/I 80 Electric/Indirect 1 80 112 20.750,00 24.220,00 
+2x4SG3 E 96 Electric 2 96 136 35.180,00 40.000,00 
+2x4SG3 E 128 Electric 2 128 180 37.700,00 44.230,00 
+2x4SG3 E 160 Electric 2 160 224 38.060,00 47.100,00 
+2x4SG3 I Indirect 2 / 136 36.850,00 43.380,00 
+2x4SG3 I Indirect 2 / 180 37.230,00 43.730,00 
+2x4SG3 I Indirect 2 / 224 37.600,00 44.470,00 
+2x4SG3 E/I 96 Electric/Indirect 2 96 136 38.440,00 44.940,00 
+2x4SG3 E/I 128 Electric/Indirect 2 128 180 40.960,00 47.470,00 
+2x4SG3 E/I 160 Electric/Indirect 2 160 224 41.330,00 50.360,00 
+3x4SG3 E 192 Electric 3 192 270 52.050,00 61.790,00 
+3x4SG3 E240 Electric 3 240 336 56.380,00 66.140,00 
+3x4SG3 I Indirect 3 / 270 54.570,00 64.340,00 
+3x4SG3 I Indirect 3 / 336 54.940,00 64.690,00 
+3x4SG3 E/I 192 Electric/Indirect 3 192 270 56.740,00 66.510,00 
+3x4SG3 E/I 240 Electric/Indirect 3 240 336 61.080,00 70.970,00 
+If the steam generator serves more than a single steam sterilizer, make the sum of the heating power of the single units 
+and choose the steam generator accordingly. 
+ 
+Steam requirement of Steelco VS steam sterilizers at point of use: 
+VS 1 Kg/h 12  VS 4 Kg/h 45  VS 10 Kg/h 90  VS 12 H Kg/h 90 
+VS 2 Kg/h 25  VS 6 Kg/h 60  VS 12 Kg/h 90  VS 15 H Kg/h 90 
+VS 3 Kg/h 45  VS 8 Kg/h 70     VS 18 H Kg/h 90 
+ 
+Steam requirement of Steelco VS G2 steam sterilizers at point of use: 
+VS 4 Kg/h 42  VS 10 Kg/h 80  VS 6 H Kg/h 60  VS 15 H Kg/h 120 
+VS 6 Kg/h 53  VS 12 Kg/h 90  VS 9 H Kg/h 75  VS 18 H Kg/h 140 
+VS 8 Kg/h 70     VS 12 H Kg/h 90    
+The most common industrial flow rates (suggested) are shown in the utilities table available on Steelco Desk. Actual 
+steam losses should be calculated using a local technique and the building piping should be designed to minimize losses 
+and maintain at least the minimum flow rate at the point of use of the sterilizer. 
+ 
+
+
+PAGE 56
+                                                                               
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+STEAM GENERATORS REV.11 Page 2/2 
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+2 / 2 
+ 
+BUILT TO ORDER OPTIONS 
+Code Description. For detailed description refer to product technical documents on website reserved area. List price 
+HV000001 HMI for external steam generator 
+For visualization of generator status, parameter settings and overview of alarms 
+1.620,00 € 
+HV000002 Spacer frame for stacking steam generators on top of one another 771,00 € 
+ 
+
+PAGE 57
+                                                                      
+PRICE LIST Validity from 16.02.2026 to 31.12.2026 
+REMOTED VACUUM PUMPS REV.8  
+Steelco S.p.A. 
+Fully participated and subject to management / 
+coordination of INTERNATIONAL STEEL CO. S.p.A. 
+Single shareholder company 
+Share capital: € 3,000,000.00 f.d. 
+Via Balegante, 27 
+31039 Riese Pio X - Treviso, Italy 
+F.C./VAT 04311220265 
+Treviso Business Register Number REA TV 339832 
+Phone +39 0423 7561 
+Fax +39 0423 755528 
+info@steelcogroup.com 
+www.steelcogroup.com 
+1 / 1 
+ 
+ 
+Remoted vacuum pump 
+for VS and VS G2 autoclaves (V type) 
+ 
+The unit includes: 
+frame, vacuum pump, electrical cabinet, heat exchange system, communication 
+wiring to the sterilizer. 
+The unit does not include the hydraulic piping for connection to the steam 
+sterilizer and requires drain and cold water utilities in the installation room of the 
+remote vacuum pump. Electrical and hydraulic connections are the 
+responsibility of the customer. 
+ 
+IMPORTANT: 
+Remoted vacuum pumps in this price list are to be considered as an upgrade 
+option for the steam sterilizer and must be only sold in a bundle with it. 
+The eventual addition of “performance vacuum pump” and/or “ECO” 
+options must be added to the price of the sterilizer too. 
+ 
+ 
+Model  Price € 
+HV000003 Remoted vacuum pump system 
+Specify model RVC 75, RVC 110 or RVC 140 when placing the 
+order.  
+5.950,00 
+HV000004 Frame for stacking 2 vacuum pump systems serving 2 units 
+independently 
+3.250,00 
+ 
+IMPORTANT: 
+Remoted vacuum pump must be installed within a maximum distance of 10 meters and 4 curves from the steam sterilizer and on 
+the same floor or one floor below. 
+Any installation configuration that exceeds the above-mentioned limits must be agreed in advance with Steelco technical 
+department 
+ 
+Summary table of vacuum pumps in standard capacity and optional (performance and/or remote) 
+VS  
+capacity m³/h 4 6 8 10 12   12 H 15 H 18 H 
+30 S Bin 
+    
+  
+   
+50 
+ 
+S Bin S Bin 
+  
+  
+   
+70 
+ 
+P Rem P Rem S Bin-Rem S Bin-Rem   
+   
+110 
+   
+P Rem P Rem   S Bin-Rem S Bin-Rem S Bin 
+140        P Rem P Rem P Rem 
+           
+ 
+VS G2  
+capacity m³/h 4 G2 6 G2 8 G2 10 G2 12 G2 6 H G2 9 H G2 12 H G2 15 H G2 18 H G2 
+50 S Bin S Bin         
+75 P Rem P Rem S Bin-Rem S Bin-Rem S Bin-Rem S Bin-Rem S Bin-Rem    
+110   P Rem P Bin-Rem P Bin-Rem P Rem P Bin-Rem S Bin-Rem S Bin-Rem  
+140        P Rem P Bin-Rem S Bin-Rem 
+S: Standard capacity P: Performance capacity 
+Bin: Built-in in the sterilizer Rem: Remote RemPerf: Remote Performance 

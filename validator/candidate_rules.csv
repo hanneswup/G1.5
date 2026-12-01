@@ -1,0 +1,6 @@
+﻿candidate_id,machine_code,material_1,material_description,ocl_field,ocl_value,support,observed_orders,precision,baseline_share,support_odps,commercial_code,approval
+C-4a6b61f436ac,VS06NED,H0200300A,TUBO CARICO H2O DAL BASSO,transport_method,Truck (Standard),2,3,1.0,0.6667,21004641;23002443,,CANDIDATE
+C-d4b424a52abb,VS06NED,I19479,"DADI OTT.NICHEL.DN20 (3/4"")+GUARNIZ",transport_method,Truck (Standard),2,3,1.0,0.6667,21004641;23002443,,CANDIDATE
+C-b17526a241d1,VS08PES,H2024500E,STAFFA ROTAZIONE PORTA SA,packaging,Wooden cage (Standard),3,4,1.0,0.75,22002410;23000379;23004123,,CANDIDATE
+C-de7d27652216,VS08PES,H2057700A,DISTANZIALE STRUT.INTERNA PICCOLO,packaging,Wooden cage (Standard),3,4,1.0,0.75,22002410;23000379;23004123,,CANDIDATE
+C-41253ab96b95,VS08PES,H2076500B,PANNELLO TETTO 4L..12US,packaging,Wooden cage (Standard),3,4,1.0,0.75,22002410;23000379;23004123,,CANDIDATE
